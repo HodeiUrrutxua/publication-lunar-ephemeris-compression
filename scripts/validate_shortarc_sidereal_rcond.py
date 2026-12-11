@@ -239,7 +239,7 @@ def _eval_oecart_row(
 
 
 def _oecart_configs_for_orbit(orb_name: str, ig_order: int) -> list[dict[str, Any]]:
-    """Return canonical equal-P and LNIS-budget OE+Cart+Four+u configs for an orbit."""
+    """Return canonical equal-P and LNIS-budget OE+Cart-Four-u configs for an orbit."""
     if orb_name == "polar_6h":
         # IG-Cheb (o=21) has P = 6 + 3*(21+1) = 72; p=15, K={1,2,3}, mA=0 also has P=72.
         p_match = ig_order - 6
@@ -249,14 +249,14 @@ def _oecart_configs_for_orbit(orb_name: str, ig_order: int) -> list[dict[str, An
         return [
             {
                 "key": "equal_p",
-                "label": f"OE+Cart+Four+u (p={p_match} k=[1,2,3] mA=0, P={n_match})",
+                "label": f"OE+Cart-Four-u (p={p_match} k=[1,2,3] mA=0, P={n_match})",
                 "poly_order": p_match,
                 "harmonics": [1, 2, 3],
                 "amp_order": 0,
             },
             {
                 "key": "lnis_budget",
-                "label": f"OE+Cart+Four+u (p={p_lnis} k=[1,2,3] mA=0, P={n_lnis})",
+                "label": f"OE+Cart-Four-u (p={p_lnis} k=[1,2,3] mA=0, P={n_lnis})",
                 "poly_order": p_lnis,
                 "harmonics": [1, 2, 3],
                 "amp_order": 0,
@@ -273,21 +273,21 @@ def _oecart_configs_for_orbit(orb_name: str, ig_order: int) -> list[dict[str, An
     return [
         {
             "key": "equal_p",
-            "label": f"OE+Cart+Four+u (p={p_match} k=[1,2,3] mA=0, P={n_match})",
+            "label": f"OE+Cart-Four-u (p={p_match} k=[1,2,3] mA=0, P={n_match})",
             "poly_order": p_match,
             "harmonics": [1, 2, 3],
             "amp_order": 0,
         },
         {
             "key": "lnis_6h",
-            "label": f"OE+Cart+Four+u (p={p_lnis_6h} k=[1,2,3] mA=0, P={n_lnis_6h})",
+            "label": f"OE+Cart-Four-u (p={p_lnis_6h} k=[1,2,3] mA=0, P={n_lnis_6h})",
             "poly_order": p_lnis_6h,
             "harmonics": [1, 2, 3],
             "amp_order": 0,
         },
         {
             "key": "lnis_8h",
-            "label": f"OE+Cart+Four+u (p={p_lnis_8h} k=[1,2,3] mA=0, P={n_lnis_8h})",
+            "label": f"OE+Cart-Four-u (p={p_lnis_8h} k=[1,2,3] mA=0, P={n_lnis_8h})",
             "poly_order": p_lnis_8h,
             "harmonics": [1, 2, 3],
             "amp_order": 0,
@@ -506,7 +506,7 @@ def _plot_validation_figure(
 
     ax_bits.axhline(900, color="#c1121f", ls="--", lw=1.6, label="LNIS 900-bit limit")
     ax_bits.axvline(1e-5, color="#333333", ls="-.", lw=1.2, alpha=0.75)
-    ax_bits.set_title("C. 27.3 d Fixed Bits vs rcond (LNIS-budget OE+Cart+Four+u)")
+    ax_bits.set_title("C. 27.3 d Fixed Bits vs rcond (LNIS-budget OE+Cart-Four-u)")
     ax_bits.set_xlabel("SVD rcond threshold")
     ax_bits.set_ylabel("Quantized Fixed-Length Bits (IG layout)")
     ax_bits.grid(True, which="both", ls=":", alpha=0.5)
@@ -531,7 +531,7 @@ def _plot_validation_figure(
         ax_dur.semilogy(durs, cart_p, "o-", color=col, lw=2.0, label=f"{lbl} OE+Cart")
 
     ax_dur.set_title(
-        "D. 27.3 d Sidereal Month: IG vs Equal-P OE+Cart+Four+u (rcond=1e-5, dx=0.01 m)"
+        "D. 27.3 d Sidereal Month: IG vs Equal-P OE+Cart-Four-u (rcond=1e-5, dx=0.01 m)"
     )
     ax_dur.set_xlabel("Arc duration [min]")
     ax_dur.set_xticks(durs)

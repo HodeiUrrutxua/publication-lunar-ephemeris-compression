@@ -3387,7 +3387,7 @@
           "eval_ops": 305
         },
         {
-          "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)",
+          "scheme": "OE+Cart-Four-u (p=7 k=[1,2,3] mA=0)",
           "n_params": 48,
           "max_cond": 1.1851491236713457e+18,
           "unquant_pos_p95_m": 0.03100078343366851,
@@ -3400,7 +3400,7 @@
           "eval_ops": 277
         },
         {
-          "scheme": "OE+Cart+Four+u (p=9 k=[2] mA=2)",
+          "scheme": "OE+Cart-Four-u (p=9 k=[2] mA=2)",
           "n_params": 54,
           "max_cond": 6.9715548176061656e+16,
           "unquant_pos_p95_m": 0.05182392376279705,
@@ -3466,7 +3466,7 @@
           "eval_ops": 305
         },
         {
-          "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)",
+          "scheme": "OE+Cart-Four-u (p=7 k=[1,2,3] mA=0)",
           "n_params": 48,
           "max_cond": 1.262141313697753e+18,
           "unquant_pos_p95_m": 1.8960546902502728,
@@ -3479,7 +3479,7 @@
           "eval_ops": 277
         },
         {
-          "scheme": "OE+Cart+Four+u (p=9 k=[2] mA=2)",
+          "scheme": "OE+Cart-Four-u (p=9 k=[2] mA=2)",
           "n_params": 54,
           "max_cond": 5.043533465451442e+16,
           "unquant_pos_p95_m": 1.6127704406302905,
@@ -3545,7 +3545,7 @@
           "eval_ops": 305
         },
         {
-          "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)",
+          "scheme": "OE+Cart-Four-u (p=7 k=[1,2,3] mA=0)",
           "n_params": 48,
           "max_cond": 7.199935220814467e+16,
           "unquant_pos_p95_m": 34.67136703565256,
@@ -3558,7 +3558,7 @@
           "eval_ops": 277
         },
         {
-          "scheme": "OE+Cart+Four+u (p=9 k=[2] mA=2)",
+          "scheme": "OE+Cart-Four-u (p=9 k=[2] mA=2)",
           "n_params": 54,
           "max_cond": 5.600581667229449e+16,
           "unquant_pos_p95_m": 106.20724611903518,

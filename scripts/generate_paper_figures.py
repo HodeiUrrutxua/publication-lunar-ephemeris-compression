@@ -330,7 +330,7 @@ def _make_fig2_sidereal_rcond(val_data: dict[str, Any]) -> None:
         ax_d.semilogy(durs, ig_p, f"{mk}--", color=col, lw=1.30, ms=3.6, alpha=0.84)
         ax_d.semilogy(durs, oc_p, f"{mk}-", color=col, lw=1.60, ms=4.0, label=lbl)
 
-    ax_d.plot([], [], "-", color=C_SLATE, lw=1.60, label="OE+Cart+Four+u")
+    ax_d.plot([], [], "-", color=C_SLATE, lw=1.60, label="OE+Cart-Four-u")
     ax_d.plot([], [], "--", color=C_SLATE, lw=1.30, label="IG-Cheb/Four")
     ax_d.set_ylim(0.025, 45.0)
     ax_d.set_title("(c) 27.3 d 4–8 h Crossover", fontsize=8.0)
@@ -454,9 +454,9 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
         ax_l1.plot([], [], "o", color=col, ms=4.6, label=lbl)
 
     ax_l1.plot([], [], "s", color=C_SLATE, ms=4.8, label="IG-Four (max $\\leq 900$ b)")
-    ax_l1.plot([], [], "*", color=C_SLATE, ms=6.8, label="Four+u (LNIS 6 h, $\\leq 900$ b)")
-    ax_l1.plot([], [], "d", color=C_SLATE, ms=4.5, label="Four+u (LNIS 8 h, compact)")
-    ax_l1.plot([], [], "o", color=C_SLATE, ms=4.8, label="Four+u (eq-P)")
+    ax_l1.plot([], [], "*", color=C_SLATE, ms=6.8, label="Four-u (LNIS 6 h, $\\leq 900$ b)")
+    ax_l1.plot([], [], "d", color=C_SLATE, ms=4.5, label="Four-u (LNIS 8 h, compact)")
+    ax_l1.plot([], [], "o", color=C_SLATE, ms=4.8, label="Four-u (eq-P)")
     ax_l1.plot([], [], "x", color=C_SLATE, ms=5.2, mew=1.4, label="Cart-Mod-E ($\\Delta x=0.5$ m)")
 
     ax_l1.set_xlim(822, 972)
@@ -542,7 +542,7 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
         color=C_NAVY,
         edgecolor="black",
         lw=0.5,
-        label="Four+u (eq-P)",
+        label="Four-u (eq-P)",
     )
     b3 = ax_r.bar(
         x + 0.5 * w,
@@ -551,7 +551,7 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
         color=C_TEAL,
         edgecolor="black",
         lw=0.5,
-        label="Four+u (LNIS 6 h)",
+        label="Four-u (LNIS 6 h)",
     )
     b4 = ax_r.bar(
         x + 1.5 * w,
@@ -560,7 +560,7 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
         color="#88CCEE",
         edgecolor="black",
         lw=0.5,
-        label="Four+u (LNIS 8 h)",
+        label="Four-u (LNIS 8 h)",
     )
 
     for bars in (b1, b2, b3, b4):
@@ -831,7 +831,7 @@ def _make_fig6_nrho_boundary(ref_data: dict[str, Any]) -> None:
 
     ig_vals = [_pick(short[k], "IG (oe_cheby_fourier") for k in dur_keys]
     pc_vals = [_pick(short[k], "PureCart Cheb") for k in dur_keys]
-    oc_vals = [_pick(short[k], "OE+Cart+Four+u (p=7") for k in dur_keys]
+    oc_vals = [_pick(short[k], "OE+Cart-Four-u (p=7") for k in dur_keys]
 
     ax_l.semilogy(
         durs_h, pc_vals, "v:", color=C_OCHRE, lw=1.4, ms=4.8, label="Cart-Cheb ($p=18$)"

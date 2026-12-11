@@ -20,7 +20,7 @@ across two complementary operating regimes:
 
 1. **Regime I — Short-Arc Broadcast (LNIS v5 ≤ 900 bits, 6–8 h):**
    Midpoint classical equinoctial elements paired with an unmodulated argument-of-latitude
-   multi-harmonic Fourier Cartesian residual (`OE+Cart+Four+u`), evaluated against
+   multi-harmonic Fourier Cartesian residual (`OE+Cart-Four-u`), evaluated against
    a replicated Chebyshev–Fourier LunaNet baseline on 30-arc sidereal-month ensembles.
 2. **Regime II — Multi-Day Ephemerides & Almanacs (5–7 d, 15 d, and 25–28 d):**
    Linearly secular classical equinoctial reference plus Chebyshev-modulated Fourier

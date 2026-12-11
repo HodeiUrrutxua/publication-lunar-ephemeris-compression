@@ -623,7 +623,7 @@ def _run_part_c_nrho(nrho_cache: OrbitTruthCache) -> dict[str, Any]:
                 "amp_order": 0,
             },
             {
-                "label": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)",
+                "label": "OE+Cart-Four-u (p=7 k=[1,2,3] mA=0)",
                 "mode": "oe_u",
                 "poly_order": 7,
                 "harmonics": [1, 2, 3],
@@ -631,7 +631,7 @@ def _run_part_c_nrho(nrho_cache: OrbitTruthCache) -> dict[str, Any]:
                 "rcond": 1e-4,
             },
             {
-                "label": "OE+Cart+Four+u (p=9 k=[2] mA=2)",
+                "label": "OE+Cart-Four-u (p=9 k=[2] mA=2)",
                 "mode": "oe_u",
                 "poly_order": 9,
                 "harmonics": [2],
@@ -1078,7 +1078,7 @@ def _plot_fig_nrho(part_c: dict[str, Any], out_path: Path) -> None:
     plot_names = [
         ("IG (oe_cheby_fourier o=13)", "#1f77b4", "o-"),
         ("IG (cheby_only o=18)", "#7f7f7f", "^--"),
-        ("OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)", "#d62728", "*-"),
+        ("OE+Cart-Four-u (p=7 k=[1,2,3] mA=0)", "#d62728", "*-"),
         ("PureCart Mod-E (p=10 k=[1,2] mA=1)", "#2ca02c", "s--"),
     ]
     for sch, col, fmt in plot_names:
