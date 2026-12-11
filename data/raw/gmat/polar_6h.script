@@ -1,0 +1,91 @@
+% Reproducible GMAT propagation script for polar_6h (Iiyama & Gao Table 1)
+
+%----------------------------------------
+%---------- Solar System & Lunar PA
+%----------------------------------------
+SolarSystem.EphemerisSource         = 'SPICE';
+SolarSystem.SPKFilename             = 'data/kernels/de440s.bsp';
+SolarSystem.PCKFilename             = 'data/kernels/pck00011.tpc';
+SolarSystem.UseTTForEphemeris       = false;
+SolarSystem.EphemerisUpdateInterval = 0.0;
+
+Luna.PlanetarySpiceKernelName       = {'data/kernels/moon_pa_de440_200625.bpc'};
+Luna.FrameSpiceKernelName           = {'data/kernels/moon_de440_250416.tf'};
+Luna.RotationDataSource             = 'SPICE';
+Luna.SpiceFrameId                   = 'MOON_PA';
+
+%----------------------------------------
+%---------- Coordinate Systems
+%----------------------------------------
+Create CoordinateSystem LunaICRF;
+LunaICRF.Origin                     = Luna;
+LunaICRF.Axes                       = ICRF;
+
+Create CoordinateSystem LunaMJ2000Eq;
+LunaMJ2000Eq.Origin                 = Luna;
+LunaMJ2000Eq.Axes                   = MJ2000Eq;
+
+%----------------------------------------
+%---------- Spacecraft
+%----------------------------------------
+Create Spacecraft Sat;
+Sat.DateFormat                      = TDBGregorian;
+Sat.Epoch                           = '01 Jan 2027 00:00:00.000';
+Sat.CoordinateSystem                = LunaICRF;
+Sat.DisplayStateType                = Cartesian;
+Sat.X                               = 724.1180235380770682;
+Sat.Y                               = -642.2228347328497193;
+Sat.Z                               = 3747.0125324763735080;
+Sat.VX                              = -0.6733932369832060;
+Sat.VY                              = -0.9015653345221490;
+Sat.VZ                              = -0.0243900078298107;
+Sat.NAIFId                          = -1004;
+Sat.NAIFIdReferenceFrame            = -9000001;
+
+%----------------------------------------
+%---------- Force Model & Propagator
+%----------------------------------------
+Create ForceModel LunarFM;
+LunarFM.CentralBody                 = Luna;
+LunarFM.PrimaryBodies               = {Luna};
+LunarFM.PointMasses                 = {Earth, Sun};
+LunarFM.Drag                        = None;
+LunarFM.SRP                         = Off;
+LunarFM.RelativisticCorrection      = Off;
+LunarFM.ErrorControl                = 'RSSStep';
+LunarFM.GravityField.Luna.Degree    = 80;
+LunarFM.GravityField.Luna.Order     = 80;
+LunarFM.GravityField.Luna.PotentialFile = '../data/gravity/luna/grgm900c.cof';
+LunarFM.GravityField.Luna.TideModel = 'None';
+
+Create Propagator LunarProp;
+LunarProp.Type                      = PrinceDormand78;
+LunarProp.FM                        = LunarFM;
+LunarProp.InitialStepSize           = 60;
+LunarProp.Accuracy                  = 1.0e-13;
+LunarProp.MinStep                   = 0.0;
+LunarProp.MaxStep                   = 120.0;
+LunarProp.MaxStepAttempts           = 50;
+LunarProp.StopIfAccuracyIsViolated  = true;
+
+%----------------------------------------
+%---------- Output Ephemeris SPK
+%----------------------------------------
+Create EphemerisFile SatSPK;
+SatSPK.Spacecraft                   = Sat;
+SatSPK.Filename                     = 'data/raw/gmat/polar_6h.bsp';
+SatSPK.FileFormat                   = SPK;
+SatSPK.EpochFormat                  = UTCGregorian;
+SatSPK.InitialEpoch                 = InitialSpacecraftEpoch;
+SatSPK.FinalEpoch                   = FinalSpacecraftEpoch;
+SatSPK.StepSize                     = IntegratorSteps;
+SatSPK.Interpolator                 = Hermite;
+SatSPK.InterpolationOrder           = 7;
+SatSPK.CoordinateSystem             = LunaMJ2000Eq;
+SatSPK.WriteEphemeris               = true;
+
+%----------------------------------------
+%---------- Mission Sequence
+%----------------------------------------
+BeginMissionSequence;
+Propagate LunarProp(Sat) {Sat.ElapsedDays = 36.000000, StopTolerance = 1.0e-09};

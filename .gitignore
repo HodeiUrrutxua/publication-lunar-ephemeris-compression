@@ -1,0 +1,24 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# OS files
+.DS_Store
+
+# Third-party NAIF SPICE kernels (downloaded via scripts/download_kernels.py)
+data/kernels/
+
+# Regenerated figures, previews, and GMAT logs
+figures/
+data/raw/gmat/*.log
+data/raw/gmat/_verify_2d/
+data/processed/lunanet/*.png
+data/processed/lunanet/paper_fig_previews/
+data/processed/lunanet/paper_page_previews/

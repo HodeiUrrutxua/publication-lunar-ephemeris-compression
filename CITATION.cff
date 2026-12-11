@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark data, please cite the associated paper."
+title: >-
+  Bit-Quantized Chebyshev-Modulated Fourier Ephemeris Compression
+  for Lunar Navigation Satellites
+type: software
+authors:
+  - family-names: Urrutxua
+    given-names: Hodei
+    orcid: "https://orcid.org/0000-0002-9173-9593"
+    affiliation: "Universidad Rey Juan Carlos, Madrid, Spain"
+    email: "hodei.urrutxua@urjc.es"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - lunar navigation
+  - LunaNet
+  - ephemeris compression
+  - Chebyshev-modulated Fourier series
+  - orbital elements
+  - bit quantization
+  - astrodynamics

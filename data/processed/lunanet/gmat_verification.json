@@ -1,0 +1,78 @@
+{
+  "convergence_checks_2d": [
+    {
+      "orbit": "elfo_30h_lcrns",
+      "pd78_1e13_2d_runtime_s": 0.8058135001920164,
+      "n_integrator_steps_2d": 626,
+      "spk_vs_report_max_pos_m": 0.0005662463542377233,
+      "spk_vs_report_rms_pos_m": 0.00018763991603625984,
+      "spk_vs_report_max_vel_mps": 1.5763283499846994e-07,
+      "pd78_1e13_vs_1e12_max_pos_m": 0.0006954200733315512,
+      "pd78_1e13_vs_1e12_max_vel_mps": 8.466525611438166e-06,
+      "pd78_1e13_vs_rk89_1e14_max_pos_m": 0.0006173123526652962,
+      "pd78_1e13_vs_rk89_1e14_max_vel_mps": 9.479681553400387e-06
+    },
+    {
+      "orbit": "polar_6h",
+      "pd78_1e13_2d_runtime_s": 1.2402830407954752,
+      "n_integrator_steps_2d": 1442,
+      "spk_vs_report_max_pos_m": 0.0004026060358679583,
+      "spk_vs_report_rms_pos_m": 0.00028793783002724127,
+      "spk_vs_report_max_vel_mps": 1.1708574115604199e-07,
+      "pd78_1e13_vs_1e12_max_pos_m": 0.0005301282001054109,
+      "pd78_1e13_vs_1e12_max_vel_mps": 8.780541807728808e-06,
+      "pd78_1e13_vs_rk89_1e14_max_pos_m": 0.0005960590282905484,
+      "pd78_1e13_vs_rk89_1e14_max_vel_mps": 8.781124195939641e-06
+    }
+  ],
+  "propagated_orbits": [
+    {
+      "orbit": "elfo_30h_lcrns",
+      "spk_path": "data/raw/gmat/elfo_30h_lcrns.bsp",
+      "spk_size_bytes": 641024,
+      "runtime_s": 8.233403787016869e-05,
+      "coverage_days": 36.00000000327412,
+      "ic_a_err_m": 5.010515451431274e-07,
+      "ic_ecc_err": 1.176836406102666e-14,
+      "ic_inc_err_deg": 1.8474111129762605e-12,
+      "ic_raan_err_deg": 1.0402345651527867e-10,
+      "ic_u_err_deg": 1.0231815394945443e-12
+    },
+    {
+      "orbit": "elfo_24h_lcns",
+      "spk_path": "data/raw/gmat/elfo_24h_lcns.bsp",
+      "spk_size_bytes": 665600,
+      "runtime_s": 6.668775457888842,
+      "coverage_days": 36.000000011473894,
+      "ic_a_err_m": 2.1420419216156006e-07,
+      "ic_ecc_err": 5.662137425588298e-15,
+      "ic_inc_err_deg": 7.389644451905042e-13,
+      "ic_raan_err_deg": 5.684341886080802e-14,
+      "ic_u_err_deg": 7.105427357601002e-13
+    },
+    {
+      "orbit": "elfo_12h_lnss",
+      "spk_path": "data/raw/gmat/elfo_12h_lnss.bsp",
+      "spk_size_bytes": 762880,
+      "runtime_s": 7.5868251249194145,
+      "coverage_days": 36.00000001147114,
+      "ic_a_err_m": 4.55416738986969e-07,
+      "ic_ecc_err": 2.2537527399890678e-14,
+      "ic_inc_err_deg": 2.2737367544323206e-13,
+      "ic_raan_err_deg": 0.0,
+      "ic_u_err_deg": 3.467448550509289e-12
+    },
+    {
+      "orbit": "polar_6h",
+      "spk_path": "data/raw/gmat/polar_6h.bsp",
+      "spk_size_bytes": 1465344,
+      "runtime_s": 14.105793625116348,
+      "coverage_days": 36.000000011473894,
+      "ic_a_err_m": 5.122274160385132e-08,
+      "ic_ecc_err": 0.0,
+      "ic_inc_err_deg": 7.673861546209082e-13,
+      "ic_raan_err_deg": 1.7053025658242404e-13,
+      "ic_u_err_deg": 2.2737367544323206e-13
+    }
+  ]
+}
