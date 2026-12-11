@@ -13,6 +13,11 @@ authors:
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+repository-code: "https://github.com/HodeiUrrutxua/publication-lunar-ephemeris-compression"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25087869"
+    description: "Zenodo Concept DOI (all versions)"
 keywords:
   - lunar navigation
   - LunaNet

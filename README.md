@@ -1,5 +1,10 @@
 # Bit-Quantized Chebyshev-Modulated Fourier Ephemeris Compression for Lunar Navigation Satellites
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25087869.svg)][zenodo]
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+[zenodo]: https://doi.org/10.5281/zenodo.25087869
+
 Reference Python implementation, GMAT R2026a truth ephemerides, and reproducible benchmark
 scripts accompanying the manuscript:
 
