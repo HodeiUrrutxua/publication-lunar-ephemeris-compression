@@ -6,7 +6,7 @@
       "elfo_24h_lcns": "data/raw/gmat/elfo_24h_lcns.bsp",
       "elfo_30h_lcrns": "data/raw/gmat/elfo_30h_lcrns.bsp"
     },
-    "runtime_seconds": 148.47824679221958
+    "runtime_seconds": 164.37432879116386
   },
   "short_arc_6h_boundary": {
     "polar_6h": {
@@ -2148,13 +2148,13 @@
         "delta_x_m": 0.2,
         "n_params_per_arc": 162,
         "max_cond": 37.57366175356629,
-        "unquant_pos_p95_m": 98.16999587507577,
-        "unquant_vel_p95_mms": 25.198939966701214,
-        "quant_pos_p95_m": 98.13687552742323,
-        "quant_vel_p95_mms": 25.198658268331847,
-        "ig_bits_per_arc": 1727,
-        "offset_bits_per_arc": 1567,
-        "rice_bits_per_arc": 2249.5,
+        "unquant_pos_p95_m": 103.37658014317016,
+        "unquant_vel_p95_mms": 26.370077919167827,
+        "quant_pos_p95_m": 103.40368854217833,
+        "quant_vel_p95_mms": 26.368214894271805,
+        "ig_bits_per_arc": 1817,
+        "offset_bits_per_arc": 1660,
+        "rice_bits_per_arc": 2259.5,
         "eval_ops_total": 635
       },
       {
@@ -2166,13 +2166,13 @@
         "delta_x_m": 0.2,
         "n_params_per_arc": 282,
         "max_cond": 394.6618387952606,
-        "unquant_pos_p95_m": 33.27343949673645,
-        "unquant_vel_p95_mms": 8.02214956983323,
-        "quant_pos_p95_m": 33.33632934370412,
-        "quant_vel_p95_mms": 8.025160813502975,
-        "ig_bits_per_arc": 2612,
-        "offset_bits_per_arc": 2342,
-        "rice_bits_per_arc": 3345.5,
+        "unquant_pos_p95_m": 35.180941329838035,
+        "unquant_vel_p95_mms": 8.321829699238622,
+        "quant_pos_p95_m": 35.11906758440739,
+        "quant_vel_p95_mms": 8.312689591151052,
+        "ig_bits_per_arc": 2713,
+        "offset_bits_per_arc": 2443,
+        "rice_bits_per_arc": 3383.5,
         "eval_ops_total": 1025
       },
       {
@@ -2184,17 +2184,17 @@
         "delta_x_m": 0.2,
         "n_params_per_arc": 402,
         "max_cond": 397.9161845655308,
-        "unquant_pos_p95_m": 18.25976912305305,
-        "unquant_vel_p95_mms": 3.7667060533880115,
-        "quant_pos_p95_m": 18.275665767874184,
-        "quant_vel_p95_mms": 3.759396424271136,
-        "ig_bits_per_arc": 3366,
-        "offset_bits_per_arc": 2981,
-        "rice_bits_per_arc": 4402.5,
+        "unquant_pos_p95_m": 18.562697749507283,
+        "unquant_vel_p95_mms": 3.840407490744386,
+        "quant_pos_p95_m": 18.623848843189833,
+        "quant_vel_p95_mms": 3.8347123600279955,
+        "ig_bits_per_arc": 3546,
+        "offset_bits_per_arc": 3162,
+        "rice_bits_per_arc": 4465.5,
         "eval_ops_total": 1415
       },
       {
-        "scheme": "Eq-Mod-Time (1,0)",
+        "scheme": "Eq-Mod-Time (2,0)",
         "total_freqs": 60,
         "amp_order": 2,
         "phase_order": 0,
@@ -2202,17 +2202,17 @@
         "delta_x_m": 0.2,
         "n_params_per_arc": 402,
         "max_cond": 531.4053495489494,
-        "unquant_pos_p95_m": 16.1981478392381,
-        "unquant_vel_p95_mms": 4.295549635683145,
-        "quant_pos_p95_m": 16.307670160305275,
-        "quant_vel_p95_mms": 4.310411242862748,
-        "ig_bits_per_arc": 3516,
-        "offset_bits_per_arc": 3132,
-        "rice_bits_per_arc": 4591.0,
+        "unquant_pos_p95_m": 17.10200013692865,
+        "unquant_vel_p95_mms": 4.388037096190769,
+        "quant_pos_p95_m": 17.137592354029408,
+        "quant_vel_p95_mms": 4.399270726652844,
+        "ig_bits_per_arc": 3697,
+        "offset_bits_per_arc": 3308,
+        "rice_bits_per_arc": 4622.0,
         "eval_ops_total": 1265
       },
       {
-        "scheme": "Eq-Mod-Time (1,0)",
+        "scheme": "Eq-Mod-Time (2,0)",
         "total_freqs": 90,
         "amp_order": 2,
         "phase_order": 0,
@@ -2220,13 +2220,13 @@
         "delta_x_m": 0.2,
         "n_params_per_arc": 582,
         "max_cond": 13937.664613954135,
-        "unquant_pos_p95_m": 3.157811949134528,
-        "unquant_vel_p95_mms": 0.844750063931946,
-        "quant_pos_p95_m": 3.3131581921349196,
-        "quant_vel_p95_mms": 0.8911977444499746,
-        "ig_bits_per_arc": 4424,
-        "offset_bits_per_arc": 3878,
-        "rice_bits_per_arc": 5851.0,
+        "unquant_pos_p95_m": 3.140871082361807,
+        "unquant_vel_p95_mms": 0.8437758764778143,
+        "quant_pos_p95_m": 3.391681670173703,
+        "quant_vel_p95_mms": 0.9049418392409262,
+        "ig_bits_per_arc": 4647,
+        "offset_bits_per_arc": 4097,
+        "rice_bits_per_arc": 5914.5,
         "eval_ops_total": 1775
       },
       {
@@ -2236,13 +2236,13 @@
         "n_segments_per_arc": 1,
         "delta_x_m": 1.0,
         "n_params_per_arc": 69,
-        "unquant_pos_p95_m": 76657.93368999915,
-        "unquant_vel_p95_mms": 22862.576899045886,
-        "quant_pos_p95_m": 76657.70027187251,
-        "quant_vel_p95_mms": 22862.47115701007,
-        "ig_bits_per_arc": 1010,
-        "offset_bits_per_arc": 948,
-        "rice_bits_per_arc": 1175.0,
+        "unquant_pos_p95_m": 85420.7770357582,
+        "unquant_vel_p95_mms": 25339.60647494762,
+        "quant_pos_p95_m": 85422.00609381565,
+        "quant_vel_p95_mms": 25339.75085094791,
+        "ig_bits_per_arc": 1002,
+        "offset_bits_per_arc": 940,
+        "rice_bits_per_arc": 1171.0,
         "eval_ops_total": 408
       },
       {
@@ -2251,13 +2251,13 @@
         "n_segments_per_arc": 3,
         "delta_x_m": 1.0,
         "n_params_per_arc": 153,
-        "unquant_pos_p95_m": 4162519.597770247,
-        "unquant_vel_p95_mms": 1162517.825551542,
-        "quant_pos_p95_m": 4162520.5470347283,
-        "quant_vel_p95_mms": 1162517.8523633804,
-        "ig_bits_per_arc": 2554,
-        "offset_bits_per_arc": 2401,
-        "rice_bits_per_arc": 3362.5,
+        "unquant_pos_p95_m": 4162461.2966296882,
+        "unquant_vel_p95_mms": 1162531.280250867,
+        "quant_pos_p95_m": 4162459.8925267034,
+        "quant_vel_p95_mms": 1162531.3498898202,
+        "ig_bits_per_arc": 2374,
+        "offset_bits_per_arc": 2221,
+        "rice_bits_per_arc": 3363.5,
         "eval_ops_total": 246
       }
     ],
@@ -2270,14 +2270,14 @@
         "poly_order": 8,
         "delta_x_m": 1.0,
         "n_params_per_arc": 514,
-        "max_cond": 6011757.449007079,
-        "unquant_pos_p95_m": 640.70102628217,
-        "unquant_vel_p95_mms": 140.8648538461247,
-        "quant_pos_p95_m": 638.9472572770611,
-        "quant_vel_p95_mms": 140.74926091459037,
-        "ig_bits_per_arc": 5548,
-        "offset_bits_per_arc": 5063,
-        "rice_bits_per_arc": 6845.5,
+        "max_cond": 5999030.892505971,
+        "unquant_pos_p95_m": 703.8172144544689,
+        "unquant_vel_p95_mms": 194.04569232633153,
+        "quant_pos_p95_m": 702.7618361556184,
+        "quant_vel_p95_mms": 193.9638585888706,
+        "ig_bits_per_arc": 5689,
+        "offset_bits_per_arc": 5203,
+        "rice_bits_per_arc": 6898.5,
         "eval_ops_total": 1426
       },
       {
@@ -2288,14 +2288,14 @@
         "poly_order": 8,
         "delta_x_m": 0.5,
         "n_params_per_arc": 742,
-        "max_cond": 1372733646.4282317,
-        "unquant_pos_p95_m": 67.87059533840652,
-        "unquant_vel_p95_mms": 13.783340941922832,
-        "quant_pos_p95_m": 67.81766561862555,
-        "quant_vel_p95_mms": 13.760079781597822,
-        "ig_bits_per_arc": 10022,
-        "offset_bits_per_arc": 9310,
-        "rice_bits_per_arc": 11781.5,
+        "max_cond": 1350797217.8433733,
+        "unquant_pos_p95_m": 75.04200347659211,
+        "unquant_vel_p95_mms": 16.44367272190849,
+        "quant_pos_p95_m": 75.23697855110906,
+        "quant_vel_p95_mms": 16.479086971941502,
+        "ig_bits_per_arc": 9995,
+        "offset_bits_per_arc": 9276,
+        "rice_bits_per_arc": 11841.5,
         "eval_ops_total": 1882
       },
       {
@@ -2305,13 +2305,13 @@
         "n_segments_per_arc": 1,
         "delta_x_m": 1.0,
         "n_params_per_arc": 75,
-        "unquant_pos_p95_m": 606677.6008895893,
-        "unquant_vel_p95_mms": 194501.90775271613,
-        "quant_pos_p95_m": 606677.8338079585,
-        "quant_vel_p95_mms": 194502.38477028,
-        "ig_bits_per_arc": 1286,
-        "offset_bits_per_arc": 1218,
-        "rice_bits_per_arc": 1477.5,
+        "unquant_pos_p95_m": 608799.188800424,
+        "unquant_vel_p95_mms": 203131.82663801638,
+        "quant_pos_p95_m": 608797.9344947898,
+        "quant_vel_p95_mms": 203131.79085857057,
+        "ig_bits_per_arc": 1283,
+        "offset_bits_per_arc": 1215,
+        "rice_bits_per_arc": 1458.0,
         "eval_ops_total": 440
       },
       {
@@ -2320,13 +2320,13 @@
         "n_segments_per_arc": 3,
         "delta_x_m": 1.0,
         "n_params_per_arc": 153,
-        "unquant_pos_p95_m": 8021592.242278584,
-        "unquant_vel_p95_mms": 1594904.9188513078,
-        "quant_pos_p95_m": 8021591.870427792,
-        "quant_vel_p95_mms": 1594904.9954197123,
-        "ig_bits_per_arc": 3258,
-        "offset_bits_per_arc": 3105,
-        "rice_bits_per_arc": 3588.5,
+        "unquant_pos_p95_m": 8015591.44378196,
+        "unquant_vel_p95_mms": 1603866.0413790317,
+        "quant_pos_p95_m": 8015590.494549393,
+        "quant_vel_p95_mms": 1603866.087544598,
+        "ig_bits_per_arc": 2960,
+        "offset_bits_per_arc": 2807,
+        "rice_bits_per_arc": 3547.5,
         "eval_ops_total": 246
       }
     ],
@@ -2339,14 +2339,14 @@
         "poly_order": 8,
         "delta_x_m": 1.0,
         "n_params_per_arc": 514,
-        "max_cond": 8488494.356750404,
-        "unquant_pos_p95_m": 2567.1206917973072,
-        "unquant_vel_p95_mms": 297.8381850579091,
-        "quant_pos_p95_m": 2568.8073563992025,
-        "quant_vel_p95_mms": 298.35590002137644,
-        "ig_bits_per_arc": 7238,
-        "offset_bits_per_arc": 6741,
-        "rice_bits_per_arc": 8382.5,
+        "max_cond": 8339603.852306909,
+        "unquant_pos_p95_m": 2771.4800572026747,
+        "unquant_vel_p95_mms": 340.27650918907875,
+        "quant_pos_p95_m": 2770.1116242484313,
+        "quant_vel_p95_mms": 340.2017804654322,
+        "ig_bits_per_arc": 7276,
+        "offset_bits_per_arc": 6775,
+        "rice_bits_per_arc": 8403.5,
         "eval_ops_total": 1426
       },
       {
@@ -2357,14 +2357,14 @@
         "poly_order": 8,
         "delta_x_m": 0.5,
         "n_params_per_arc": 742,
-        "max_cond": 6450675824.266177,
-        "unquant_pos_p95_m": 280.70085363048514,
-        "unquant_vel_p95_mms": 27.153060446493075,
-        "quant_pos_p95_m": 281.4938679053914,
-        "quant_vel_p95_mms": 27.10168668024974,
-        "ig_bits_per_arc": 12494,
-        "offset_bits_per_arc": 11767,
-        "rice_bits_per_arc": 14308.5,
+        "max_cond": 5348056141.085883,
+        "unquant_pos_p95_m": 300.8472235986377,
+        "unquant_vel_p95_mms": 32.22836276802261,
+        "quant_pos_p95_m": 301.4159087627059,
+        "quant_vel_p95_mms": 32.27572460229305,
+        "ig_bits_per_arc": 12177,
+        "offset_bits_per_arc": 11453,
+        "rice_bits_per_arc": 14223.5,
         "eval_ops_total": 1882
       },
       {
@@ -2374,13 +2374,13 @@
         "n_segments_per_arc": 1,
         "delta_x_m": 1.0,
         "n_params_per_arc": 75,
-        "unquant_pos_p95_m": 3433886.5182019323,
-        "unquant_vel_p95_mms": 695950.7680736195,
-        "quant_pos_p95_m": 3433886.0274699056,
-        "quant_vel_p95_mms": 695950.7673563339,
-        "ig_bits_per_arc": 1564,
-        "offset_bits_per_arc": 1496,
-        "rice_bits_per_arc": 1734.0,
+        "unquant_pos_p95_m": 3218928.149168131,
+        "unquant_vel_p95_mms": 546374.8268827517,
+        "quant_pos_p95_m": 3218927.3498809193,
+        "quant_vel_p95_mms": 546374.1864281943,
+        "ig_bits_per_arc": 1522,
+        "offset_bits_per_arc": 1454,
+        "rice_bits_per_arc": 1716.5,
         "eval_ops_total": 440
       },
       {
@@ -2389,13 +2389,13 @@
         "n_segments_per_arc": 3,
         "delta_x_m": 1.0,
         "n_params_per_arc": 153,
-        "unquant_pos_p95_m": 4945031.3756154245,
-        "unquant_vel_p95_mms": 918511.0091706351,
-        "quant_pos_p95_m": 4945031.099165447,
-        "quant_vel_p95_mms": 918511.0626554117,
-        "ig_bits_per_arc": 3192,
-        "offset_bits_per_arc": 3039,
-        "rice_bits_per_arc": 3746.5,
+        "unquant_pos_p95_m": 4991910.672310493,
+        "unquant_vel_p95_mms": 946094.3298318596,
+        "quant_pos_p95_m": 4991911.309395216,
+        "quant_vel_p95_mms": 946094.2901306562,
+        "ig_bits_per_arc": 2975,
+        "offset_bits_per_arc": 2822,
+        "rice_bits_per_arc": 3737.0,
         "eval_ops_total": 246
       }
     ]
@@ -2544,78 +2544,78 @@
           "label": "Fourier (0,0) F=60",
           "n_params": 162,
           "max_cond": 5.008206830792522,
-          "unquant_pos_p95_m": 48.46269510708545,
-          "unquant_vel_p95_mms": 10.333464891511547,
-          "quant_pos_p95_m": 48.61115710311726,
-          "quant_vel_p95_mms": 10.289570137263027,
-          "ig_bits": 1619,
-          "offset_bits": 1463
+          "unquant_pos_p95_m": 56.9391708253052,
+          "unquant_vel_p95_mms": 12.663903394015739,
+          "quant_pos_p95_m": 56.82125895057377,
+          "quant_vel_p95_mms": 12.653334862703645,
+          "ig_bits": 1780,
+          "offset_bits": 1621
         },
         {
           "label": "ChebMod (1,0) F=30",
           "n_params": 162,
           "max_cond": 16.32918369727435,
-          "unquant_pos_p95_m": 78.40945391666939,
-          "unquant_vel_p95_mms": 13.96545761681841,
-          "quant_pos_p95_m": 78.40577279733608,
-          "quant_vel_p95_mms": 13.99284797755583,
-          "ig_bits": 1710,
-          "offset_bits": 1553
+          "unquant_pos_p95_m": 69.45772900144387,
+          "unquant_vel_p95_mms": 12.396896065455184,
+          "quant_pos_p95_m": 69.50079024864577,
+          "quant_vel_p95_mms": 12.416850073483912,
+          "ig_bits": 1857,
+          "offset_bits": 1699
         },
         {
           "label": "ChebMod (2,0) F=20",
           "n_params": 162,
           "max_cond": 17.241976874758763,
-          "unquant_pos_p95_m": 57.228094841632,
-          "unquant_vel_p95_mms": 11.408651588943782,
-          "quant_pos_p95_m": 57.26301460581385,
-          "quant_vel_p95_mms": 11.405231382830383,
-          "ig_bits": 1638,
-          "offset_bits": 1479
+          "unquant_pos_p95_m": 69.24248614397344,
+          "unquant_vel_p95_mms": 16.355650084210748,
+          "quant_pos_p95_m": 69.29046791681115,
+          "quant_vel_p95_mms": 16.36505108381565,
+          "ig_bits": 1800,
+          "offset_bits": 1642
         },
         {
           "label": "PhaseMod (0,1) F=40",
           "n_params": 162,
-          "max_cond": 3.2125406860918178,
-          "unquant_pos_p95_m": 75.92269965471637,
-          "unquant_vel_p95_mms": 21.245934297568738,
-          "quant_pos_p95_m": 75.8203788912403,
-          "quant_vel_p95_mms": 21.26207633598866,
-          "ig_bits": 1648,
-          "offset_bits": 1492
+          "max_cond": 4.435264281290514,
+          "unquant_pos_p95_m": 76.57174339359,
+          "unquant_vel_p95_mms": 20.870548188877354,
+          "quant_pos_p95_m": 76.51007033349859,
+          "quant_vel_p95_mms": 20.860118948121936,
+          "ig_bits": 1846,
+          "offset_bits": 1687
         },
         {
           "label": "BothMod (1,1) F=24",
           "n_params": 162,
-          "max_cond": 16.567358247046283,
-          "unquant_pos_p95_m": 109.78903146823899,
-          "unquant_vel_p95_mms": 25.369307717977218,
-          "quant_pos_p95_m": 109.92654186811464,
-          "quant_vel_p95_mms": 25.370195693642703,
-          "ig_bits": 1662,
-          "offset_bits": 1503
+          "max_cond": 18.86170433106725,
+          "unquant_pos_p95_m": 100.32948844579208,
+          "unquant_vel_p95_mms": 23.069979341217852,
+          "quant_pos_p95_m": 100.34649401460041,
+          "quant_vel_p95_mms": 23.06123036071537,
+          "ig_bits": 1790,
+          "offset_bits": 1632
         },
         {
           "label": "Poisson (1,0) F=30",
           "n_params": 162,
           "max_cond": 103.44784409724001,
-          "unquant_pos_p95_m": 78.40945443181359,
-          "unquant_vel_p95_mms": 13.965457783980721,
-          "quant_pos_p95_m": 78.4123395418026,
-          "quant_vel_p95_mms": 13.962055838659364,
-          "ig_bits": 1819,
-          "offset_bits": 1661
+          "unquant_pos_p95_m": 69.45772919447508,
+          "unquant_vel_p95_mms": 12.396896202642992,
+          "quant_pos_p95_m": 69.47886820436369,
+          "quant_vel_p95_mms": 12.410039094409093,
+          "ig_bits": 1964,
+          "offset_bits": 1805
         },
         {
           "label": "Poisson (2,0) F=20",
           "n_params": 162,
           "max_cond": 103.71069115293781,
-          "unquant_pos_p95_m": 57.2280950622448,
-          "unquant_vel_p95_mms": 11.40865162521081,
-          "quant_pos_p95_m": 57.1512435535522,
-          "quant_vel_p95_mms": 11.371857695301992,
-          "ig_bits": 1801,
-          "offset_bits": 1642
+          "unquant_pos_p95_m": 69.2424863548492,
+          "unquant_vel_p95_mms": 16.35565009911444,
+          "quant_pos_p95_m": 69.21938913028477,
+          "quant_vel_p95_mms": 16.376689782664425,
+          "ig_bits": 1967,
+          "offset_bits": 1808
         }
       ],
       "elfo_30h_5d": [
@@ -2692,25 +2692,25 @@
         "n_orbits": 1.0,
         "m_A": 3,
         "ratio_mA_per_orbit": 3.0,
-        "max_cond": 6.747708846988659e+16,
-        "pos_p95_m": 0.03821352524892754,
-        "vel_p95_mms": 0.0036331414837529503
+        "max_cond": 6.60725629677977e+16,
+        "pos_p95_m": 0.03935558353874229,
+        "vel_p95_mms": 0.0036898047716322725
       },
       {
         "n_orbits": 1.0,
         "m_A": 4,
         "ratio_mA_per_orbit": 4.0,
-        "max_cond": 2.008873871654933e+17,
-        "pos_p95_m": 0.03075144253635687,
-        "vel_p95_mms": 0.0038343924937163493
+        "max_cond": 9.307364435475778e+16,
+        "pos_p95_m": 0.02996633533037063,
+        "vel_p95_mms": 0.0037593123131637704
       },
       {
         "n_orbits": 1.0,
         "m_A": 5,
         "ratio_mA_per_orbit": 5.0,
-        "max_cond": 1.8693774501411005e+17,
-        "pos_p95_m": 0.03324877893812729,
-        "vel_p95_mms": 0.003987409829878962
+        "max_cond": 6.131092287917663e+17,
+        "pos_p95_m": 0.0329064407895449,
+        "vel_p95_mms": 0.003970885141676007
       },
       {
         "n_orbits": 2.0,
@@ -2740,25 +2740,25 @@
         "n_orbits": 2.0,
         "m_A": 3,
         "ratio_mA_per_orbit": 1.5,
-        "max_cond": 2.280142682897925e+16,
-        "pos_p95_m": 5.304350240510603,
-        "vel_p95_mms": 0.41112462941973776
+        "max_cond": 1.5772223564667204e+16,
+        "pos_p95_m": 5.305655206142721,
+        "vel_p95_mms": 0.4111978977209693
       },
       {
         "n_orbits": 2.0,
         "m_A": 4,
         "ratio_mA_per_orbit": 2.0,
-        "max_cond": 4.074299773878014e+16,
-        "pos_p95_m": 3.019567206830136,
-        "vel_p95_mms": 0.24534039796635718
+        "max_cond": 3.1354761906825464e+16,
+        "pos_p95_m": 3.021794389984958,
+        "vel_p95_mms": 0.24497138111962904
       },
       {
         "n_orbits": 2.0,
         "m_A": 5,
         "ratio_mA_per_orbit": 2.5,
-        "max_cond": 4.227707364160281e+16,
-        "pos_p95_m": 2.979252640852735,
-        "vel_p95_mms": 0.2421882009742025
+        "max_cond": 4.545343529580521e+16,
+        "pos_p95_m": 2.9793592012250847,
+        "vel_p95_mms": 0.24232244411635875
       },
       {
         "n_orbits": 3.0,
@@ -2788,25 +2788,25 @@
         "n_orbits": 3.0,
         "m_A": 3,
         "ratio_mA_per_orbit": 1.0,
-        "max_cond": 3895586798885560.5,
-        "pos_p95_m": 14.080299254291733,
-        "vel_p95_mms": 1.356496053381306
+        "max_cond": 3812737069348747.0,
+        "pos_p95_m": 14.043759113549559,
+        "vel_p95_mms": 1.3500140463849026
       },
       {
         "n_orbits": 3.0,
         "m_A": 4,
         "ratio_mA_per_orbit": 1.3333333333333333,
-        "max_cond": 1.186096701607758e+16,
-        "pos_p95_m": 7.584896662540979,
-        "vel_p95_mms": 0.6535662943193931
+        "max_cond": 1.1430869089368794e+16,
+        "pos_p95_m": 6.6286165892649755,
+        "vel_p95_mms": 0.8207861316124424
       },
       {
         "n_orbits": 3.0,
         "m_A": 5,
         "ratio_mA_per_orbit": 1.6666666666666667,
-        "max_cond": 1.883836089392215e+16,
-        "pos_p95_m": 6.046467472203027,
-        "vel_p95_mms": 0.5923785581785992
+        "max_cond": 1.6658729979554016e+16,
+        "pos_p95_m": 6.037985549966885,
+        "vel_p95_mms": 0.5915430959026645
       },
       {
         "n_orbits": 4.0,
@@ -2836,25 +2836,25 @@
         "n_orbits": 4.0,
         "m_A": 3,
         "ratio_mA_per_orbit": 0.75,
-        "max_cond": 16827119.118667975,
-        "pos_p95_m": 24.769771154231282,
-        "vel_p95_mms": 2.5099343393748006
+        "max_cond": 191097.39879148777,
+        "pos_p95_m": 25.804025158331186,
+        "vel_p95_mms": 2.838110614089149
       },
       {
         "n_orbits": 4.0,
         "m_A": 4,
         "ratio_mA_per_orbit": 1.0,
-        "max_cond": 2613254431913161.0,
-        "pos_p95_m": 14.557624208651337,
-        "vel_p95_mms": 1.203108119348279
+        "max_cond": 335755034073809.5,
+        "pos_p95_m": 14.549297126436196,
+        "vel_p95_mms": 1.2028047369644697
       },
       {
         "n_orbits": 4.0,
         "m_A": 5,
         "ratio_mA_per_orbit": 1.25,
-        "max_cond": 5215781978142654.0,
-        "pos_p95_m": 9.014693358269007,
-        "vel_p95_mms": 0.6522528185317013
+        "max_cond": 5059644259363302.0,
+        "pos_p95_m": 9.016581008615312,
+        "vel_p95_mms": 0.6522702741588149
       },
       {
         "n_orbits": 5.6,
@@ -2884,25 +2884,25 @@
         "n_orbits": 5.6,
         "m_A": 3,
         "ratio_mA_per_orbit": 0.5357142857142857,
-        "max_cond": 19.723361165733532,
-        "pos_p95_m": 300.0902614146401,
-        "vel_p95_mms": 27.306076007079614
+        "max_cond": 18.828930641043637,
+        "pos_p95_m": 633.3158570847714,
+        "vel_p95_mms": 52.63156837638034
       },
       {
         "n_orbits": 5.6,
         "m_A": 4,
         "ratio_mA_per_orbit": 0.7142857142857143,
-        "max_cond": 204.22804605069626,
-        "pos_p95_m": 35.903121112030135,
-        "vel_p95_mms": 3.7109452118457478
+        "max_cond": 52.15117509337313,
+        "pos_p95_m": 51.63726213701984,
+        "vel_p95_mms": 7.769851579953385
       },
       {
         "n_orbits": 5.6,
         "m_A": 5,
         "ratio_mA_per_orbit": 0.8928571428571429,
-        "max_cond": 488154668690.0582,
-        "pos_p95_m": 27.65289760328442,
-        "vel_p95_mms": 2.8028745583344192
+        "max_cond": 23859056.550166853,
+        "pos_p95_m": 30.58874060498308,
+        "vel_p95_mms": 3.1088041138404523
       }
     ]
   },
@@ -2916,13 +2916,13 @@
       "quant_vel_p95_mms": 2.5014179965443217,
       "pw_ig_6h_quant_pos_p95_m": 0.2951278474836096,
       "pw_ig_6h_quant_vel_p95_mms": 0.6050571604394421,
-      "pw_ig_lnis_quant_pos_p95_m": 4.0548014740908105,
-      "pw_ig_lnis_quant_vel_p95_mms": 6.6494290729155905,
+      "pw_ig_lnis_quant_pos_p95_m": 6.278010819046905,
+      "pw_ig_lnis_quant_vel_p95_mms": 7.9791108284989125,
       "bits_per_day": {
         "pw_ig_6h": 3452.0,
         "pw_ig_6h_offset": 3252.0,
-        "pw_ig_lnis_fixed": 1952.0,
-        "pw_ig_lnis_offset": 1800.0,
+        "pw_ig_lnis_fixed": 1772.0,
+        "pw_ig_lnis_offset": 1628.0,
         "eqmod_fixed_ig": 396.2857142857143,
         "eqmod_fixed_offset": 357.14285714285717,
         "eqmod_column_rice": 398.07142857142856,
@@ -2945,8 +2945,8 @@
       "homogeneous_ratios": {
         "fixed_vs_pw_ig_6h_fixed": 8.710886806056237,
         "offset_vs_pw_ig_6h_offset": 9.105599999999999,
-        "fixed_vs_pw_ig_lnis_fixed": 4.9257390050468635,
-        "offset_vs_pw_ig_lnis_offset": 5.04
+        "fixed_vs_pw_ig_lnis_fixed": 4.4715212689257395,
+        "offset_vs_pw_ig_lnis_offset": 4.5584
       }
     },
     "polar_6h_14x2d": {
@@ -2958,13 +2958,13 @@
       "quant_vel_p95_mms": 1.0662893059943588,
       "pw_ig_6h_quant_pos_p95_m": 0.29116276917818157,
       "pw_ig_6h_quant_vel_p95_mms": 0.5995513521493927,
-      "pw_ig_lnis_quant_pos_p95_m": 4.019433850290816,
-      "pw_ig_lnis_quant_vel_p95_mms": 6.61124433199628,
+      "pw_ig_lnis_quant_pos_p95_m": 6.203965246216584,
+      "pw_ig_lnis_quant_vel_p95_mms": 7.8482115224063635,
       "bits_per_day": {
         "pw_ig_6h": 3480.0,
         "pw_ig_6h_offset": 3280.0,
-        "pw_ig_lnis_fixed": 1972.0,
-        "pw_ig_lnis_offset": 1824.0,
+        "pw_ig_lnis_fixed": 1792.0,
+        "pw_ig_lnis_offset": 1640.0,
         "eqmod_fixed_ig": 1161.0,
         "eqmod_fixed_offset": 1048.0,
         "eqmod_column_rice": 1007.1428571428571,
@@ -2987,8 +2987,8 @@
       "homogeneous_ratios": {
         "fixed_vs_pw_ig_6h_fixed": 2.9974160206718348,
         "offset_vs_pw_ig_6h_offset": 3.1297709923664123,
-        "fixed_vs_pw_ig_lnis_fixed": 1.698535745047373,
-        "offset_vs_pw_ig_lnis_offset": 1.7404580152671756
+        "fixed_vs_pw_ig_lnis_fixed": 1.5434969853574505,
+        "offset_vs_pw_ig_lnis_offset": 1.5648854961832062
       }
     },
     "elfo_12h_lnss": {
@@ -3000,13 +3000,13 @@
       "quant_vel_p95_mms": 2.556402621122836,
       "pw_ig_6h_quant_pos_p95_m": 2.659158289380469,
       "pw_ig_6h_quant_vel_p95_mms": 6.374062250337106,
-      "pw_ig_lnis_quant_pos_p95_m": 5.316320584474576,
-      "pw_ig_lnis_quant_vel_p95_mms": 10.81156648398753,
+      "pw_ig_lnis_quant_pos_p95_m": 5.700760570796998,
+      "pw_ig_lnis_quant_vel_p95_mms": 8.0357948416467,
       "bits_per_day": {
         "pw_ig_6h": 3736.0,
         "pw_ig_6h_offset": 3560.0,
-        "pw_ig_lnis_fixed": 2332.0,
-        "pw_ig_lnis_offset": 2180.0,
+        "pw_ig_lnis_fixed": 2272.0,
+        "pw_ig_lnis_offset": 2096.0,
         "eqmod_fixed_ig": 1373.2,
         "eqmod_fixed_offset": 1251.0,
         "eqmod_column_rice": 1336.8799999999999,
@@ -3029,8 +3029,8 @@
       "homogeneous_ratios": {
         "fixed_vs_pw_ig_6h_fixed": 2.7206524905330616,
         "offset_vs_pw_ig_6h_offset": 2.84572342126299,
-        "fixed_vs_pw_ig_lnis_fixed": 1.6982231284590736,
-        "offset_vs_pw_ig_lnis_offset": 1.7426059152677857
+        "fixed_vs_pw_ig_lnis_fixed": 1.6545295659772792,
+        "offset_vs_pw_ig_lnis_offset": 1.6754596322941646
       }
     },
     "elfo_30h_lcrns": {
@@ -3042,13 +3042,13 @@
       "quant_vel_p95_mms": 4.264850877280413,
       "pw_ig_6h_quant_pos_p95_m": 0.48580391871472256,
       "pw_ig_6h_quant_vel_p95_mms": 1.0291782671499459,
-      "pw_ig_lnis_quant_pos_p95_m": 22.51491161342309,
-      "pw_ig_lnis_quant_vel_p95_mms": 30.93224674240337,
+      "pw_ig_lnis_quant_pos_p95_m": 15.350462123994218,
+      "pw_ig_lnis_quant_vel_p95_mms": 9.641121593688247,
       "bits_per_day": {
         "pw_ig_6h": 3704.0,
         "pw_ig_6h_offset": 3516.0,
-        "pw_ig_lnis_fixed": 1628.0,
-        "pw_ig_lnis_offset": 1528.0,
+        "pw_ig_lnis_fixed": 1684.0,
+        "pw_ig_lnis_offset": 1572.0,
         "eqmod_fixed_ig": 1355.0,
         "eqmod_fixed_offset": 1256.142857142857,
         "eqmod_column_rice": 1375.5,
@@ -3071,8 +3071,8 @@
       "homogeneous_ratios": {
         "fixed_vs_pw_ig_6h_fixed": 2.7335793357933578,
         "offset_vs_pw_ig_6h_offset": 2.7990446946434666,
-        "fixed_vs_pw_ig_lnis_fixed": 1.2014760147601475,
-        "offset_vs_pw_ig_lnis_offset": 1.2164221539861253
+        "fixed_vs_pw_ig_lnis_fixed": 1.2428044280442805,
+        "offset_vs_pw_ig_lnis_offset": 1.2514500170590244
       }
     }
   },
@@ -3093,64 +3093,64 @@
       "eq_mod_scheme": "Eq-Mod-Time (1,0)",
       "eq_mod_poly_order": 6,
       "ig_6h_pos_err_m": [
-        7.37974204854441,
-        479.69236157280193,
-        23922.214723856334,
-        4394781.3658698,
-        184275508.6723656,
-        372399591651.121,
-        3105651521249184.0,
-        7.772998175562646e+19
+        11.679199971244964,
+        1955.8468950174554,
+        238229.5028345451,
+        145561982.92230195,
+        14592467352.706715,
+        179337070199037.8,
+        1.2485195381985726e+19,
+        3.3592993335637083e+24
       ],
       "ig_6h_med_m": [
-        7.37974204854441,
-        479.69236157280193,
-        23922.214723856334,
-        4394781.3658698,
-        184275508.6723656,
-        372399591651.121,
-        3105651521249184.0,
-        7.772998175562646e+19
+        11.679199971244964,
+        1955.8468950174554,
+        238229.5028345451,
+        145561982.92230195,
+        14592467352.706715,
+        179337070199037.8,
+        1.2485195381985726e+19,
+        3.3592993335637083e+24
       ],
       "ig_6h_p95_m": [
-        11.678795236692075,
-        755.3991485896831,
-        38442.66613593773,
-        7272754.556969624,
-        310904196.6675287,
-        642068197932.7145,
-        5383319568201690.0,
-        1.3432829263650034e+20
+        16.27261914769478,
+        2618.165283148995,
+        314620.7460503893,
+        189880302.74279833,
+        18868609272.121223,
+        222557641998161.1,
+        1.5277338955645209e+19,
+        4.101605846997672e+24
       ],
       "eq_mod_long_pos_err_m": [
-        17.00125728631523,
-        22.300620322856016,
-        35.700306584372214,
-        34.5848291244602,
-        22.48744881400596,
-        32.9093843848937,
-        90.2118348554304,
-        339.7191557139706
+        25.697288156743546,
+        31.18341011335926,
+        30.499228088134686,
+        45.60058936909453,
+        39.81030007198656,
+        60.15418415353255,
+        110.36766980507863,
+        201.2890729849116
       ],
       "eq_mod_med_m": [
-        17.00125728631523,
-        22.300620322856016,
-        35.700306584372214,
-        34.5848291244602,
-        22.48744881400596,
-        32.9093843848937,
-        90.2118348554304,
-        339.7191557139706
+        25.697288156743546,
+        31.18341011335926,
+        30.499228088134686,
+        45.60058936909453,
+        39.81030007198656,
+        60.15418415353255,
+        110.36766980507863,
+        201.2890729849116
       ],
       "eq_mod_p95_m": [
-        30.071327184481493,
-        39.15263152093984,
-        45.732295489626686,
-        50.15693394708092,
-        39.82701384758794,
-        50.599638064164814,
-        122.79474550932011,
-        508.6386236569038
+        50.639064291005084,
+        47.02374001858579,
+        73.91167961628562,
+        85.3414139122404,
+        61.40115773325217,
+        95.39632913895866,
+        237.45576070292498,
+        927.5876640836617
       ]
     },
     "elfo_12h_lnss": {
@@ -3169,24 +3169,24 @@
       "eq_mod_scheme": "Eq-Mod-E",
       "eq_mod_poly_order": 9,
       "ig_6h_pos_err_m": [
-        3.6270286685547664,
-        128.09365147808006,
-        4014.078945620674,
-        187926.77656953866,
-        3092555.49170601,
-        1133218602.9763794,
-        1281618670942.8203,
-        2803986843609678.0
+        5.342037878401898,
+        251.2133451591448,
+        8631.435031695966,
+        314246.76821869443,
+        4437481.111805679,
+        1382632409.5620847,
+        1454881896544.1387,
+        3130322348709557.5
       ],
       "ig_6h_med_m": [
-        3.6270286685547664,
-        128.09365147808006,
-        4014.078945620674,
-        187926.77656953866,
-        3092555.49170601,
-        1133218602.9763794,
-        1281618670942.8203,
-        2803986843609678.0
+        5.342037878401898,
+        251.2133451591448,
+        8631.435031695966,
+        314246.76821869443,
+        4437481.111805679,
+        1382632409.5620847,
+        1454881896544.1387,
+        3130322348709557.5
       ],
       "ig_6h_p95_m": [
         77.82846092443103,
@@ -3361,34 +3361,34 @@
       "eq_mod_scheme": "Eq-Mod-E",
       "eq_mod_poly_order": 10,
       "ig_6h_pos_err_m": [
-        0.0012680071502405384,
-        0.02593960179441225,
-        0.5141382213229716,
-        31.278255348923686,
-        627.6216564799759,
-        312711.32026590756,
-        534642880.7444741,
-        2352238774163.6934
+        0.0008178925471385857,
+        0.02380161068058327,
+        0.7742967521108824,
+        79.8059100155184,
+        2164.152552689054,
+        1772847.431270412,
+        5054433662.920927,
+        38151596286178.44
       ],
       "ig_6h_med_m": [
-        0.0012680071502405384,
-        0.02593960179441225,
-        0.5141382213229716,
-        31.278255348923686,
-        627.6216564799759,
-        312711.32026590756,
-        534642880.7444741,
-        2352238774163.6934
+        0.0008178925471385857,
+        0.02380161068058327,
+        0.7742967521108824,
+        79.8059100155184,
+        2164.152552689054,
+        1772847.431270412,
+        5054433662.920927,
+        38151596286178.44
       ],
       "ig_6h_p95_m": [
-        11.186626146110497,
-        414.2635126552733,
-        11611.919690168801,
-        911984.6639193735,
-        20257181.830142733,
-        10901954162.5928,
-        18554305157573.57,
-        7.753826333672798e+16
+        10.05526709931112,
+        471.1875275096162,
+        16798.50249039458,
+        1834913.8458334885,
+        51498491.61350392,
+        44193685124.31933,
+        129432368545289.44,
+        9.878574848714008e+17
       ],
       "eq_mod_long_pos_err_m": [
         67.36810656456225,
@@ -3647,24 +3647,33 @@
       "cheb_euler_zyz": {
         "deg3": {
           "n_params": 12,
-          "bits_total": 225,
-          "bits_per_day": 32.142857142857146,
-          "pos_p95_m": 11.096484720084996,
-          "vel_p95_mms": 3.309290983127583
+          "bits_total": 215,
+          "fixed_bits": 215,
+          "offset_bits": 185,
+          "bits_per_day": 30.714285714285715,
+          "offset_bits_per_day": 26.428571428571427,
+          "pos_p95_m": 9.004423303146632,
+          "vel_p95_mms": 2.65849300841505
         },
         "deg4": {
           "n_params": 15,
-          "bits_total": 254,
-          "bits_per_day": 36.285714285714285,
-          "pos_p95_m": 0.9498067348353756,
-          "vel_p95_mms": 0.2762902792993012
+          "bits_total": 244,
+          "fixed_bits": 244,
+          "offset_bits": 211,
+          "bits_per_day": 34.857142857142854,
+          "offset_bits_per_day": 30.142857142857142,
+          "pos_p95_m": 1.393004679270271,
+          "vel_p95_mms": 0.40628515942736776
         },
         "deg5": {
           "n_params": 18,
-          "bits_total": 273,
-          "bits_per_day": 39.0,
-          "pos_p95_m": 0.23527944925566482,
-          "vel_p95_mms": 0.06785114267390158
+          "bits_total": 264,
+          "fixed_bits": 264,
+          "offset_bits": 228,
+          "bits_per_day": 37.714285714285715,
+          "offset_bits_per_day": 32.57142857142857,
+          "pos_p95_m": 0.3363208628671326,
+          "vel_p95_mms": 0.09866788212103274
         }
       }
     },
@@ -3677,24 +3686,33 @@
       "cheb_euler_zyz": {
         "deg3": {
           "n_params": 12,
-          "bits_total": 233,
-          "bits_per_day": 15.533333333333333,
-          "pos_p95_m": 121.02600114083971,
-          "vel_p95_mms": 35.75562128877317
+          "bits_total": 212,
+          "fixed_bits": 212,
+          "offset_bits": 179,
+          "bits_per_day": 14.133333333333333,
+          "offset_bits_per_day": 11.933333333333334,
+          "pos_p95_m": 151.3189700368166,
+          "vel_p95_mms": 43.83578059949426
         },
         "deg4": {
           "n_params": 15,
-          "bits_total": 272,
-          "bits_per_day": 18.133333333333333,
-          "pos_p95_m": 32.456284498487584,
-          "vel_p95_mms": 9.450045024837353
+          "bits_total": 243,
+          "fixed_bits": 243,
+          "offset_bits": 208,
+          "bits_per_day": 16.2,
+          "offset_bits_per_day": 13.866666666666667,
+          "pos_p95_m": 42.14354320064719,
+          "vel_p95_mms": 12.211269458798089
         },
         "deg5": {
           "n_params": 18,
-          "bits_total": 306,
-          "bits_per_day": 20.4,
-          "pos_p95_m": 6.5773831011666,
-          "vel_p95_mms": 1.8819401762671748
+          "bits_total": 270,
+          "fixed_bits": 270,
+          "offset_bits": 233,
+          "bits_per_day": 18.0,
+          "offset_bits_per_day": 15.533333333333333,
+          "pos_p95_m": 10.043504701257188,
+          "vel_p95_mms": 2.910595710270633
         }
       }
     },
@@ -3707,24 +3725,33 @@
       "cheb_euler_zyz": {
         "deg3": {
           "n_params": 12,
-          "bits_total": 228,
-          "bits_per_day": 45.6,
-          "pos_p95_m": 6.121466473717442,
-          "vel_p95_mms": 0.5882974105021583
+          "bits_total": 219,
+          "fixed_bits": 219,
+          "offset_bits": 190,
+          "bits_per_day": 43.8,
+          "offset_bits_per_day": 38.0,
+          "pos_p95_m": 5.842698429305672,
+          "vel_p95_mms": 0.6853368642135811
         },
         "deg4": {
           "n_params": 15,
-          "bits_total": 254,
-          "bits_per_day": 50.8,
-          "pos_p95_m": 0.43079069224967387,
-          "vel_p95_mms": 0.0790208789956408
+          "bits_total": 244,
+          "fixed_bits": 244,
+          "offset_bits": 212,
+          "bits_per_day": 48.8,
+          "offset_bits_per_day": 42.4,
+          "pos_p95_m": 0.7135334549975095,
+          "vel_p95_mms": 0.08960909322257914
         },
         "deg5": {
           "n_params": 18,
-          "bits_total": 269,
-          "bits_per_day": 53.8,
-          "pos_p95_m": 0.12369552267673416,
-          "vel_p95_mms": 0.024488470482425258
+          "bits_total": 260,
+          "fixed_bits": 260,
+          "offset_bits": 225,
+          "bits_per_day": 52.0,
+          "offset_bits_per_day": 45.0,
+          "pos_p95_m": 0.40975466271784095,
+          "vel_p95_mms": 0.05416125009470947
         }
       }
     },
@@ -3737,24 +3764,33 @@
       "cheb_euler_zyz": {
         "deg3": {
           "n_params": 12,
-          "bits_total": 245,
-          "bits_per_day": 16.333333333333332,
-          "pos_p95_m": 310.93876718816875,
-          "vel_p95_mms": 40.78876389137204
+          "bits_total": 231,
+          "fixed_bits": 231,
+          "offset_bits": 198,
+          "bits_per_day": 15.4,
+          "offset_bits_per_day": 13.2,
+          "pos_p95_m": 388.2395576624016,
+          "vel_p95_mms": 40.62563059066219
         },
         "deg4": {
           "n_params": 15,
-          "bits_total": 287,
-          "bits_per_day": 19.133333333333333,
-          "pos_p95_m": 75.63823474803199,
-          "vel_p95_mms": 7.3749304617084634
+          "bits_total": 266,
+          "fixed_bits": 266,
+          "offset_bits": 231,
+          "bits_per_day": 17.733333333333334,
+          "offset_bits_per_day": 15.4,
+          "pos_p95_m": 98.5866327993987,
+          "vel_p95_mms": 10.87433597949202
         },
         "deg5": {
           "n_params": 18,
-          "bits_total": 324,
-          "bits_per_day": 21.6,
-          "pos_p95_m": 16.73563321252566,
-          "vel_p95_mms": 2.2436209444077218
+          "bits_total": 298,
+          "fixed_bits": 298,
+          "offset_bits": 261,
+          "bits_per_day": 19.866666666666667,
+          "offset_bits_per_day": 17.4,
+          "pos_p95_m": 24.318140610574023,
+          "vel_p95_mms": 2.5159478282769028
         }
       }
     },
@@ -3767,24 +3803,33 @@
       "cheb_euler_zyz": {
         "deg3": {
           "n_params": 12,
-          "bits_total": 240,
-          "bits_per_day": 48.0,
-          "pos_p95_m": 8.427792816040437,
-          "vel_p95_mms": 0.6450780535214286
+          "bits_total": 224,
+          "fixed_bits": 224,
+          "offset_bits": 195,
+          "bits_per_day": 44.8,
+          "offset_bits_per_day": 39.0,
+          "pos_p95_m": 7.791639187322762,
+          "vel_p95_mms": 0.5922470324276095
         },
         "deg4": {
           "n_params": 15,
-          "bits_total": 269,
-          "bits_per_day": 53.8,
-          "pos_p95_m": 0.6964373518620819,
-          "vel_p95_mms": 0.05121830662660308
+          "bits_total": 250,
+          "fixed_bits": 250,
+          "offset_bits": 218,
+          "bits_per_day": 50.0,
+          "offset_bits_per_day": 43.6,
+          "pos_p95_m": 1.003934551833305,
+          "vel_p95_mms": 0.06866342073279799
         },
         "deg5": {
           "n_params": 18,
-          "bits_total": 287,
-          "bits_per_day": 57.4,
-          "pos_p95_m": 0.15359400885442304,
-          "vel_p95_mms": 0.010181210496109214
+          "bits_total": 267,
+          "fixed_bits": 267,
+          "offset_bits": 232,
+          "bits_per_day": 53.4,
+          "offset_bits_per_day": 46.4,
+          "pos_p95_m": 0.6095049039890837,
+          "vel_p95_mms": 0.03922690292077839
         }
       }
     },
@@ -3797,24 +3842,33 @@
       "cheb_euler_zyz": {
         "deg3": {
           "n_params": 12,
-          "bits_total": 242,
-          "bits_per_day": 34.57142857142857,
-          "pos_p95_m": 28.83014950191399,
-          "vel_p95_mms": 1.6864615022102534
+          "bits_total": 234,
+          "fixed_bits": 234,
+          "offset_bits": 203,
+          "bits_per_day": 33.42857142857143,
+          "offset_bits_per_day": 29.0,
+          "pos_p95_m": 35.21459293777505,
+          "vel_p95_mms": 2.0006956806468588
         },
         "deg4": {
           "n_params": 15,
-          "bits_total": 274,
-          "bits_per_day": 39.142857142857146,
-          "pos_p95_m": 3.126625067236205,
-          "vel_p95_mms": 0.2419143551961974
+          "bits_total": 266,
+          "fixed_bits": 266,
+          "offset_bits": 232,
+          "bits_per_day": 38.0,
+          "offset_bits_per_day": 33.142857142857146,
+          "pos_p95_m": 5.172781240932838,
+          "vel_p95_mms": 0.30898873843422864
         },
         "deg5": {
           "n_params": 18,
-          "bits_total": 297,
-          "bits_per_day": 42.42857142857143,
-          "pos_p95_m": 0.3895130673379643,
-          "vel_p95_mms": 0.026036926026308797
+          "bits_total": 290,
+          "fixed_bits": 290,
+          "offset_bits": 253,
+          "bits_per_day": 41.42857142857143,
+          "offset_bits_per_day": 36.142857142857146,
+          "pos_p95_m": 0.7703425057060495,
+          "vel_p95_mms": 0.06348105078907162
         }
       }
     },
@@ -3827,24 +3881,33 @@
       "cheb_euler_zyz": {
         "deg3": {
           "n_params": 12,
-          "bits_total": 259,
-          "bits_per_day": 17.266666666666666,
-          "pos_p95_m": 259.07900885740014,
-          "vel_p95_mms": 15.00805401360717
+          "bits_total": 245,
+          "fixed_bits": 245,
+          "offset_bits": 208,
+          "bits_per_day": 16.333333333333332,
+          "offset_bits_per_day": 13.866666666666667,
+          "pos_p95_m": 544.7692386921182,
+          "vel_p95_mms": 23.5513919505957
         },
         "deg4": {
           "n_params": 15,
-          "bits_total": 300,
-          "bits_per_day": 20.0,
-          "pos_p95_m": 72.63218994450256,
-          "vel_p95_mms": 3.762702388056921
+          "bits_total": 287,
+          "fixed_bits": 287,
+          "offset_bits": 248,
+          "bits_per_day": 19.133333333333333,
+          "offset_bits_per_day": 16.533333333333335,
+          "pos_p95_m": 133.8209874888839,
+          "vel_p95_mms": 7.196038255927575
         },
         "deg5": {
           "n_params": 18,
-          "bits_total": 337,
-          "bits_per_day": 22.466666666666665,
-          "pos_p95_m": 24.234452071983238,
-          "vel_p95_mms": 1.4091786678658116
+          "bits_total": 312,
+          "fixed_bits": 312,
+          "offset_bits": 271,
+          "bits_per_day": 20.8,
+          "offset_bits_per_day": 18.066666666666666,
+          "pos_p95_m": 29.98246631169956,
+          "vel_p95_mms": 1.7099864606306705
         }
       }
     }

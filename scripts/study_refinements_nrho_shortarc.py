@@ -36,6 +36,7 @@ from compare_lunanet_methods import (  # noqa: E402
     _fit_time_modulated_window,
     _quantize_encode_decode_models,
     _sample_mci_states,
+    fit_quantize_zyz_ensemble,
 )
 
 from ephem_comp.fitting.anomaly_modulated import fit_equinoctial_anomaly_modulated  # noqa: E402
@@ -168,6 +169,9 @@ def _run_part_a_loose_dx(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
                     r["off_bpd"] = r["offset_bits_per_arc"] / dur_days
                     pw_rows.append(r)
 
+        zyz_res = fit_quantize_zyz_ensemble(c, wins, deg=4, delta_pos_m=0.2, fit_stride=5)
+        zyz_coeffs = zyz_res["decoded_coeffs"]
+
         eq_rows: list[dict[str, Any]] = []
         if orb_name == "polar_6h":
             for tf in (36, 60):
@@ -183,6 +187,7 @@ def _run_part_a_loose_dx(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
                         poly_order=6,
                         delta_pos_m=dx,
                         fit_stride=2,
+                        zyz_coeffs_per_arc=zyz_coeffs,
                     )
                     r["arc_days"] = dur_days
                     r["ig_bpd"] = r["ig_bits_per_arc"] / dur_days
@@ -195,7 +200,7 @@ def _run_part_a_loose_dx(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
                 he, ma, po = list(range(1, 13)), [4, 4, 4, 4, 3, 3, 3, 3, 2, 2, 1, 1], 9
             else:
                 he, ma, po = list(range(1, 15)), [4, 4, 4, 4, 4, 3, 3, 3, 3, 2, 2, 1, 1, 1], 10
-            for dx in (0.05, 0.5, 1.0, 2.0, 3.0):
+            for dx in (0.05, 0.5, 1.0, 1.5, 2.0, 3.0):
                 r = _fit_anomaly_modulated_window(
                     c,
                     wins,
@@ -207,6 +212,7 @@ def _run_part_a_loose_dx(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
                     delta_pos_m=dx,
                     carrier_type="eccentric",
                     fit_stride=2,
+                    zyz_coeffs_per_arc=zyz_coeffs,
                 )
                 r["arc_days"] = dur_days
                 r["ig_bpd"] = r["ig_bits_per_arc"] / dur_days
@@ -216,6 +222,14 @@ def _run_part_a_loose_dx(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
         best_pw_lnis = _best_compliant(pw_rows, lnis=True)
         best_pw_pos40 = _best_compliant(pw_rows, lnis=False)
         best_eq_lnis = _best_compliant(eq_rows, lnis=True)
+        eq_zyz_cand = [
+            r
+            for r in eq_rows
+            if r["quant_pos_p95_with_zyz_m"] <= 40.0 and r["quant_vel_p95_with_zyz_mms"] <= 10.0
+        ]
+        best_eq_lnis_zyz = (
+            min(eq_zyz_cand, key=lambda r: r["ig_bits_per_arc"]) if eq_zyz_cand else None
+        )
         matched_pos_pw = [
             r
             for r in pw_rows
@@ -227,14 +241,26 @@ def _run_part_a_loose_dx(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
             else best_pw_pos40
         )
 
+        zyz_meta = {
+            "n_params": zyz_res["n_params"],
+            "fixed_bits": zyz_res["fixed_bits"],
+            "offset_bits": zyz_res["offset_bits"],
+            "fixed_bpd": zyz_res["fixed_bits"] / dur_days,
+            "offset_bpd": zyz_res["offset_bits"] / dur_days,
+            "pos_p95_m": zyz_res["pos_p95_m"],
+            "vel_p95_mms": zyz_res["vel_p95_mms"],
+        }
+
         out[orb_name] = {
             "dur_days": dur_days,
+            "zyz_orientation_deg4": zyz_meta,
             "pw_ig_sweep": pw_rows,
             "eq_mod_sweep": eq_rows,
             "best_pw_ig_lnis_v5": best_pw_lnis,
             "best_pw_ig_pos_only_40m": best_pw_pos40,
             "best_pw_ig_matched_pos_10_40m": best_pw_matched,
             "best_eq_mod_lnis_v5": best_eq_lnis,
+            "best_eq_mod_lnis_v5_with_zyz": best_eq_lnis_zyz,
             "lnis_ig_ratio": (
                 best_pw_lnis["ig_bpd"] / best_eq_lnis["ig_bpd"]
                 if best_pw_lnis and best_eq_lnis
@@ -243,6 +269,31 @@ def _run_part_a_loose_dx(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
             "lnis_off_ratio": (
                 best_pw_lnis["off_bpd"] / best_eq_lnis["off_bpd"]
                 if best_pw_lnis and best_eq_lnis
+                else None
+            ),
+            "lnis_ig_ratio_with_zyz_constellation": (
+                best_pw_lnis["ig_bpd"] / best_eq_lnis_zyz["ig_bpd"]
+                if best_pw_lnis and best_eq_lnis_zyz
+                else None
+            ),
+            "lnis_off_ratio_with_zyz_constellation": (
+                best_pw_lnis["off_bpd"] / best_eq_lnis_zyz["off_bpd"]
+                if best_pw_lnis and best_eq_lnis_zyz
+                else None
+            ),
+            "lnis_ig_ratio_with_zyz_standalone": (
+                best_pw_lnis["ig_bpd"] / (best_eq_lnis_zyz["ig_bpd"] + zyz_meta["fixed_bpd"])
+                if best_pw_lnis and best_eq_lnis_zyz
+                else None
+            ),
+            "lnis_off_ratio_with_zyz_standalone": (
+                best_pw_lnis["off_bpd"] / (best_eq_lnis_zyz["off_bpd"] + zyz_meta["offset_bpd"])
+                if best_pw_lnis and best_eq_lnis_zyz
+                else None
+            ),
+            "zyz_overhead_pct_of_eqmod_fixed": (
+                100.0 * zyz_meta["fixed_bits"] / best_eq_lnis_zyz["ig_bits_per_arc"]
+                if best_eq_lnis_zyz
                 else None
             ),
             "matched_pos_ig_ratio": (
@@ -517,25 +568,42 @@ def _run_part_c_nrho(nrho_cache: OrbitTruthCache) -> dict[str, Any]:
     hyp = int(np.sum(0.5 * speeds2 - GRGM900C_MU_M3S2 / radii_m >= 0.0))
     es = []
     a_km = []
+    inc_deg = []
     for idx in range(0, len(radii_m), 30):
         oe = cartesian_to_keplerian(
             nrho_cache.r_mci_1m[idx], nrho_cache.v_mci_1m[idx], GRGM900C_MU_M3S2
         )
         a_km.append(oe[0] / 1_000.0)
         es.append(oe[1])
-    mins_d = [
-        float(i / 1_440.0)
+        inc_deg.append(math.degrees(oe[2]))
+    mins_idx = [
+        i
         for i in range(1, len(rs_km) - 1)
         if rs_km[i] < rs_km[i - 1] and rs_km[i] < rs_km[i + 1]
     ]
+    maxs_idx = [
+        i
+        for i in range(1, len(rs_km) - 1)
+        if rs_km[i] > rs_km[i - 1] and rs_km[i] > rs_km[i + 1]
+    ]
+    mins_d = [float(i / 1_440.0) for i in mins_idx]
+    peri_r = [float(rs_km[i]) for i in mins_idx]
+    apo_r = [float(rs_km[i]) for i in maxs_idx]
     mean_period_d = float(np.mean(np.diff(mins_d))) if len(mins_d) >= 2 else 6.56
     stats = {
         "r_min_km": float(np.min(rs_km)),
         "r_max_km": float(np.max(rs_km)),
+        "perilune_r_min_km": float(min(peri_r)) if peri_r else float(np.min(rs_km)),
+        "perilune_r_max_km": float(max(peri_r)) if peri_r else float(np.min(rs_km)),
+        "apolune_r_min_km": float(min(apo_r)) if apo_r else float(np.max(rs_km)),
+        "apolune_r_max_km": float(max(apo_r)) if apo_r else float(np.max(rs_km)),
         "e_osc_min": float(min(es)),
         "e_osc_max": float(max(es)),
         "a_osc_min_km": float(min(a_km)),
+        "a_osc_median_km": float(np.median(a_km)),
         "a_osc_max_km": float(max(a_km)),
+        "inc_mci_min_deg": float(min(inc_deg)),
+        "inc_mci_max_deg": float(max(inc_deg)),
         "perilune_days": mins_d,
         "mean_period_days": mean_period_d,
         "hyperbolic_samples": hyp,
@@ -555,7 +623,7 @@ def _run_part_c_nrho(nrho_cache: OrbitTruthCache) -> dict[str, Any]:
                 "amp_order": 0,
             },
             {
-                "label": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0)",
+                "label": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)",
                 "mode": "oe_u",
                 "poly_order": 7,
                 "harmonics": [1, 2, 3],
@@ -563,7 +631,7 @@ def _run_part_c_nrho(nrho_cache: OrbitTruthCache) -> dict[str, Any]:
                 "rcond": 1e-4,
             },
             {
-                "label": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
+                "label": "OE+Cart+Four+u (p=9 k=[2] mA=2)",
                 "mode": "oe_u",
                 "poly_order": 9,
                 "harmonics": [2],
@@ -1010,7 +1078,7 @@ def _plot_fig_nrho(part_c: dict[str, Any], out_path: Path) -> None:
     plot_names = [
         ("IG (oe_cheby_fourier o=13)", "#1f77b4", "o-"),
         ("IG (cheby_only o=18)", "#7f7f7f", "^--"),
-        ("OE+Cart Mod-u (p=7 k=[1,2,3] mA=0)", "#d62728", "*-"),
+        ("OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)", "#d62728", "*-"),
         ("PureCart Mod-E (p=10 k=[1,2] mA=1)", "#2ca02c", "s--"),
     ]
     for sch, col, fmt in plot_names:

@@ -709,6 +709,14 @@ def _run_table2_comparison(caches: dict[str, OrbitCache]) -> dict[str, Any]:
             margin_bits_unbounded=1,
             use_physical_bounds=True,
         )
+        ex_emp = _exact_end_to_end_eval(
+            cache,
+            fit_min,
+            models,
+            perturbation_scale=0.5,
+            margin_bits_unbounded=1,
+            use_physical_bounds=False,
+        )
         ex_s = _exact_end_to_end_eval(
             cache,
             fit_min,
@@ -733,11 +741,14 @@ def _run_table2_comparison(caches: dict[str, OrbitCache]) -> dict[str, Any]:
             "quant_vel_p95_mms": ex_p["quant_vel_p95_mms"],
             "primary_ig_bits": ex_p["ig_bits"],
             "primary_offset_bits": ex_p["offset_bits"],
+            "empirical_half_lsb_ig_bits": ex_emp["ig_bits"],
+            "empirical_half_lsb_offset_bits": ex_emp["offset_bits"],
             "secondary_ig_bits": ex_s["ig_bits"],
             "secondary_offset_bits": ex_s["offset_bits"],
             "pos_ratio_unquant_vs_ref": unq_pos / ref.pos_p95_m,
             "vel_ratio_unquant_vs_ref": unq_vel / ref.vel_p95_mms,
             "bit_diff_primary_ig_vs_ref": ex_p["ig_bits"] - ref.bits,
+            "bit_diff_empirical_half_lsb_vs_ref": ex_emp["ig_bits"] - ref.bits,
             "max_cond": float(max(conds)),
         }
     return out

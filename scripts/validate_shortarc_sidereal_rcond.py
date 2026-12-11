@@ -67,10 +67,10 @@ _ORBIT_LABELS: dict[str, str] = {
 # Strongest Iiyama & Gao (2026) order fitting strictly within <= 900 fixed bits
 # over the full 27.32-day sidereal month at dx = 0.02 m (aligns with or exceeds Table I).
 _IG_BASELINE_SPECS: dict[str, tuple[IiyamaGaoMode, int]] = {
-    "polar_6h": ("oe_cheby", 17),
+    "polar_6h": ("oe_cheby", 21),
     "elfo_12h_lnss": ("oe_cheby_fourier", 13),
     "elfo_24h_lcns": ("oe_cheby_fourier", 13),
-    "elfo_30h_lcrns": ("oe_cheby_fourier", 14),
+    "elfo_30h_lcrns": ("oe_cheby_fourier", 15),
 }
 _OUT_DIR = Path(__file__).resolve().parents[1] / "data" / "processed" / "lunanet"
 
@@ -136,6 +136,7 @@ def _eval_ig_row(
     ig_mode: IiyamaGaoMode,
     ig_order: int,
     dx_values: tuple[float, ...],
+    rcond: float = 1e-5,
 ) -> dict[str, Any]:
     """Fit IG baseline once and evaluate quantized performance across delta_pos values."""
     ig_mods: list[IiyamaGaoEphemerisModel] = [
@@ -146,7 +147,7 @@ def _eval_ig_row(
             cheby_order=ig_order,
             r_pai_mid_m=rpai_m,
             v_pai_mid_mps=vpai_m,
-            rcond=1e-6,
+            rcond=rcond,
         )
         for t_f, rp_f, _, rpai_m, vpai_m in arc_inputs
     ]
@@ -170,6 +171,7 @@ def _eval_ig_row(
         }
     return {
         "scheme": f"IG ({ig_mode} o={ig_order})",
+        "rcond": rcond,
         "n_params": ig_mods[0].total_parameters(),
         "eval_ops": ig_mods[0].eval_ops_count()["total"],
         "max_cond": max(m.condition_number for m in ig_mods),
@@ -237,9 +239,9 @@ def _eval_oecart_row(
 
 
 def _oecart_configs_for_orbit(orb_name: str, ig_order: int) -> list[dict[str, Any]]:
-    """Return canonical equal-P and LNIS-budget OE+Cart Mod-u configs for an orbit."""
+    """Return canonical equal-P and LNIS-budget OE+Cart+Four+u configs for an orbit."""
     if orb_name == "polar_6h":
-        # IG-Cheb (o=17) has P = 6 + 3*(17+1) = 60; p=11, K={1,2,3}, mA=0 also has P=60!
+        # IG-Cheb (o=21) has P = 6 + 3*(21+1) = 72; p=15, K={1,2,3}, mA=0 also has P=72.
         p_match = ig_order - 6
         n_match = 6 + 3 * (p_match + 1 + 6)
         p_lnis = p_match - 2
@@ -247,14 +249,14 @@ def _oecart_configs_for_orbit(orb_name: str, ig_order: int) -> list[dict[str, An
         return [
             {
                 "key": "equal_p",
-                "label": f"OE+Cart Mod-u (p={p_match} k=[1,2,3] mA=0, P={n_match})",
+                "label": f"OE+Cart+Four+u (p={p_match} k=[1,2,3] mA=0, P={n_match})",
                 "poly_order": p_match,
                 "harmonics": [1, 2, 3],
                 "amp_order": 0,
             },
             {
                 "key": "lnis_budget",
-                "label": f"OE+Cart Mod-u (p={p_lnis} k=[1,2,3] mA=0, P={n_lnis})",
+                "label": f"OE+Cart+Four+u (p={p_lnis} k=[1,2,3] mA=0, P={n_lnis})",
                 "poly_order": p_lnis,
                 "harmonics": [1, 2, 3],
                 "amp_order": 0,
@@ -263,28 +265,29 @@ def _oecart_configs_for_orbit(orb_name: str, ig_order: int) -> list[dict[str, An
     p_match = ig_order - 4
     # Highest polynomial degree fitting strictly within <= 900 fixed bits at 360 min (dx=0.02 m)
     p_lnis_6h = {"elfo_12h_lnss": 8, "elfo_24h_lcns": 7, "elfo_30h_lcrns": 8}[orb_name]
-    p_lnis_8h = ig_order - 7  # compact degree for 480-min (8 h) arcs within <= 900 bits
+    # Compact degree for 480-min (8 h) arcs within/near <= 900 fixed bits (dx=0.02 m)
+    p_lnis_8h = {"elfo_12h_lnss": 6, "elfo_24h_lcns": 6, "elfo_30h_lcrns": 7}[orb_name]
     n_match = 6 + 3 * (p_match + 1 + 6)
     n_lnis_6h = 6 + 3 * (p_lnis_6h + 1 + 6)
     n_lnis_8h = 6 + 3 * (p_lnis_8h + 1 + 6)
     return [
         {
             "key": "equal_p",
-            "label": f"OE+Cart Mod-u (p={p_match} k=[1,2,3] mA=0, P={n_match})",
+            "label": f"OE+Cart+Four+u (p={p_match} k=[1,2,3] mA=0, P={n_match})",
             "poly_order": p_match,
             "harmonics": [1, 2, 3],
             "amp_order": 0,
         },
         {
             "key": "lnis_6h",
-            "label": f"OE+Cart Mod-u (p={p_lnis_6h} k=[1,2,3] mA=0, P={n_lnis_6h})",
+            "label": f"OE+Cart+Four+u (p={p_lnis_6h} k=[1,2,3] mA=0, P={n_lnis_6h})",
             "poly_order": p_lnis_6h,
             "harmonics": [1, 2, 3],
             "amp_order": 0,
         },
         {
             "key": "lnis_8h",
-            "label": f"OE+Cart Mod-u (p={p_lnis_8h} k=[1,2,3] mA=0, P={n_lnis_8h})",
+            "label": f"OE+Cart+Four+u (p={p_lnis_8h} k=[1,2,3] mA=0, P={n_lnis_8h})",
             "poly_order": p_lnis_8h,
             "harmonics": [1, 2, 3],
             "amp_order": 0,
@@ -475,8 +478,8 @@ def _plot_validation_figure(
         ax_vel.loglog(rc_vals, v_1o, "s--", color=col, lw=1.2, alpha=0.65)
         ax_vel.axhline(ig_27["quant_vel_p95_mms"], color=col, ls=":", lw=1.3, alpha=0.8)
 
-    ax_pos.axvline(1e-4, color="#333333", ls="-.", lw=1.2, alpha=0.75)
-    ax_vel.axvline(1e-4, color="#333333", ls="-.", lw=1.2, alpha=0.75)
+    ax_pos.axvline(1e-5, color="#333333", ls="-.", lw=1.2, alpha=0.75)
+    ax_vel.axvline(1e-5, color="#333333", ls="-.", lw=1.2, alpha=0.75)
     ax_pos.set_title("A. 360 min Equal-P Pos P95 vs rcond (dotted = IG 27.3 d)")
     ax_pos.set_xlabel("SVD rcond threshold")
     ax_pos.set_ylabel("Quantized PA Pos P95 [m] (dx=0.01 m)")
@@ -502,8 +505,8 @@ def _plot_validation_figure(
         )
 
     ax_bits.axhline(900, color="#c1121f", ls="--", lw=1.6, label="LNIS 900-bit limit")
-    ax_bits.axvline(1e-4, color="#333333", ls="-.", lw=1.2, alpha=0.75)
-    ax_bits.set_title("C. 27.3 d Fixed Bits vs rcond (LNIS-budget OE+Cart Mod-u)")
+    ax_bits.axvline(1e-5, color="#333333", ls="-.", lw=1.2, alpha=0.75)
+    ax_bits.set_title("C. 27.3 d Fixed Bits vs rcond (LNIS-budget OE+Cart+Four+u)")
     ax_bits.set_xlabel("SVD rcond threshold")
     ax_bits.set_ylabel("Quantized Fixed-Length Bits (IG layout)")
     ax_bits.grid(True, which="both", ls=":", alpha=0.5)
@@ -527,7 +530,9 @@ def _plot_validation_figure(
         ax_dur.semilogy(durs, ig_p, "s--", color=col, lw=1.4, alpha=0.75, label=f"{lbl} IG")
         ax_dur.semilogy(durs, cart_p, "o-", color=col, lw=2.0, label=f"{lbl} OE+Cart")
 
-    ax_dur.set_title("D. 27.3 d Sidereal Month: IG vs Equal-P OE+Cart (rcond=1e-4, dx=0.01 m)")
+    ax_dur.set_title(
+        "D. 27.3 d Sidereal Month: IG vs Equal-P OE+Cart+Four+u (rcond=1e-5, dx=0.01 m)"
+    )
     ax_dur.set_xlabel("Arc duration [min]")
     ax_dur.set_xticks(durs)
     ax_dur.set_ylabel("Quantized PA Pos P95 [m]")
@@ -585,7 +590,7 @@ def main() -> None:
                         )
                     print(line)
 
-    print("\n--- Experiment 2 (27.32 d Sidereal Month across 240/360/480 min, rcond=1e-4) ---")
+    print("\n--- Experiment 2 (27.32 d Sidereal Month across 240/360/480 min, rcond=1e-5) ---")
     for orb_name in _TABLE1_ORBITS:
         for fit_min in (240, 360, 480):
             blk = exp2[orb_name][f"{fit_min}min"]

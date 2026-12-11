@@ -242,6 +242,213 @@ def _quantize_encode_decode_models(
     )
 
 
+def _eval_zyz_rot_and_rate_batch(
+    tau: np.ndarray,
+    coeffs_q: np.ndarray,
+    dtau_dt: float,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Vectorized MCI->PA rotation matrix R(t) and dR/dt from ZYZ Chebyshev coefficients."""
+    deg = coeffs_q.shape[0] - 1
+    vmat = np.polynomial.chebyshev.chebvander(tau, deg)
+    ang = vmat @ coeffs_q
+    dcoeffs = np.polynomial.chebyshev.chebder(coeffs_q, axis=0)
+    dang = (np.polynomial.chebyshev.chebvander(tau, deg - 1) @ dcoeffs) * dtau_dt
+
+    a, b, g = ang[:, 0], ang[:, 1], ang[:, 2]
+    da, db, dg = dang[:, 0], dang[:, 1], dang[:, 2]
+    ca, sa = np.cos(a), np.sin(a)
+    cb, sb = np.cos(b), np.sin(b)
+    cg, sg = np.cos(g), np.sin(g)
+
+    n = len(tau)
+    ra = np.zeros((n, 3, 3), dtype=np.float64)
+    ra[:, 0, 0] = ca
+    ra[:, 0, 1] = -sa
+    ra[:, 1, 0] = sa
+    ra[:, 1, 1] = ca
+    ra[:, 2, 2] = 1.0
+
+    rb = np.zeros((n, 3, 3), dtype=np.float64)
+    rb[:, 0, 0] = cb
+    rb[:, 0, 2] = sb
+    rb[:, 1, 1] = 1.0
+    rb[:, 2, 0] = -sb
+    rb[:, 2, 2] = cb
+
+    rg = np.zeros((n, 3, 3), dtype=np.float64)
+    rg[:, 0, 0] = cg
+    rg[:, 0, 1] = -sg
+    rg[:, 1, 0] = sg
+    rg[:, 1, 1] = cg
+    rg[:, 2, 2] = 1.0
+
+    dra = np.zeros((n, 3, 3), dtype=np.float64)
+    dra[:, 0, 0] = -sa * da
+    dra[:, 0, 1] = -ca * da
+    dra[:, 1, 0] = ca * da
+    dra[:, 1, 1] = -sa * da
+
+    drb = np.zeros((n, 3, 3), dtype=np.float64)
+    drb[:, 0, 0] = -sb * db
+    drb[:, 0, 2] = cb * db
+    drb[:, 2, 0] = -cb * db
+    drb[:, 2, 2] = -sb * db
+
+    drg = np.zeros((n, 3, 3), dtype=np.float64)
+    drg[:, 0, 0] = -sg * dg
+    drg[:, 0, 1] = -cg * dg
+    drg[:, 1, 0] = cg * dg
+    drg[:, 1, 1] = -sg * dg
+
+    rab = ra @ rb
+    rot = rab @ rg
+    drot = (dra @ rb) @ rg + (ra @ drb) @ rg + rab @ drg
+    return rot, drot
+
+
+def fit_quantize_zyz_ensemble(
+    cache: OrbitTruthCache,
+    windows_min: list[tuple[int, int]],
+    *,
+    deg: int = 4,
+    delta_pos_m: float = 0.2,
+    fit_stride: int = 5,
+    margin_bits_unbounded: int = 1,
+    load_kernels: bool = True,
+) -> dict[str, Any]:
+    """Fit & quantize Chebyshev Euler-ZYZ MCI->PA polynomials using Sec. IV-B Fixed/Offset rules."""
+    coeffs_list: list[np.ndarray] = []
+    arc_data: list[tuple[np.ndarray, float, np.ndarray, np.ndarray, np.ndarray, np.ndarray]] = []
+
+    def _sample_arcs() -> None:
+        for w0, w1 in windows_min:
+            sl = slice(w0, w1 + 1, fit_stride)
+            ets = cache.t_grid_1m[sl]
+            r_mci = cache.r_mci_1m[sl]
+            v_mci = cache.v_mci_1m[sl]
+            r_pa = cache.r_pa_1m[sl]
+            v_pa = cache.v_pa_1m[sl]
+            zyz = np.empty((len(ets), 3), dtype=np.float64)
+            for i, et in enumerate(ets):
+                zyz[i] = _rot_to_zyz(
+                    np.asarray(spiceypy.pxform("J2000", "MOON_PA", float(et)), dtype=np.float64)
+                )
+            zyz[:, 0] = np.unwrap(zyz[:, 0])
+            zyz[:, 2] = np.unwrap(zyz[:, 2])
+            mid_idx = len(ets) // 2
+            for col in (0, 2):
+                shift = 2.0 * math.pi * round(float(zyz[mid_idx, col]) / (2.0 * math.pi))
+                zyz[:, col] -= shift
+            tau = 2.0 * (ets - ets[0]) / (ets[-1] - ets[0]) - 1.0
+            dtau_dt = 2.0 / float(ets[-1] - ets[0])
+            vmat = np.polynomial.chebyshev.chebvander(tau, deg)
+            coeffs, *_ = np.linalg.lstsq(vmat, zyz, rcond=None)
+            coeffs_list.append(coeffs)
+            arc_data.append((tau, dtau_dt, r_mci, v_mci, r_pa, v_pa))
+
+    if load_kernels:
+        with spice_kernels():
+            _sample_arcs()
+    else:
+        _sample_arcs()
+
+    # Sensitivity-allocated half-LSB binary resolution per coefficient (Sec. IV-A)
+    n_p = 3 * (deg + 1)
+    k_max = np.full(n_p, -60, dtype=np.int64)
+    for coeffs, (tau, dtau_dt, r_mci, _, _, _) in zip(coeffs_list, arc_data, strict=True):
+        step_s = max(1, len(tau) // 120)
+        tau_s = tau[::step_s]
+        r_mci_s = r_mci[::step_s]
+        rot0, _ = _eval_zyz_rot_and_rate_batch(tau_s, coeffs, dtau_dt)
+        r_pa0 = np.einsum("nij,nj->ni", rot0, r_mci_s)
+        r_max_arc = float(np.max(np.linalg.norm(r_mci_s, axis=1)))
+        k_init = int(math.ceil(-math.log2(max(2.0 * delta_pos_m / r_max_arc, 1e-16))))
+        for j in range(n_p):
+            row_idx, col_idx = divmod(j, 3)
+            k = k_init
+            for _ in range(30):
+                delta = 2.0 ** (-(k + 1))
+                worst = 0.0
+                for sgn in (-1.0, 1.0):
+                    c_pert = coeffs.copy()
+                    c_pert[row_idx, col_idx] += sgn * delta
+                    rot_p, _ = _eval_zyz_rot_and_rate_batch(tau_s, c_pert, dtau_dt)
+                    r_pa_p = np.einsum("nij,nj->ni", rot_p, r_mci_s)
+                    worst = max(worst, float(np.max(np.linalg.norm(r_pa_p - r_pa0, axis=1))))
+                if worst < delta_pos_m:
+                    delta_lo = 2.0 ** (-k)
+                    worst_lo = 0.0
+                    for sgn in (-1.0, 1.0):
+                        c_pert = coeffs.copy()
+                        c_pert[row_idx, col_idx] += sgn * delta_lo
+                        rot_p, _ = _eval_zyz_rot_and_rate_batch(tau_s, c_pert, dtau_dt)
+                        r_pa_p = np.einsum("nij,nj->ni", rot_p, r_mci_s)
+                        worst_lo = max(
+                            worst_lo, float(np.max(np.linalg.norm(r_pa_p - r_pa0, axis=1)))
+                        )
+                    if worst_lo < delta_pos_m:
+                        k -= 1
+                    else:
+                        break
+                else:
+                    k += 1
+            if k > k_max[j]:
+                k_max[j] = k
+
+    # Quantize & decode across ensemble, then count exact Sec. IV-B Fixed and Offset bits
+    flat_all = np.vstack([c.ravel() for c in coeffs_list])
+    scales = np.power(2.0, k_max.astype(np.float64))
+    q_all = np.rint(flat_all * scales[None, :]).astype(np.int64)
+    decoded_list = [
+        (q_all[i].astype(np.float64) / scales).reshape(deg + 1, 3) for i in range(len(coeffs_list))
+    ]
+
+    fixed_bits = 0
+    offset_bits = 0
+    for j in range(n_p):
+        row_idx, col_idx = divmod(j, 3)
+        q_col = q_all[:, j]
+        q_min, q_max = int(np.min(q_col)), int(np.max(q_col))
+        q_span = q_max - q_min
+        k_j = int(k_max[j])
+        if row_idx == 0:
+            phys_span = math.pi if col_idx == 1 else 2.0 * math.pi
+            sign_b = 0 if col_idx == 1 else 1
+            margin_b = 0
+            mag_b = max(1, int(math.ceil(math.log2(phys_span) + k_j)))
+            fixed_bits += mag_b + sign_b + margin_b
+        else:
+            vals = flat_all[:, j]
+            emp_span = float(np.max(vals) - np.min(vals))
+            if emp_span > 0.0:
+                mag_b = max(1, int(math.ceil(math.log2(emp_span) + k_j)))
+            else:
+                mag_b = max(1, int(abs(q_max)).bit_length())
+            sign_b = 0 if q_min >= 0 else 1
+            fixed_bits += mag_b + sign_b + margin_bits_unbounded
+        offset_bits += (q_span.bit_length() if q_span > 0 else 1) + margin_bits_unbounded
+
+    pe_all = []
+    ve_all = []
+    for coeffs_q, (tau, dtau_dt, r_mci, v_mci, r_pa, v_pa) in zip(
+        decoded_list, arc_data, strict=True
+    ):
+        rot_h, drot_h = _eval_zyz_rot_and_rate_batch(tau, coeffs_q, dtau_dt)
+        r_ch = np.einsum("nij,nj->ni", rot_h, r_mci)
+        v_ch = np.einsum("nij,nj->ni", rot_h, v_mci) + np.einsum("nij,nj->ni", drot_h, r_mci)
+        pe_all.append(np.linalg.norm(r_ch - r_pa, axis=1))
+        ve_all.append(np.linalg.norm(v_ch - v_pa, axis=1) * 1e3)
+
+    return {
+        "n_params": n_p,
+        "fixed_bits": int(fixed_bits),
+        "offset_bits": int(offset_bits),
+        "pos_p95_m": float(np.percentile(np.concatenate(pe_all), 95)),
+        "vel_p95_mms": float(np.percentile(np.concatenate(ve_all), 95)),
+        "decoded_coeffs": decoded_list,
+    }
+
+
 def _eval_models_in_pa(
     cache: OrbitTruthCache,
     models: list[EphemerisModel],
@@ -249,16 +456,23 @@ def _eval_models_in_pa(
     *,
     is_pa_native: bool,
     eval_stride: int = 1,
+    zyz_coeffs_per_arc: list[np.ndarray] | None = None,
 ) -> tuple[float, float, float, float]:
     """Evaluate pooled 95th-percentile and max PA pos/vel errors across windows."""
     pe_list = []
     ve_list = []
-    for mod, (m0, m1) in zip(models, windows_min, strict=True):
+    for idx_w, (mod, (m0, m1)) in enumerate(zip(models, windows_min, strict=True)):
         sl = slice(m0, m1 + 1, eval_stride)
         t_ev = cache.t_grid_1m[sl]
         rh, vh = mod.evaluate_cartesian(t_ev)
         if is_pa_native:
             rp_hat, vp_hat = rh, vh
+        elif zyz_coeffs_per_arc is not None:
+            tau = 2.0 * (t_ev - t_ev[0]) / (t_ev[-1] - t_ev[0]) - 1.0
+            dtau_dt = 2.0 / float(t_ev[-1] - t_ev[0])
+            rot_h, drot_h = _eval_zyz_rot_and_rate_batch(tau, zyz_coeffs_per_arc[idx_w], dtau_dt)
+            rp_hat = np.einsum("nij,nj->ni", rot_h, rh)
+            vp_hat = np.einsum("nij,nj->ni", rot_h, vh) + np.einsum("nij,nj->ni", drot_h, rh)
         else:
             rp_hat, vp_hat = cache.mci_to_pa_slice(m0, m1, eval_stride, rh, vh)
         rp_true = cache.r_pa_1m[sl]
@@ -404,6 +618,7 @@ def _fit_time_modulated_window(
     poly_order: int,
     delta_pos_m: float,
     fit_stride: int = 2,
+    zyz_coeffs_per_arc: list[np.ndarray] | None = None,
 ) -> dict[str, Any]:
     """Fit Eq-Four / Eq-Mod-Time with an out-of-sample catalog from ``cat_window_min``."""
     traj_cat = cache.slice_traj_mci(cat_window_min[0], cat_window_min[1], stride=fit_stride)
@@ -438,7 +653,7 @@ def _fit_time_modulated_window(
     )
     upos, uvel, _, _ = _eval_models_in_pa(cache, mods, eval_windows_min, is_pa_native=False)  # type: ignore[arg-type]
     qpos, qvel, _, _ = _eval_models_in_pa(cache, dec, eval_windows_min, is_pa_native=False)
-    return {
+    row_out: dict[str, Any] = {
         "scheme": scheme_name,
         "total_freqs": total_freqs,
         "amp_order": amp_order,
@@ -456,6 +671,17 @@ def _fit_time_modulated_window(
         "rice_bits_per_arc": rice_b,
         "eval_ops_total": mods[0].eval_ops_count()["total"],
     }
+    if zyz_coeffs_per_arc is not None:
+        qpos_z, qvel_z, _, _ = _eval_models_in_pa(
+            cache,
+            dec,
+            eval_windows_min,
+            is_pa_native=False,
+            zyz_coeffs_per_arc=zyz_coeffs_per_arc,
+        )
+        row_out["quant_pos_p95_with_zyz_m"] = qpos_z
+        row_out["quant_vel_p95_with_zyz_mms"] = qvel_z
+    return row_out
 
 
 def _fit_anomaly_modulated_window(
@@ -470,6 +696,7 @@ def _fit_anomaly_modulated_window(
     delta_pos_m: float,
     carrier_type: CarrierType = "eccentric",
     fit_stride: int = 2,
+    zyz_coeffs_per_arc: list[np.ndarray] | None = None,
 ) -> dict[str, Any]:
     """Fit Eq-Mod-E across multi-day windows, quantize (including 4 carrier params), verify PA."""
     mods: list[AnomalyModulatedEphemerisModel] = []
@@ -497,7 +724,7 @@ def _fit_anomaly_modulated_window(
     )
     upos, uvel, _, _ = _eval_models_in_pa(cache, mods, eval_windows_min, is_pa_native=False)  # type: ignore[arg-type]
     qpos, qvel, _, _ = _eval_models_in_pa(cache, dec, eval_windows_min, is_pa_native=False)
-    return {
+    row_out: dict[str, Any] = {
         "scheme": scheme_name,
         "carrier_type": carrier_type,
         "n_harmonics": len(harmonics_e),
@@ -515,6 +742,17 @@ def _fit_anomaly_modulated_window(
         "rice_bits_per_arc": rice_b,
         "eval_ops_total": mods[0].eval_ops_count()["total"],
     }
+    if zyz_coeffs_per_arc is not None:
+        qpos_z, qvel_z, _, _ = _eval_models_in_pa(
+            cache,
+            dec,
+            eval_windows_min,
+            is_pa_native=False,
+            zyz_coeffs_per_arc=zyz_coeffs_per_arc,
+        )
+        row_out["quant_pos_p95_with_zyz_m"] = qpos_z
+        row_out["quant_vel_p95_with_zyz_mms"] = qvel_z
+    return row_out
 
 
 def _run_short_arc_boundary(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
@@ -758,9 +996,11 @@ def _run_experiment1_pareto(
         intermediate[orb_name] = rows
         print(f"  Exp 1 intermediate Pareto done for {orb_name} ({len(rows)} configs)")
 
-    # 15-day Almanac comparison (2 consecutive 15-day windows: days 0..15, 15..30)
+    # 15-day Almanac comparison: strictly out-of-sample 15-day catalog (days 0..15)
+    # and 2 staggered out-of-sample 15-day evaluation windows (days 15..30, 20..35).
     almanac_15d: dict[str, list[dict[str, Any]]] = {}
-    w15 = [(0, 15 * 1440), (15 * 1440, 30 * 1440)]
+    cat_w15 = (0, 15 * 1440)
+    w15 = [(15 * 1440, 30 * 1440), (20 * 1440, 35 * 1440)]
     for orb_name in ("polar_6h", "elfo_12h_lnss", "elfo_30h_lcrns"):
         cache = caches[orb_name]
         rows15: list[dict[str, Any]] = []
@@ -769,9 +1009,9 @@ def _run_experiment1_pareto(
                 rows15.append(
                     _fit_time_modulated_window(
                         cache,
-                        w15[0],
+                        cat_w15,
                         w15,
-                        scheme_name="Eq-Mod-Time (1,0)",
+                        scheme_name=f"Eq-Mod-Time ({ma},0)",
                         total_freqs=tfreq,
                         amp_order=ma,
                         phase_order=0,
@@ -854,7 +1094,8 @@ def _run_experiment2_ablations(caches: dict[str, OrbitTruthCache]) -> dict[str, 
         amp_order=1,
         poly_order=6,
     )
-    w_pol = [(7 * 1440, 14 * 1440), (14 * 1440, 21 * 1440)]
+    # Same 4 out-of-sample 7-day windows (days 7..35) as the Pareto sweep
+    w_pol = [(s * 7 * 1440, (s + 1) * 7 * 1440) for s in range(1, 5)]
     for label, total_f, ma, mp, is_poisson in [
         ("Fourier (0,0) F=60", 60, 0, 0, False),
         ("ChebMod (1,0) F=30", 30, 1, 0, False),
@@ -944,7 +1185,7 @@ def _run_experiment2_ablations(caches: dict[str, OrbitTruthCache]) -> dict[str, 
                 tf_n,
                 harmonics_e=list(range(1, 11)),
                 amp_orders=ma,
-                poly_order=max(6, ma + 4),
+                poly_order=6,
                 carrier_type="eccentric",
             )
             pos_n, vel_n, _, _ = _eval_models_in_pa(c30, [mod_n], [(0, m_end)], is_pa_native=False)
@@ -1040,12 +1281,33 @@ def _run_experiment3_multiweek_coding(caches: dict[str, OrbitTruthCache]) -> dic
     ]
     pw_ig_30 = _fit_pw_ig_window(c_30, w_30, 6.0, 13, 0.01)
 
-    # Also compute LNIS-matched PW-IG baselines (matching Table IV LNIS <= 40 m, 10 mm/s)
-    # on the identical multi-week windows for strictly homogeneous accuracy/coding ratios.
-    pw_ig_lnis_pol = _fit_pw_ig_window(c_pol, w_pol, 6.0, 12, 1.0)
-    pw_ig_lnis_p2 = _fit_pw_ig_window(c_pol, w_p2, 6.0, 12, 1.0)
-    pw_ig_lnis_12 = _fit_pw_ig_window(c_12, w_12, 6.0, 10, 1.0)
-    pw_ig_lnis_30 = _fit_pw_ig_window(c_30, w_30, 12.0, 14, 1.0)
+    # Select strictly LNIS v5 compliant PW-IG baselines (pos <= 40 m AND vel <= 10 mm/s)
+    # on the identical multi-week windows (matching Table IV LNIS compliance).
+    def _best_pw_ig_lnis(
+        c_orb: OrbitTruthCache,
+        wins_orb: list[tuple[int, int]],
+        cands: list[tuple[float, int, float]],
+    ) -> dict[str, Any]:
+        fitted = [_fit_pw_ig_window(c_orb, wins_orb, sh, od, dx_c) for sh, od, dx_c in cands]
+        compliant = [
+            r for r in fitted if r["quant_pos_p95_m"] <= 40.0 and r["quant_vel_p95_mms"] <= 10.0
+        ]
+        if not compliant:
+            raise RuntimeError(f"No LNIS-compliant PW-IG candidate found for {c_orb.orbit.name}")
+        return min(compliant, key=lambda r: r["ig_bits_per_arc"])
+
+    pw_ig_lnis_pol = _best_pw_ig_lnis(
+        c_pol, w_pol, [(6.0, 12, 2.0), (6.0, 12, 5.0), (6.0, 10, 2.0), (8.0, 14, 2.0)]
+    )
+    pw_ig_lnis_p2 = _best_pw_ig_lnis(
+        c_pol, w_p2, [(6.0, 12, 2.0), (6.0, 12, 5.0), (6.0, 10, 2.0), (8.0, 14, 2.0)]
+    )
+    pw_ig_lnis_12 = _best_pw_ig_lnis(
+        c_12, w_12, [(6.0, 12, 2.0), (6.0, 12, 5.0), (6.0, 10, 2.0), (8.0, 14, 2.0)]
+    )
+    pw_ig_lnis_30 = _best_pw_ig_lnis(
+        c_30, w_30, [(6.0, 8, 5.0), (6.0, 8, 2.0), (6.0, 10, 5.0), (8.0, 10, 2.0)]
+    )
 
     for key, cache, wins, mods, inc_f, dx, arc_days, pw_ig, pw_lnis in [
         ("polar_6h", c_pol, w_pol, mods_pol, False, 0.2, 7.0, pw_ig_pol, pw_ig_lnis_pol),
@@ -1150,10 +1412,10 @@ def _run_experiment4_extrapolation(
     omega_m = 2.0 * math.pi / (27.321661 * _DAYS_TO_S)
 
     orb_specs: list[tuple[str, float, int, IiyamaGaoMode, int | None]] = [
-        ("polar_6h", 7.0, 17, "oe_cheby", None),
+        ("polar_6h", 7.0, 21, "oe_cheby", None),
         ("elfo_12h_lnss", 5.0, 13, "oe_cheby_fourier", 6),
         ("elfo_24h_lcns", 5.0, 13, "oe_cheby_fourier", 6),
-        ("elfo_30h_lcrns", 7.0, 14, "oe_cheby_fourier", 7),
+        ("elfo_30h_lcrns", 7.0, 15, "oe_cheby_fourier", 7),
     ]
 
     for orb_name, arc_days, ig_ord, ig_mode, cm_p in orb_specs:
@@ -1167,7 +1429,11 @@ def _run_experiment4_extrapolation(
             )
         )
         # 10 staggered start epochs covering both orbital phase (perilune..apolune) and lunar phase
-        starts = [int(round(i * (t_orb_m / 10.0) + (i % 5) * 1_440)) for i in range(10)]
+        # For polar_6h, start at day 7 so all arcs are strictly out-of-sample from days 0..7 catalog
+        base_offset = 7 * 1_440 if orb_name == "polar_6h" else 0
+        starts = [
+            base_offset + int(round(i * (t_orb_m / 10.0) + (i % 5) * 1_440)) for i in range(10)
+        ]
         span_m = int(round(arc_days * 1_440))
 
         polar_cat = None
@@ -1209,7 +1475,7 @@ def _run_experiment4_extrapolation(
                 cheby_order=ig_ord,
                 r_pai_mid_m=rpai_m[0],
                 v_pai_mid_mps=vpai_m[0],
-                rcond=1e-6,
+                rcond=1e-5,
             )
             r_ig, _ = mod_ig.evaluate_cartesian(t_ext)
             err_ig.append(np.linalg.norm(r_ig - rp_true, axis=1))
@@ -1371,39 +1637,34 @@ def _run_experiment6_lunar_orientation(caches: dict[str, OrbitTruthCache]) -> di
                     np.asarray(spiceypy.pxform("J2000", "MOON_PA", et_f), dtype=np.float64)
                 )
 
-            zyz[:, 0] = np.unwrap(zyz[:, 0])
-            zyz[:, 2] = np.unwrap(zyz[:, 2])
             r_max = float(np.max(np.linalg.norm(r_mci, axis=1)))
-            tau = 2.0 * (ets - ets[0]) / (ets[-1] - ets[0]) - 1.0
-            dtau_dt = 2.0 / float(ets[-1] - ets[0])
+
+            if int(span_days) == 7:
+                ens_wins = [(s * 7 * 1_440, (s + 1) * 7 * 1_440) for s in range(1, 5)]
+            elif int(span_days) == 5:
+                ens_wins = [(s * 5 * 1_440, (s + 1) * 5 * 1_440) for s in range(1, 6)]
+            else:
+                ens_wins = [(5 * 1_440, 20 * 1_440), (20 * 1_440, 35 * 1_440)]
 
             cheb_out: dict[str, Any] = {}
             for deg in (3, 4, 5):
-                vmat = np.polynomial.chebyshev.chebvander(tau, deg)
-                coeffs, *_ = np.linalg.lstsq(vmat, zyz, rcond=None)
-                k_ang = int(math.ceil(-math.log2(0.2 / r_max)))
-                q_c = np.round(coeffs * (2.0**k_ang))
-                coeffs_q = q_c * (2.0 ** (-k_ang))
-                bits_tot = int(
-                    sum(max(1, int(math.ceil(math.log2(abs(v) + 1.0))) + 2) for v in q_c.ravel())
+                zyz_res = fit_quantize_zyz_ensemble(
+                    c,
+                    ens_wins,
+                    deg=deg,
+                    delta_pos_m=0.2,
+                    fit_stride=5,
+                    load_kernels=False,
                 )
-                ang_hat = vmat @ coeffs_q
-                dcoeffs = np.polynomial.chebyshev.chebder(coeffs_q, axis=0)
-                dang_hat = (np.polynomial.chebyshev.chebvander(tau, deg - 1) @ dcoeffs) * dtau_dt
-                r_ch = np.empty_like(r_pa_true)
-                v_ch = np.empty_like(v_pa_true)
-                for i in range(len(ets)):
-                    r_h, dr_h = _zyz_to_rot_and_rate(ang_hat[i], dang_hat[i])
-                    r_ch[i] = r_h @ r_mci[i]
-                    v_ch[i] = r_h @ v_mci[i] + dr_h @ r_mci[i]
                 cheb_out[f"deg{deg}"] = {
-                    "n_params": 3 * (deg + 1),
-                    "bits_total": bits_tot,
-                    "bits_per_day": bits_tot / span_days,
-                    "pos_p95_m": float(np.percentile(np.linalg.norm(r_ch - r_pa_true, axis=1), 95)),
-                    "vel_p95_mms": float(
-                        np.percentile(np.linalg.norm(v_ch - v_pa_true, axis=1) * 1e3, 95)
-                    ),
+                    "n_params": zyz_res["n_params"],
+                    "bits_total": zyz_res["fixed_bits"],
+                    "fixed_bits": zyz_res["fixed_bits"],
+                    "offset_bits": zyz_res["offset_bits"],
+                    "bits_per_day": zyz_res["fixed_bits"] / span_days,
+                    "offset_bits_per_day": zyz_res["offset_bits"] / span_days,
+                    "pos_p95_m": zyz_res["pos_p95_m"],
+                    "vel_p95_mms": zyz_res["vel_p95_mms"],
                 }
 
             results[f"{orb_name}_{int(span_days)}d"] = {

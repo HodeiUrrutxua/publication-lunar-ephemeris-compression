@@ -5,6 +5,7 @@
         "window_span_days": 0.7736111111111111,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 7954017025.329902,
@@ -14,16 +15,16 @@
             "0.01": {
               "quant_pos_p95_m": 1.7599923796423758,
               "quant_vel_p95_mms": 4.338492473047253,
-              "ig_bits": 924,
-              "offset_bits": 877,
-              "rice_bits": 818.4666666666667
+              "ig_bits": 923,
+              "offset_bits": 876,
+              "rice_bits": 817.6
             }
           }
         },
         "rcond_sweeps": {
           "equal_p": [
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -47,7 +48,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -71,7 +72,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -95,7 +96,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -119,7 +120,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -145,7 +146,7 @@
           ],
           "lnis_6h": [
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -169,7 +170,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -193,7 +194,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -217,7 +218,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -241,7 +242,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -267,7 +268,7 @@
           ],
           "lnis_8h": [
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -291,7 +292,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -315,7 +316,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -339,7 +340,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -363,7 +364,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -393,6 +394,7 @@
         "window_span_days": 27.148611111111112,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 12087462037.486765,
@@ -402,23 +404,23 @@
             "0.01": {
               "quant_pos_p95_m": 2.43705317211229,
               "quant_vel_p95_mms": 5.983362454859478,
-              "ig_bits": 943,
-              "offset_bits": 896,
-              "rice_bits": 837.0666666666667
+              "ig_bits": 940,
+              "offset_bits": 893,
+              "rice_bits": 835.9666666666667
             },
             "0.02": {
               "quant_pos_p95_m": 2.444285560638071,
               "quant_vel_p95_mms": 5.975249626252364,
-              "ig_bits": 889,
-              "offset_bits": 842,
-              "rice_bits": 782.9666666666667
+              "ig_bits": 886,
+              "offset_bits": 839,
+              "rice_bits": 781.8666666666667
             }
           }
         },
         "rcond_sweeps": {
           "equal_p": [
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -448,7 +450,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -478,7 +480,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -508,7 +510,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -538,7 +540,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -570,7 +572,7 @@
           ],
           "lnis_6h": [
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -600,7 +602,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -630,7 +632,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -660,7 +662,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -690,7 +692,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -722,7 +724,7 @@
           ],
           "lnis_8h": [
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -752,7 +754,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -782,7 +784,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -812,7 +814,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -842,7 +844,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -880,6 +882,7 @@
         "window_span_days": 1.2166666666666666,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 408962658818897.6,
@@ -889,16 +892,16 @@
             "0.01": {
               "quant_pos_p95_m": 0.6233326330762152,
               "quant_vel_p95_mms": 1.41310532373546,
-              "ig_bits": 908,
-              "offset_bits": 861,
-              "rice_bits": 790.5333333333333
+              "ig_bits": 907,
+              "offset_bits": 860,
+              "rice_bits": 790.9
             }
           }
         },
         "rcond_sweeps": {
           "equal_p": [
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -922,7 +925,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -946,7 +949,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -970,7 +973,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -994,7 +997,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -1020,7 +1023,7 @@
           ],
           "lnis_6h": [
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1044,7 +1047,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1068,7 +1071,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1092,7 +1095,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1116,7 +1119,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1142,7 +1145,7 @@
           ],
           "lnis_8h": [
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1166,7 +1169,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1190,7 +1193,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1214,7 +1217,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1238,7 +1241,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1268,6 +1271,7 @@
         "window_span_days": 27.20625,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 592062664730814.5,
@@ -1277,23 +1281,23 @@
             "0.01": {
               "quant_pos_p95_m": 0.6440332650112018,
               "quant_vel_p95_mms": 1.445380984123491,
-              "ig_bits": 932,
-              "offset_bits": 885,
-              "rice_bits": 815.6
+              "ig_bits": 931,
+              "offset_bits": 884,
+              "rice_bits": 815.7
             },
             "0.02": {
               "quant_pos_p95_m": 0.6304643913777328,
               "quant_vel_p95_mms": 1.440878093180671,
-              "ig_bits": 878,
-              "offset_bits": 831,
-              "rice_bits": 761.4333333333333
+              "ig_bits": 877,
+              "offset_bits": 830,
+              "rice_bits": 761.5333333333333
             }
           }
         },
         "rcond_sweeps": {
           "equal_p": [
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -1323,7 +1327,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -1353,7 +1357,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -1383,7 +1387,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -1413,7 +1417,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+              "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
               "poly_order": 9,
               "harmonics": [
                 1,
@@ -1445,7 +1449,7 @@
           ],
           "lnis_6h": [
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1475,7 +1479,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1505,7 +1509,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1535,7 +1539,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1565,7 +1569,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -1597,7 +1601,7 @@
           ],
           "lnis_8h": [
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1627,7 +1631,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1657,7 +1661,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1687,7 +1691,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1717,7 +1721,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+              "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
               "poly_order": 6,
               "harmonics": [
                 1,
@@ -1754,27 +1758,28 @@
       "one_orbit": {
         "window_span_days": 1.4583333333333333,
         "ig_baseline": {
-          "scheme": "IG (oe_cheby_fourier o=14)",
-          "n_params": 57,
-          "eval_ops": 338,
-          "max_cond": 1.155143787267241e+16,
-          "unquant_pos_p95_m": 0.22310713703041002,
-          "unquant_vel_p95_mms": 0.5141446811289728,
+          "scheme": "IG (oe_cheby_fourier o=15)",
+          "rcond": 1e-05,
+          "n_params": 60,
+          "eval_ops": 355,
+          "max_cond": 1.1662362064647486e+16,
+          "unquant_pos_p95_m": 0.15951305057315626,
+          "unquant_vel_p95_mms": 0.3942755713906582,
           "quant_by_dx": {
             "0.01": {
-              "quant_pos_p95_m": 0.22242844829359043,
-              "quant_vel_p95_mms": 0.5146137328017752,
-              "ig_bits": 925,
-              "offset_bits": 875,
-              "rice_bits": 793.7
+              "quant_pos_p95_m": 0.1630233732872245,
+              "quant_vel_p95_mms": 0.4012022448686273,
+              "ig_bits": 947,
+              "offset_bits": 894,
+              "rice_bits": 808.8666666666667
             }
           }
         },
         "rcond_sweeps": {
           "equal_p": [
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -1782,23 +1787,23 @@
               ],
               "amp_order": 0,
               "rcond": 1e-07,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 4.663123940275601e+16,
-              "unquant_pos_p95_m": 0.015997205752179968,
-              "unquant_vel_p95_mms": 0.04084525751004905,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.930450944723859e+16,
+              "unquant_pos_p95_m": 0.012665812266390263,
+              "unquant_vel_p95_mms": 0.03339089985531977,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.03696458991512418,
-                  "quant_vel_p95_mms": 0.05446693348879287,
-                  "ig_bits": 1000,
-                  "offset_bits": 951
+                  "quant_pos_p95_m": 0.03894021900979921,
+                  "quant_vel_p95_mms": 0.05116496082448979,
+                  "ig_bits": 1035,
+                  "offset_bits": 982
                 }
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -1806,23 +1811,23 @@
               ],
               "amp_order": 0,
               "rcond": 1e-06,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 4.663123940275601e+16,
-              "unquant_pos_p95_m": 0.015997205752179968,
-              "unquant_vel_p95_mms": 0.042384157341215235,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.930450944723859e+16,
+              "unquant_pos_p95_m": 0.012665812266390263,
+              "unquant_vel_p95_mms": 0.03573308525351919,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.03910916434125453,
-                  "quant_vel_p95_mms": 0.05602275120354827,
-                  "ig_bits": 977,
-                  "offset_bits": 928
+                  "quant_pos_p95_m": 0.040194658304618165,
+                  "quant_vel_p95_mms": 0.05235289390992615,
+                  "ig_bits": 1000,
+                  "offset_bits": 947
                 }
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -1830,23 +1835,23 @@
               ],
               "amp_order": 0,
               "rcond": 1e-05,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 4.663123940275601e+16,
-              "unquant_pos_p95_m": 0.015997205752179968,
-              "unquant_vel_p95_mms": 0.04394327323588576,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.930450944723859e+16,
+              "unquant_pos_p95_m": 0.014304672540492924,
+              "unquant_vel_p95_mms": 0.040044630750775675,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.03881608294679358,
-                  "quant_vel_p95_mms": 0.05617630874148392,
-                  "ig_bits": 975,
-                  "offset_bits": 926
+                  "quant_pos_p95_m": 0.040594172607026406,
+                  "quant_vel_p95_mms": 0.05466362591086399,
+                  "ig_bits": 1001,
+                  "offset_bits": 948
                 }
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -1854,23 +1859,23 @@
               ],
               "amp_order": 0,
               "rcond": 0.0001,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 4.663123940275601e+16,
-              "unquant_pos_p95_m": 0.17479230875515775,
-              "unquant_vel_p95_mms": 0.36961978043091204,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.930450944723859e+16,
+              "unquant_pos_p95_m": 0.09791385037825491,
+              "unquant_vel_p95_mms": 0.22712599134460107,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.1756514252499586,
-                  "quant_vel_p95_mms": 0.36928579711731174,
-                  "ig_bits": 1012,
-                  "offset_bits": 962
+                  "quant_pos_p95_m": 0.10200576707671036,
+                  "quant_vel_p95_mms": 0.2281989742023666,
+                  "ig_bits": 1051,
+                  "offset_bits": 998
                 }
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -1878,24 +1883,24 @@
               ],
               "amp_order": 0,
               "rcond": 0.001,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 4.663123940275601e+16,
-              "unquant_pos_p95_m": 0.3823738564622855,
-              "unquant_vel_p95_mms": 0.6422328817714898,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.930450944723859e+16,
+              "unquant_pos_p95_m": 0.179993227018904,
+              "unquant_vel_p95_mms": 0.39454721839330176,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.38234352441698866,
-                  "quant_vel_p95_mms": 0.6411172134455564,
-                  "ig_bits": 1017,
-                  "offset_bits": 967
+                  "quant_pos_p95_m": 0.18226195239911983,
+                  "quant_vel_p95_mms": 0.40088144320013186,
+                  "ig_bits": 1060,
+                  "offset_bits": 1007
                 }
               }
             }
           ],
           "lnis_6h": [
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -1919,7 +1924,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -1943,7 +1948,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -1967,7 +1972,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -1991,7 +1996,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -2017,7 +2022,7 @@
           ],
           "lnis_8h": [
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2041,7 +2046,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2065,7 +2070,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2089,7 +2094,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2113,7 +2118,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2142,34 +2147,35 @@
       "sidereal_27d": {
         "window_span_days": 27.7125,
         "ig_baseline": {
-          "scheme": "IG (oe_cheby_fourier o=14)",
-          "n_params": 57,
-          "eval_ops": 338,
-          "max_cond": 1.0980439142494966e+16,
-          "unquant_pos_p95_m": 0.19646205656345447,
-          "unquant_vel_p95_mms": 0.45970045041291513,
+          "scheme": "IG (oe_cheby_fourier o=15)",
+          "rcond": 1e-05,
+          "n_params": 60,
+          "eval_ops": 355,
+          "max_cond": 1.1361007091973472e+16,
+          "unquant_pos_p95_m": 0.1312172222417278,
+          "unquant_vel_p95_mms": 0.32599772237764907,
           "quant_by_dx": {
             "0.01": {
-              "quant_pos_p95_m": 0.19968630797160938,
-              "quant_vel_p95_mms": 0.4628572051482343,
-              "ig_bits": 933,
-              "offset_bits": 883,
-              "rice_bits": 807.1
+              "quant_pos_p95_m": 0.1365582736392394,
+              "quant_vel_p95_mms": 0.3289438828578025,
+              "ig_bits": 957,
+              "offset_bits": 904,
+              "rice_bits": 823.2
             },
             "0.02": {
-              "quant_pos_p95_m": 0.2009123741902004,
-              "quant_vel_p95_mms": 0.47419987994549573,
-              "ig_bits": 876,
-              "offset_bits": 826,
-              "rice_bits": 750.0333333333333
+              "quant_pos_p95_m": 0.14307041009651394,
+              "quant_vel_p95_mms": 0.3322403113374176,
+              "ig_bits": 897,
+              "offset_bits": 844,
+              "rice_bits": 763.4666666666667
             }
           }
         },
         "rcond_sweeps": {
           "equal_p": [
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -2177,29 +2183,29 @@
               ],
               "amp_order": 0,
               "rcond": 1e-07,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 3.88885071577786e+16,
-              "unquant_pos_p95_m": 0.008698635337725604,
-              "unquant_vel_p95_mms": 0.02031582974112974,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.264888638122326e+16,
+              "unquant_pos_p95_m": 0.00692364418270327,
+              "unquant_vel_p95_mms": 0.016727429661445255,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.03731313067212102,
-                  "quant_vel_p95_mms": 0.041356613476937226,
-                  "ig_bits": 993,
-                  "offset_bits": 943
+                  "quant_pos_p95_m": 0.03752489758215356,
+                  "quant_vel_p95_mms": 0.041996758396846384,
+                  "ig_bits": 1020,
+                  "offset_bits": 967
                 },
                 "0.02": {
-                  "quant_pos_p95_m": 0.07919420055040467,
-                  "quant_vel_p95_mms": 0.06651452939689842,
-                  "ig_bits": 936,
-                  "offset_bits": 886
+                  "quant_pos_p95_m": 0.08103440580728312,
+                  "quant_vel_p95_mms": 0.06975390432059271,
+                  "ig_bits": 960,
+                  "offset_bits": 907
                 }
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -2207,29 +2213,29 @@
               ],
               "amp_order": 0,
               "rcond": 1e-06,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 3.88885071577786e+16,
-              "unquant_pos_p95_m": 0.008698635337725604,
-              "unquant_vel_p95_mms": 0.022180727292932946,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.264888638122326e+16,
+              "unquant_pos_p95_m": 0.00692364418270327,
+              "unquant_vel_p95_mms": 0.01747174549707052,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.03985098091079367,
-                  "quant_vel_p95_mms": 0.04136375315888854,
-                  "ig_bits": 987,
-                  "offset_bits": 938
+                  "quant_pos_p95_m": 0.03905827150796404,
+                  "quant_vel_p95_mms": 0.0410263435517869,
+                  "ig_bits": 1009,
+                  "offset_bits": 956
                 },
                 "0.02": {
-                  "quant_pos_p95_m": 0.08203588134811686,
-                  "quant_vel_p95_mms": 0.0694744872730828,
-                  "ig_bits": 930,
-                  "offset_bits": 882
+                  "quant_pos_p95_m": 0.082228396041179,
+                  "quant_vel_p95_mms": 0.07107153439940343,
+                  "ig_bits": 949,
+                  "offset_bits": 897
                 }
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -2237,29 +2243,29 @@
               ],
               "amp_order": 0,
               "rcond": 1e-05,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 3.88885071577786e+16,
-              "unquant_pos_p95_m": 0.01040823934501987,
-              "unquant_vel_p95_mms": 0.02784266557814778,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.264888638122326e+16,
+              "unquant_pos_p95_m": 0.010549248250658417,
+              "unquant_vel_p95_mms": 0.025127600816802417,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.0393066533527401,
-                  "quant_vel_p95_mms": 0.04409926838090409,
-                  "ig_bits": 982,
-                  "offset_bits": 933
+                  "quant_pos_p95_m": 0.03928863226097924,
+                  "quant_vel_p95_mms": 0.046196322086508826,
+                  "ig_bits": 1017,
+                  "offset_bits": 964
                 },
                 "0.02": {
-                  "quant_pos_p95_m": 0.08262198819963763,
-                  "quant_vel_p95_mms": 0.07139022418575272,
-                  "ig_bits": 925,
-                  "offset_bits": 875
+                  "quant_pos_p95_m": 0.08021069927910175,
+                  "quant_vel_p95_mms": 0.07350686747484572,
+                  "ig_bits": 957,
+                  "offset_bits": 904
                 }
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -2267,29 +2273,29 @@
               ],
               "amp_order": 0,
               "rcond": 0.0001,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 3.88885071577786e+16,
-              "unquant_pos_p95_m": 0.13565575394137702,
-              "unquant_vel_p95_mms": 0.27264517661075666,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.264888638122326e+16,
+              "unquant_pos_p95_m": 0.12231661853665939,
+              "unquant_vel_p95_mms": 0.23977582930764194,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.1383469758646819,
-                  "quant_vel_p95_mms": 0.2720346996614464,
-                  "ig_bits": 1018,
-                  "offset_bits": 968
+                  "quant_pos_p95_m": 0.1260022509517456,
+                  "quant_vel_p95_mms": 0.23978505240537,
+                  "ig_bits": 1059,
+                  "offset_bits": 1006
                 },
                 "0.02": {
-                  "quant_pos_p95_m": 0.15174353808628616,
-                  "quant_vel_p95_mms": 0.28069225179638563,
-                  "ig_bits": 961,
-                  "offset_bits": 911
+                  "quant_pos_p95_m": 0.14145362627763533,
+                  "quant_vel_p95_mms": 0.24271764265521917,
+                  "ig_bits": 999,
+                  "offset_bits": 946
                 }
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-              "poly_order": 10,
+              "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+              "poly_order": 11,
               "harmonics": [
                 1,
                 2,
@@ -2297,30 +2303,30 @@
               ],
               "amp_order": 0,
               "rcond": 0.001,
-              "n_params": 57,
-              "eval_ops": 328,
-              "max_cond": 3.88885071577786e+16,
-              "unquant_pos_p95_m": 0.5452171386696415,
-              "unquant_vel_p95_mms": 0.8718522316420861,
+              "n_params": 60,
+              "eval_ops": 345,
+              "max_cond": 4.264888638122326e+16,
+              "unquant_pos_p95_m": 0.1825195033919497,
+              "unquant_vel_p95_mms": 0.32984083656045476,
               "quant_by_dx": {
                 "0.01": {
-                  "quant_pos_p95_m": 0.5452728046329612,
-                  "quant_vel_p95_mms": 0.8737900625186309,
-                  "ig_bits": 1034,
-                  "offset_bits": 984
+                  "quant_pos_p95_m": 0.1823739482178932,
+                  "quant_vel_p95_mms": 0.3355243657789378,
+                  "ig_bits": 1065,
+                  "offset_bits": 1012
                 },
                 "0.02": {
-                  "quant_pos_p95_m": 0.5526514438252286,
-                  "quant_vel_p95_mms": 0.8682154535016904,
-                  "ig_bits": 977,
-                  "offset_bits": 927
+                  "quant_pos_p95_m": 0.19218488472239495,
+                  "quant_vel_p95_mms": 0.33280335308866615,
+                  "ig_bits": 1005,
+                  "offset_bits": 952
                 }
               }
             }
           ],
           "lnis_6h": [
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -2350,7 +2356,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -2380,7 +2386,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -2410,7 +2416,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -2440,7 +2446,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+              "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
               "poly_order": 8,
               "harmonics": [
                 1,
@@ -2472,7 +2478,7 @@
           ],
           "lnis_8h": [
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2502,7 +2508,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2532,7 +2538,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2562,7 +2568,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2592,7 +2598,7 @@
               }
             },
             {
-              "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+              "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
               "poly_order": 7,
               "harmonics": [
                 1,
@@ -2631,33 +2637,34 @@
       "240min": {
         "window_span_days": 26.6625,
         "ig_baseline": {
-          "scheme": "IG (oe_cheby o=17)",
-          "n_params": 60,
-          "eval_ops": 357,
-          "max_cond": 1.4173647853998705,
-          "unquant_pos_p95_m": 0.008474254542579532,
-          "unquant_vel_p95_mms": 0.030566526290149724,
+          "scheme": "IG (oe_cheby o=21)",
+          "rcond": 1e-05,
+          "n_params": 72,
+          "eval_ops": 425,
+          "max_cond": 1.4174214179308688,
+          "unquant_pos_p95_m": 0.0009317670972115479,
+          "unquant_vel_p95_mms": 0.005620904274934967,
           "quant_by_dx": {
             "0.01": {
               "quant_pos_p95_m": 0.03991995478969843,
               "quant_vel_p95_mms": 0.10946668215659117,
-              "ig_bits": 763,
-              "offset_bits": 717,
-              "rice_bits": 662.8333333333334
+              "ig_bits": 799,
+              "offset_bits": 741,
+              "rice_bits": 668.0333333333333
             },
             "0.02": {
               "quant_pos_p95_m": 0.08224130556690927,
               "quant_vel_p95_mms": 0.18621176823690355,
-              "ig_bits": 707,
-              "offset_bits": 659,
-              "rice_bits": 606.0333333333333
+              "ig_bits": 743,
+              "offset_bits": 683,
+              "rice_bits": 611.2333333333333
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=11 k=[1,2,3] mA=0, P=60)",
-            "poly_order": 11,
+            "scheme": "OE+Cart+Four+u (p=15 k=[1,2,3] mA=0, P=72)",
+            "poly_order": 15,
             "harmonics": [
               1,
               2,
@@ -2665,29 +2672,29 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 60,
-            "eval_ops": 345,
-            "max_cond": 9206004668207.594,
-            "unquant_pos_p95_m": 0.05641739578059325,
-            "unquant_vel_p95_mms": 0.15363832990783402,
+            "n_params": 72,
+            "eval_ops": 413,
+            "max_cond": 1.3183442382054302e+16,
+            "unquant_pos_p95_m": 0.025882132330633422,
+            "unquant_vel_p95_mms": 0.0804507281833009,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 0.06908988966495945,
-                "quant_vel_p95_mms": 0.16101094762662885,
-                "ig_bits": 1003,
-                "offset_bits": 950
+                "quant_pos_p95_m": 0.05096706971932888,
+                "quant_vel_p95_mms": 0.11768336976747877,
+                "ig_bits": 1030,
+                "offset_bits": 968
               },
               "0.02": {
-                "quant_pos_p95_m": 0.09605047366677431,
-                "quant_vel_p95_mms": 0.19427234914006938,
-                "ig_bits": 943,
-                "offset_bits": 890
+                "quant_pos_p95_m": 0.09217397004384605,
+                "quant_vel_p95_mms": 0.18181041162217554,
+                "ig_bits": 958,
+                "offset_bits": 896
               }
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
-            "poly_order": 9,
+            "scheme": "OE+Cart+Four+u (p=13 k=[1,2,3] mA=0, P=66)",
+            "poly_order": 13,
             "harmonics": [
               1,
               2,
@@ -2695,23 +2702,23 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 54,
-            "eval_ops": 311,
-            "max_cond": 34632239207.49869,
-            "unquant_pos_p95_m": 0.09938309350825247,
-            "unquant_vel_p95_mms": 0.2625006659054876,
+            "n_params": 66,
+            "eval_ops": 379,
+            "max_cond": 3110877001894056.5,
+            "unquant_pos_p95_m": 0.023601186040218262,
+            "unquant_vel_p95_mms": 0.07263359168543237,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 0.10552932104735556,
-                "quant_vel_p95_mms": 0.26503514975255815,
-                "ig_bits": 1022,
-                "offset_bits": 975
+                "quant_pos_p95_m": 0.048525418334829776,
+                "quant_vel_p95_mms": 0.09865678629261626,
+                "ig_bits": 1140,
+                "offset_bits": 1081
               },
               "0.02": {
-                "quant_pos_p95_m": 0.1224556351462809,
-                "quant_vel_p95_mms": 0.2801408315238661,
-                "ig_bits": 968,
-                "offset_bits": 921
+                "quant_pos_p95_m": 0.0874043147492864,
+                "quant_vel_p95_mms": 0.16048466851798882,
+                "ig_bits": 1074,
+                "offset_bits": 1015
               }
             }
           }
@@ -2720,33 +2727,34 @@
       "360min": {
         "window_span_days": 26.745833333333334,
         "ig_baseline": {
-          "scheme": "IG (oe_cheby o=17)",
-          "n_params": 60,
-          "eval_ops": 357,
-          "max_cond": 1.4162670621337985,
-          "unquant_pos_p95_m": 0.14136524911402668,
-          "unquant_vel_p95_mms": 0.3366857663881464,
+          "scheme": "IG (oe_cheby o=21)",
+          "rcond": 1e-05,
+          "n_params": 72,
+          "eval_ops": 425,
+          "max_cond": 1.4162910473863537,
+          "unquant_pos_p95_m": 0.041762123469457714,
+          "unquant_vel_p95_mms": 0.11439645212744824,
           "quant_by_dx": {
             "0.01": {
-              "quant_pos_p95_m": 0.1462717524996314,
-              "quant_vel_p95_mms": 0.3389168692262499,
-              "ig_bits": 905,
-              "offset_bits": 852,
-              "rice_bits": 804.6666666666666
+              "quant_pos_p95_m": 0.058211838791501956,
+              "quant_vel_p95_mms": 0.14297139923961866,
+              "ig_bits": 968,
+              "offset_bits": 905,
+              "rice_bits": 839.2333333333333
             },
             "0.02": {
-              "quant_pos_p95_m": 0.15771715696321922,
-              "quant_vel_p95_mms": 0.34817547490276,
-              "ig_bits": 845,
-              "offset_bits": 793,
-              "rice_bits": 745.2
+              "quant_pos_p95_m": 0.09482589599755839,
+              "quant_vel_p95_mms": 0.20650433201484047,
+              "ig_bits": 896,
+              "offset_bits": 836,
+              "rice_bits": 770.5
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=11 k=[1,2,3] mA=0, P=60)",
-            "poly_order": 11,
+            "scheme": "OE+Cart+Four+u (p=15 k=[1,2,3] mA=0, P=72)",
+            "poly_order": 15,
             "harmonics": [
               1,
               2,
@@ -2754,29 +2762,29 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 60,
-            "eval_ops": 345,
-            "max_cond": 7999173042.416445,
-            "unquant_pos_p95_m": 0.2848882780973849,
-            "unquant_vel_p95_mms": 0.585693765432658,
+            "n_params": 72,
+            "eval_ops": 413,
+            "max_cond": 502356198828222.9,
+            "unquant_pos_p95_m": 0.1253253753961848,
+            "unquant_vel_p95_mms": 0.2967867325772965,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 0.2867239500195162,
-                "quant_vel_p95_mms": 0.5862705213009856,
-                "ig_bits": 1198,
-                "offset_bits": 1145
+                "quant_pos_p95_m": 0.13159780433495274,
+                "quant_vel_p95_mms": 0.29844306949557126,
+                "ig_bits": 1249,
+                "offset_bits": 1184
               },
               "0.02": {
-                "quant_pos_p95_m": 0.2923524327156971,
-                "quant_vel_p95_mms": 0.5857969894453152,
-                "ig_bits": 1138,
-                "offset_bits": 1085
+                "quant_pos_p95_m": 0.15014774760545832,
+                "quant_vel_p95_mms": 0.3158945160159936,
+                "ig_bits": 1177,
+                "offset_bits": 1112
               }
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
-            "poly_order": 9,
+            "scheme": "OE+Cart+Four+u (p=13 k=[1,2,3] mA=0, P=66)",
+            "poly_order": 13,
             "harmonics": [
               1,
               2,
@@ -2784,23 +2792,23 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 54,
-            "eval_ops": 311,
-            "max_cond": 66302314.1956102,
-            "unquant_pos_p95_m": 0.7317215272142527,
-            "unquant_vel_p95_mms": 1.3357955345182229,
+            "n_params": 66,
+            "eval_ops": 379,
+            "max_cond": 1292912472851.5637,
+            "unquant_pos_p95_m": 0.30818824163366926,
+            "unquant_vel_p95_mms": 0.6292815439207695,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 0.7305834828370138,
-                "quant_vel_p95_mms": 1.33818300802164,
-                "ig_bits": 1009,
-                "offset_bits": 962
+                "quant_pos_p95_m": 0.3081368427324093,
+                "quant_vel_p95_mms": 0.6325802593881108,
+                "ig_bits": 1136,
+                "offset_bits": 1077
               },
               "0.02": {
-                "quant_pos_p95_m": 0.7326010431976517,
-                "quant_vel_p95_mms": 1.3351901142121545,
-                "ig_bits": 955,
-                "offset_bits": 908
+                "quant_pos_p95_m": 0.3158426861978348,
+                "quant_vel_p95_mms": 0.6310267977215211,
+                "ig_bits": 1070,
+                "offset_bits": 1011
               }
             }
           }
@@ -2809,33 +2817,34 @@
       "480min": {
         "window_span_days": 26.829166666666666,
         "ig_baseline": {
-          "scheme": "IG (oe_cheby o=17)",
-          "n_params": 60,
-          "eval_ops": 357,
-          "max_cond": 1.415736453996697,
-          "unquant_pos_p95_m": 0.834922542801053,
-          "unquant_vel_p95_mms": 1.4443532470523037,
+          "scheme": "IG (oe_cheby o=21)",
+          "rcond": 1e-05,
+          "n_params": 72,
+          "eval_ops": 425,
+          "max_cond": 1.4157496276442967,
+          "unquant_pos_p95_m": 0.18819670056349902,
+          "unquant_vel_p95_mms": 0.36776612670566544,
           "quant_by_dx": {
             "0.01": {
-              "quant_pos_p95_m": 0.8350823179969069,
-              "quant_vel_p95_mms": 1.4500578915149707,
-              "ig_bits": 1004,
-              "offset_bits": 951,
-              "rice_bits": 896.1
+              "quant_pos_p95_m": 0.19098656437520423,
+              "quant_vel_p95_mms": 0.3727474529871873,
+              "ig_bits": 1096,
+              "offset_bits": 1031,
+              "rice_bits": 961.0333333333333
             },
             "0.02": {
-              "quant_pos_p95_m": 0.8378072583697741,
-              "quant_vel_p95_mms": 1.454931331776088,
-              "ig_bits": 944,
-              "offset_bits": 891,
-              "rice_bits": 836.0666666666667
+              "quant_pos_p95_m": 0.20579370195322808,
+              "quant_vel_p95_mms": 0.3892326909772232,
+              "ig_bits": 1024,
+              "offset_bits": 960,
+              "rice_bits": 888.9333333333333
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=11 k=[1,2,3] mA=0, P=60)",
-            "poly_order": 11,
+            "scheme": "OE+Cart+Four+u (p=15 k=[1,2,3] mA=0, P=72)",
+            "poly_order": 15,
             "harmonics": [
               1,
               2,
@@ -2843,29 +2852,29 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 60,
-            "eval_ops": 345,
-            "max_cond": 49445412.94922521,
-            "unquant_pos_p95_m": 1.494485839199103,
-            "unquant_vel_p95_mms": 2.4603430695891397,
+            "n_params": 72,
+            "eval_ops": 413,
+            "max_cond": 464256771261.11597,
+            "unquant_pos_p95_m": 0.4874215181635706,
+            "unquant_vel_p95_mms": 0.9083642473276814,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 1.4953701798393009,
-                "quant_vel_p95_mms": 2.457311560874621,
-                "ig_bits": 1115,
-                "offset_bits": 1062
+                "quant_pos_p95_m": 0.4881255251460067,
+                "quant_vel_p95_mms": 0.9047519140438164,
+                "ig_bits": 1381,
+                "offset_bits": 1316
               },
               "0.02": {
-                "quant_pos_p95_m": 1.4962254362711267,
-                "quant_vel_p95_mms": 2.452133086393067,
-                "ig_bits": 1055,
-                "offset_bits": 1002
+                "quant_pos_p95_m": 0.4897741053481136,
+                "quant_vel_p95_mms": 0.9097284603794552,
+                "ig_bits": 1309,
+                "offset_bits": 1244
               }
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
-            "poly_order": 9,
+            "scheme": "OE+Cart+Four+u (p=13 k=[1,2,3] mA=0, P=66)",
+            "poly_order": 13,
             "harmonics": [
               1,
               2,
@@ -2873,23 +2882,23 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 54,
-            "eval_ops": 311,
-            "max_cond": 696555.3138563938,
-            "unquant_pos_p95_m": 2.174708718749056,
-            "unquant_vel_p95_mms": 3.3472613486023124,
+            "n_params": 66,
+            "eval_ops": 379,
+            "max_cond": 4232538126.559409,
+            "unquant_pos_p95_m": 0.6789935025483754,
+            "unquant_vel_p95_mms": 1.204531070934312,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 2.173594694954426,
-                "quant_vel_p95_mms": 3.352987482424446,
-                "ig_bits": 1108,
-                "offset_bits": 1061
+                "quant_pos_p95_m": 0.6826736237198902,
+                "quant_vel_p95_mms": 1.2079880894055943,
+                "ig_bits": 1303,
+                "offset_bits": 1244
               },
               "0.02": {
-                "quant_pos_p95_m": 2.1735850101574354,
-                "quant_vel_p95_mms": 3.3543542195115807,
-                "ig_bits": 1054,
-                "offset_bits": 1007
+                "quant_pos_p95_m": 0.6784728349003296,
+                "quant_vel_p95_mms": 1.2098551821126715,
+                "ig_bits": 1237,
+                "offset_bits": 1178
               }
             }
           }
@@ -2901,6 +2910,7 @@
         "window_span_days": 27.065277777777776,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 5807756335487.791,
@@ -2910,22 +2920,22 @@
             "0.01": {
               "quant_pos_p95_m": 0.41477509821990755,
               "quant_vel_p95_mms": 1.392605984493874,
-              "ig_bits": 874,
-              "offset_bits": 827,
-              "rice_bits": 758.6
+              "ig_bits": 875,
+              "offset_bits": 828,
+              "rice_bits": 758.3333333333334
             },
             "0.02": {
               "quant_pos_p95_m": 0.416292087400317,
               "quant_vel_p95_mms": 1.3943271981491125,
-              "ig_bits": 820,
-              "offset_bits": 773,
-              "rice_bits": 704.3333333333334
+              "ig_bits": 821,
+              "offset_bits": 774,
+              "rice_bits": 704.0666666666667
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+            "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
             "poly_order": 9,
             "harmonics": [
               1,
@@ -2955,7 +2965,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+            "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
             "poly_order": 8,
             "harmonics": [
               1,
@@ -2985,7 +2995,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+            "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
             "poly_order": 6,
             "harmonics": [
               1,
@@ -3020,6 +3030,7 @@
         "window_span_days": 27.148611111111112,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 12087462037.486765,
@@ -3029,22 +3040,22 @@
             "0.01": {
               "quant_pos_p95_m": 2.43705317211229,
               "quant_vel_p95_mms": 5.983362454859478,
-              "ig_bits": 943,
-              "offset_bits": 896,
-              "rice_bits": 837.0666666666667
+              "ig_bits": 940,
+              "offset_bits": 893,
+              "rice_bits": 835.9666666666667
             },
             "0.02": {
               "quant_pos_p95_m": 2.444285560638071,
               "quant_vel_p95_mms": 5.975249626252364,
-              "ig_bits": 889,
-              "offset_bits": 842,
-              "rice_bits": 782.9666666666667
+              "ig_bits": 886,
+              "offset_bits": 839,
+              "rice_bits": 781.8666666666667
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+            "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
             "poly_order": 9,
             "harmonics": [
               1,
@@ -3074,7 +3085,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+            "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
             "poly_order": 8,
             "harmonics": [
               1,
@@ -3104,7 +3115,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+            "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
             "poly_order": 6,
             "harmonics": [
               1,
@@ -3150,6 +3161,7 @@
         "window_span_days": 27.231944444444444,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 48689062.71747235,
@@ -3159,22 +3171,22 @@
             "0.01": {
               "quant_pos_p95_m": 6.534744584286005,
               "quant_vel_p95_mms": 12.87941876523304,
-              "ig_bits": 1000,
-              "offset_bits": 953,
-              "rice_bits": 900.1666666666666
+              "ig_bits": 994,
+              "offset_bits": 947,
+              "rice_bits": 898.0
             },
             "0.02": {
               "quant_pos_p95_m": 6.527317191304377,
               "quant_vel_p95_mms": 12.871506844524976,
-              "ig_bits": 946,
-              "offset_bits": 899,
-              "rice_bits": 846.0666666666667
+              "ig_bits": 940,
+              "offset_bits": 893,
+              "rice_bits": 843.9
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+            "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
             "poly_order": 9,
             "harmonics": [
               1,
@@ -3204,7 +3216,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+            "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
             "poly_order": 8,
             "harmonics": [
               1,
@@ -3234,7 +3246,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+            "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
             "poly_order": 6,
             "harmonics": [
               1,
@@ -3271,6 +3283,7 @@
         "window_span_days": 27.122916666666665,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 1.3336765784971144e+16,
@@ -3279,23 +3292,23 @@
           "quant_by_dx": {
             "0.01": {
               "quant_pos_p95_m": 0.07573736111676588,
-              "quant_vel_p95_mms": 0.2314281433385132,
+              "quant_vel_p95_mms": 0.2302079915390082,
               "ig_bits": 828,
               "offset_bits": 781,
-              "rice_bits": 706.5666666666667
+              "rice_bits": 707.0666666666667
             },
             "0.02": {
-              "quant_pos_p95_m": 0.08859861847597364,
-              "quant_vel_p95_mms": 0.26306710006411876,
+              "quant_pos_p95_m": 0.08855174381322067,
+              "quant_vel_p95_mms": 0.26268699319953903,
               "ig_bits": 774,
               "offset_bits": 728,
-              "rice_bits": 652.6666666666666
+              "rice_bits": 653.1666666666666
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+            "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
             "poly_order": 9,
             "harmonics": [
               1,
@@ -3325,7 +3338,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+            "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
             "poly_order": 7,
             "harmonics": [
               1,
@@ -3355,7 +3368,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+            "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
             "poly_order": 6,
             "harmonics": [
               1,
@@ -3390,6 +3403,7 @@
         "window_span_days": 27.20625,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 592062664730814.5,
@@ -3399,22 +3413,22 @@
             "0.01": {
               "quant_pos_p95_m": 0.6440332650112018,
               "quant_vel_p95_mms": 1.445380984123491,
-              "ig_bits": 932,
-              "offset_bits": 885,
-              "rice_bits": 815.6
+              "ig_bits": 931,
+              "offset_bits": 884,
+              "rice_bits": 815.7
             },
             "0.02": {
               "quant_pos_p95_m": 0.6304643913777328,
               "quant_vel_p95_mms": 1.440878093180671,
-              "ig_bits": 878,
-              "offset_bits": 831,
-              "rice_bits": 761.4333333333333
+              "ig_bits": 877,
+              "offset_bits": 830,
+              "rice_bits": 761.5333333333333
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+            "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
             "poly_order": 9,
             "harmonics": [
               1,
@@ -3444,7 +3458,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+            "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
             "poly_order": 7,
             "harmonics": [
               1,
@@ -3474,7 +3488,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+            "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
             "poly_order": 6,
             "harmonics": [
               1,
@@ -3520,6 +3534,7 @@
         "window_span_days": 27.289583333333333,
         "ig_baseline": {
           "scheme": "IG (oe_cheby_fourier o=13)",
+          "rcond": 1e-05,
           "n_params": 54,
           "eval_ops": 321,
           "max_cond": 8242399842229.974,
@@ -3529,22 +3544,22 @@
             "0.01": {
               "quant_pos_p95_m": 3.4590364330549215,
               "quant_vel_p95_mms": 6.278395327801043,
-              "ig_bits": 1012,
-              "offset_bits": 965,
-              "rice_bits": 895.5333333333333
+              "ig_bits": 1013,
+              "offset_bits": 966,
+              "rice_bits": 894.9666666666667
             },
             "0.02": {
               "quant_pos_p95_m": 3.4423135051766827,
               "quant_vel_p95_mms": 6.286170158144919,
-              "ig_bits": 958,
-              "offset_bits": 911,
-              "rice_bits": 841.2666666666667
+              "ig_bits": 959,
+              "offset_bits": 912,
+              "rice_bits": 840.7
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0, P=54)",
+            "scheme": "OE+Cart+Four+u (p=9 k=[1,2,3] mA=0, P=54)",
             "poly_order": 9,
             "harmonics": [
               1,
@@ -3574,7 +3589,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+            "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
             "poly_order": 7,
             "harmonics": [
               1,
@@ -3604,7 +3619,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0, P=45)",
+            "scheme": "OE+Cart+Four+u (p=6 k=[1,2,3] mA=0, P=45)",
             "poly_order": 6,
             "harmonics": [
               1,
@@ -3640,33 +3655,34 @@
       "240min": {
         "window_span_days": 27.629166666666666,
         "ig_baseline": {
-          "scheme": "IG (oe_cheby_fourier o=14)",
-          "n_params": 57,
-          "eval_ops": 338,
-          "max_cond": 2.211080000749975e+16,
-          "unquant_pos_p95_m": 0.016400538144611274,
-          "unquant_vel_p95_mms": 0.05231992598134586,
+          "scheme": "IG (oe_cheby_fourier o=15)",
+          "rcond": 1e-05,
+          "n_params": 60,
+          "eval_ops": 355,
+          "max_cond": 2.1890430261606836e+16,
+          "unquant_pos_p95_m": 0.01044343727384515,
+          "unquant_vel_p95_mms": 0.03528505527058986,
           "quant_by_dx": {
             "0.01": {
-              "quant_pos_p95_m": 0.036003730261696,
-              "quant_vel_p95_mms": 0.07600019337364305,
-              "ig_bits": 839,
-              "offset_bits": 791,
-              "rice_bits": 701.5666666666667
+              "quant_pos_p95_m": 0.03673762362457217,
+              "quant_vel_p95_mms": 0.0677979029147418,
+              "ig_bits": 856,
+              "offset_bits": 805,
+              "rice_bits": 709.4
             },
             "0.02": {
-              "quant_pos_p95_m": 0.07212485564574393,
-              "quant_vel_p95_mms": 0.11104642801283755,
-              "ig_bits": 782,
-              "offset_bits": 733,
-              "rice_bits": 648.5666666666667
+              "quant_pos_p95_m": 0.07285643979348454,
+              "quant_vel_p95_mms": 0.11121057743868505,
+              "ig_bits": 797,
+              "offset_bits": 746,
+              "rice_bits": 655.6333333333333
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-            "poly_order": 10,
+            "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+            "poly_order": 11,
             "harmonics": [
               1,
               2,
@@ -3674,28 +3690,28 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 57,
-            "eval_ops": 328,
-            "max_cond": 1.2550907604647208e+17,
-            "unquant_pos_p95_m": 0.00770827489780239,
-            "unquant_vel_p95_mms": 0.025976096495119002,
+            "n_params": 60,
+            "eval_ops": 345,
+            "max_cond": 8.278504408873752e+16,
+            "unquant_pos_p95_m": 0.005573699001450912,
+            "unquant_vel_p95_mms": 0.019712818518523332,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 0.03664859318336884,
-                "quant_vel_p95_mms": 0.053694237128158136,
-                "ig_bits": 923,
-                "offset_bits": 873
+                "quant_pos_p95_m": 0.03633517692256068,
+                "quant_vel_p95_mms": 0.053822513074802736,
+                "ig_bits": 944,
+                "offset_bits": 891
               },
               "0.02": {
-                "quant_pos_p95_m": 0.08421506280310576,
-                "quant_vel_p95_mms": 0.08267461578289996,
-                "ig_bits": 866,
-                "offset_bits": 816
+                "quant_pos_p95_m": 0.08202699564369062,
+                "quant_vel_p95_mms": 0.08468489864852723,
+                "ig_bits": 884,
+                "offset_bits": 832
               }
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+            "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
             "poly_order": 8,
             "harmonics": [
               1,
@@ -3725,7 +3741,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+            "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
             "poly_order": 7,
             "harmonics": [
               1,
@@ -3759,33 +3775,34 @@
       "360min": {
         "window_span_days": 27.7125,
         "ig_baseline": {
-          "scheme": "IG (oe_cheby_fourier o=14)",
-          "n_params": 57,
-          "eval_ops": 338,
-          "max_cond": 1.0980439142494966e+16,
-          "unquant_pos_p95_m": 0.19646205656345447,
-          "unquant_vel_p95_mms": 0.45970045041291513,
+          "scheme": "IG (oe_cheby_fourier o=15)",
+          "rcond": 1e-05,
+          "n_params": 60,
+          "eval_ops": 355,
+          "max_cond": 1.1361007091973472e+16,
+          "unquant_pos_p95_m": 0.1312172222417278,
+          "unquant_vel_p95_mms": 0.32599772237764907,
           "quant_by_dx": {
             "0.01": {
-              "quant_pos_p95_m": 0.19968630797160938,
-              "quant_vel_p95_mms": 0.4628572051482343,
-              "ig_bits": 933,
-              "offset_bits": 883,
-              "rice_bits": 807.1
+              "quant_pos_p95_m": 0.1365582736392394,
+              "quant_vel_p95_mms": 0.3289438828578025,
+              "ig_bits": 957,
+              "offset_bits": 904,
+              "rice_bits": 823.2
             },
             "0.02": {
-              "quant_pos_p95_m": 0.2009123741902004,
-              "quant_vel_p95_mms": 0.47419987994549573,
-              "ig_bits": 876,
-              "offset_bits": 826,
-              "rice_bits": 750.0333333333333
+              "quant_pos_p95_m": 0.14307041009651394,
+              "quant_vel_p95_mms": 0.3322403113374176,
+              "ig_bits": 897,
+              "offset_bits": 844,
+              "rice_bits": 763.4666666666667
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-            "poly_order": 10,
+            "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+            "poly_order": 11,
             "harmonics": [
               1,
               2,
@@ -3793,28 +3810,28 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 57,
-            "eval_ops": 328,
-            "max_cond": 3.88885071577786e+16,
-            "unquant_pos_p95_m": 0.01040823934501987,
-            "unquant_vel_p95_mms": 0.02784266557814778,
+            "n_params": 60,
+            "eval_ops": 345,
+            "max_cond": 4.264888638122326e+16,
+            "unquant_pos_p95_m": 0.010549248250658417,
+            "unquant_vel_p95_mms": 0.025127600816802417,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 0.0393066533527401,
-                "quant_vel_p95_mms": 0.04409926838090409,
-                "ig_bits": 982,
-                "offset_bits": 933
+                "quant_pos_p95_m": 0.03928863226097924,
+                "quant_vel_p95_mms": 0.046196322086508826,
+                "ig_bits": 1017,
+                "offset_bits": 964
               },
               "0.02": {
-                "quant_pos_p95_m": 0.08262198819963763,
-                "quant_vel_p95_mms": 0.07139022418575272,
-                "ig_bits": 925,
-                "offset_bits": 875
+                "quant_pos_p95_m": 0.08021069927910175,
+                "quant_vel_p95_mms": 0.07350686747484572,
+                "ig_bits": 957,
+                "offset_bits": 904
               }
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+            "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
             "poly_order": 8,
             "harmonics": [
               1,
@@ -3844,7 +3861,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+            "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
             "poly_order": 7,
             "harmonics": [
               1,
@@ -3889,33 +3906,34 @@
       "480min": {
         "window_span_days": 27.795833333333334,
         "ig_baseline": {
-          "scheme": "IG (oe_cheby_fourier o=14)",
-          "n_params": 57,
-          "eval_ops": 338,
-          "max_cond": 412048502796665.25,
-          "unquant_pos_p95_m": 1.0995936266019453,
-          "unquant_vel_p95_mms": 2.0112468796052125,
+          "scheme": "IG (oe_cheby_fourier o=15)",
+          "rcond": 1e-05,
+          "n_params": 60,
+          "eval_ops": 355,
+          "max_cond": 4774653318814615.0,
+          "unquant_pos_p95_m": 0.765780447070296,
+          "unquant_vel_p95_mms": 1.5106246213404266,
           "quant_by_dx": {
             "0.01": {
-              "quant_pos_p95_m": 1.0941204582875663,
-              "quant_vel_p95_mms": 2.0059038794352424,
-              "ig_bits": 1006,
-              "offset_bits": 956,
-              "rice_bits": 887.2
+              "quant_pos_p95_m": 0.7696613919174231,
+              "quant_vel_p95_mms": 1.5081042515177456,
+              "ig_bits": 1037,
+              "offset_bits": 985,
+              "rice_bits": 910.1666666666666
             },
             "0.02": {
-              "quant_pos_p95_m": 1.0962639365510272,
-              "quant_vel_p95_mms": 2.0134855044443505,
-              "ig_bits": 949,
-              "offset_bits": 899,
-              "rice_bits": 830.1
+              "quant_pos_p95_m": 0.7674266932799305,
+              "quant_vel_p95_mms": 1.5060876158732166,
+              "ig_bits": 977,
+              "offset_bits": 926,
+              "rice_bits": 850.2
             }
           }
         },
         "oecart_variants": [
           {
-            "scheme": "OE+Cart Mod-u (p=10 k=[1,2,3] mA=0, P=57)",
-            "poly_order": 10,
+            "scheme": "OE+Cart+Four+u (p=11 k=[1,2,3] mA=0, P=60)",
+            "poly_order": 11,
             "harmonics": [
               1,
               2,
@@ -3923,28 +3941,28 @@
             ],
             "amp_order": 0,
             "rcond": 1e-05,
-            "n_params": 57,
-            "eval_ops": 328,
-            "max_cond": 9102387417810186.0,
-            "unquant_pos_p95_m": 0.038137846720164896,
-            "unquant_vel_p95_mms": 0.0836284869022088,
+            "n_params": 60,
+            "eval_ops": 345,
+            "max_cond": 1.177912868773554e+16,
+            "unquant_pos_p95_m": 0.02419072341233223,
+            "unquant_vel_p95_mms": 0.05797728460066134,
             "quant_by_dx": {
               "0.01": {
-                "quant_pos_p95_m": 0.05126905217993112,
-                "quant_vel_p95_mms": 0.08818508501256947,
-                "ig_bits": 1044,
-                "offset_bits": 994
+                "quant_pos_p95_m": 0.04319064288418586,
+                "quant_vel_p95_mms": 0.06541281811797132,
+                "ig_bits": 1075,
+                "offset_bits": 1022
               },
               "0.02": {
-                "quant_pos_p95_m": 0.08276402039536111,
-                "quant_vel_p95_mms": 0.10525691477346294,
-                "ig_bits": 987,
-                "offset_bits": 937
+                "quant_pos_p95_m": 0.08321917570614326,
+                "quant_vel_p95_mms": 0.0868369340965997,
+                "ig_bits": 1015,
+                "offset_bits": 963
               }
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0, P=51)",
+            "scheme": "OE+Cart+Four+u (p=8 k=[1,2,3] mA=0, P=51)",
             "poly_order": 8,
             "harmonics": [
               1,
@@ -3974,7 +3992,7 @@
             }
           },
           {
-            "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0, P=48)",
+            "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0, P=48)",
             "poly_order": 7,
             "harmonics": [
               1,
@@ -4007,5 +4025,5 @@
       }
     }
   },
-  "elapsed_s": 40.69126300001517
+  "elapsed_s": 41.499613374471664
 }

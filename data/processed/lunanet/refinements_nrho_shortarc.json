@@ -1,10 +1,19 @@
 {
   "metadata": {
-    "runtime_seconds": 145.1214253329672
+    "runtime_seconds": 150.5491060419008
   },
   "part_a_loose_dx_equal_error": {
     "polar_6h": {
       "dur_days": 7.0,
+      "zyz_orientation_deg4": {
+        "n_params": 15,
+        "fixed_bits": 244,
+        "offset_bits": 211,
+        "fixed_bpd": 34.857142857142854,
+        "offset_bpd": 30.142857142857142,
+        "pos_p95_m": 1.393004679270271,
+        "vel_p95_mms": 0.40628515942736776
+      },
       "pw_ig_sweep": [
         {
           "scheme": "PW-IG (6h)",
@@ -20,7 +29,7 @@
           "ig_bits_per_arc": 16212,
           "offset_bits_per_arc": 15316,
           "rice_bits_per_arc": 14562.750000000002,
-          "eval_ops_total": 220,
+          "eval_ops_total": 238,
           "arc_days": 7.0,
           "ig_bpd": 2316.0,
           "off_bpd": 2188.0
@@ -39,7 +48,7 @@
           "ig_bits_per_arc": 13888,
           "offset_bits_per_arc": 12992,
           "rice_bits_per_arc": 12240.5,
-          "eval_ops_total": 220,
+          "eval_ops_total": 238,
           "arc_days": 7.0,
           "ig_bpd": 1984.0,
           "off_bpd": 1856.0
@@ -58,7 +67,7 @@
           "ig_bits_per_arc": 11704,
           "offset_bits_per_arc": 10836,
           "rice_bits_per_arc": 10061.75,
-          "eval_ops_total": 220,
+          "eval_ops_total": 238,
           "arc_days": 7.0,
           "ig_bpd": 1672.0,
           "off_bpd": 1548.0
@@ -77,7 +86,7 @@
           "ig_bits_per_arc": 9660,
           "offset_bits_per_arc": 8932,
           "rice_bits_per_arc": 8076.25,
-          "eval_ops_total": 220,
+          "eval_ops_total": 238,
           "arc_days": 7.0,
           "ig_bpd": 1380.0,
           "off_bpd": 1276.0
@@ -96,7 +105,7 @@
           "ig_bits_per_arc": 8624,
           "offset_bits_per_arc": 7868,
           "rice_bits_per_arc": 7029.5,
-          "eval_ops_total": 220,
+          "eval_ops_total": 238,
           "arc_days": 7.0,
           "ig_bpd": 1232.0,
           "off_bpd": 1124.0
@@ -115,7 +124,7 @@
           "ig_bits_per_arc": 17584,
           "offset_bits_per_arc": 16520,
           "rice_bits_per_arc": 15600.75,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 2512.0,
           "off_bpd": 2360.0
@@ -134,7 +143,7 @@
           "ig_bits_per_arc": 14924,
           "offset_bits_per_arc": 13860,
           "rice_bits_per_arc": 12947.25,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 2132.0,
           "off_bpd": 1980.0
@@ -153,7 +162,7 @@
           "ig_bits_per_arc": 12404,
           "offset_bits_per_arc": 11396,
           "rice_bits_per_arc": 10455.75,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 1772.0,
           "off_bpd": 1628.0
@@ -172,7 +181,7 @@
           "ig_bits_per_arc": 10164,
           "offset_bits_per_arc": 9324,
           "rice_bits_per_arc": 8222.5,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 1452.0,
           "off_bpd": 1332.0
@@ -191,7 +200,7 @@
           "ig_bits_per_arc": 9128,
           "offset_bits_per_arc": 8204,
           "rice_bits_per_arc": 7076.75,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 1304.0,
           "off_bpd": 1172.0
@@ -210,7 +219,7 @@
           "ig_bits_per_arc": 14679,
           "offset_bits_per_arc": 13881,
           "rice_bits_per_arc": 12848.5,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 2097.0,
           "off_bpd": 1983.0
@@ -229,7 +238,7 @@
           "ig_bits_per_arc": 12684,
           "offset_bits_per_arc": 11886,
           "rice_bits_per_arc": 10854.0,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 1812.0,
           "off_bpd": 1698.0
@@ -248,7 +257,7 @@
           "ig_bits_per_arc": 10794,
           "offset_bits_per_arc": 9996,
           "rice_bits_per_arc": 8970.25,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 1542.0,
           "off_bpd": 1428.0
@@ -267,7 +276,7 @@
           "ig_bits_per_arc": 9030,
           "offset_bits_per_arc": 8253,
           "rice_bits_per_arc": 7250.0,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 1290.0,
           "off_bpd": 1179.0
@@ -286,7 +295,7 @@
           "ig_bits_per_arc": 8085,
           "offset_bits_per_arc": 7392,
           "rice_bits_per_arc": 6346.5,
-          "eval_ops_total": 250,
+          "eval_ops_total": 272,
           "arc_days": 7.0,
           "ig_bpd": 1155.0,
           "off_bpd": 1056.0
@@ -305,7 +314,7 @@
           "ig_bits_per_arc": 15897,
           "offset_bits_per_arc": 14973,
           "rice_bits_per_arc": 13797.5,
-          "eval_ops_total": 280,
+          "eval_ops_total": 306,
           "arc_days": 7.0,
           "ig_bpd": 2271.0,
           "off_bpd": 2139.0
@@ -324,7 +333,7 @@
           "ig_bits_per_arc": 13650,
           "offset_bits_per_arc": 12726,
           "rice_bits_per_arc": 11552.5,
-          "eval_ops_total": 280,
+          "eval_ops_total": 306,
           "arc_days": 7.0,
           "ig_bpd": 1950.0,
           "off_bpd": 1818.0
@@ -343,7 +352,7 @@
           "ig_bits_per_arc": 11508,
           "offset_bits_per_arc": 10584,
           "rice_bits_per_arc": 9415.75,
-          "eval_ops_total": 280,
+          "eval_ops_total": 306,
           "arc_days": 7.0,
           "ig_bpd": 1644.0,
           "off_bpd": 1512.0
@@ -362,7 +371,7 @@
           "ig_bits_per_arc": 9492,
           "offset_bits_per_arc": 8631,
           "rice_bits_per_arc": 7488.0,
-          "eval_ops_total": 280,
+          "eval_ops_total": 306,
           "arc_days": 7.0,
           "ig_bpd": 1356.0,
           "off_bpd": 1233.0
@@ -381,7 +390,7 @@
           "ig_bits_per_arc": 8484,
           "offset_bits_per_arc": 7686,
           "rice_bits_per_arc": 6464.0,
-          "eval_ops_total": 280,
+          "eval_ops_total": 306,
           "arc_days": 7.0,
           "ig_bpd": 1212.0,
           "off_bpd": 1098.0
@@ -405,6 +414,8 @@
           "offset_bits_per_arc": 1888,
           "rice_bits_per_arc": 2106.25,
           "eval_ops_total": 713,
+          "quant_pos_p95_with_zyz_m": 28.745796956928086,
+          "quant_vel_p95_with_zyz_mms": 6.172853048873584,
           "arc_days": 7.0,
           "ig_bpd": 295.42857142857144,
           "off_bpd": 269.7142857142857
@@ -426,6 +437,8 @@
           "offset_bits_per_arc": 1546,
           "rice_bits_per_arc": 1759.75,
           "eval_ops_total": 713,
+          "quant_pos_p95_with_zyz_m": 28.930520669497295,
+          "quant_vel_p95_with_zyz_mms": 6.143843047822378,
           "arc_days": 7.0,
           "ig_bpd": 246.28571428571428,
           "off_bpd": 220.85714285714286
@@ -447,6 +460,8 @@
           "offset_bits_per_arc": 1365,
           "rice_bits_per_arc": 1578.75,
           "eval_ops_total": 713,
+          "quant_pos_p95_with_zyz_m": 29.639128403181733,
+          "quant_vel_p95_with_zyz_mms": 6.350797810629234,
           "arc_days": 7.0,
           "ig_bpd": 220.57142857142858,
           "off_bpd": 195.0
@@ -468,6 +483,8 @@
           "offset_bits_per_arc": 1195,
           "rice_bits_per_arc": 1400.5,
           "eval_ops_total": 713,
+          "quant_pos_p95_with_zyz_m": 31.362970475648588,
+          "quant_vel_p95_with_zyz_mms": 6.894187111490073,
           "arc_days": 7.0,
           "ig_bpd": 195.0,
           "off_bpd": 170.71428571428572
@@ -489,6 +506,8 @@
           "offset_bits_per_arc": 2494,
           "rice_bits_per_arc": 2780.75,
           "eval_ops_total": 1025,
+          "quant_pos_p95_with_zyz_m": 11.635107387996834,
+          "quant_vel_p95_with_zyz_mms": 2.505141796793367,
           "arc_days": 7.0,
           "ig_bpd": 395.42857142857144,
           "off_bpd": 356.2857142857143
@@ -510,6 +529,8 @@
           "offset_bits_per_arc": 1980,
           "rice_bits_per_arc": 2261.75,
           "eval_ops_total": 1025,
+          "quant_pos_p95_with_zyz_m": 12.657540590959053,
+          "quant_vel_p95_with_zyz_mms": 2.7968998739875657,
           "arc_days": 7.0,
           "ig_bpd": 320.42857142857144,
           "off_bpd": 282.85714285714283
@@ -531,6 +552,8 @@
           "offset_bits_per_arc": 1718,
           "rice_bits_per_arc": 1990.5,
           "eval_ops_total": 1025,
+          "quant_pos_p95_with_zyz_m": 12.993286982624904,
+          "quant_vel_p95_with_zyz_mms": 3.092212345708911,
           "arc_days": 7.0,
           "ig_bpd": 282.42857142857144,
           "off_bpd": 245.42857142857142
@@ -552,6 +575,8 @@
           "offset_bits_per_arc": 1475,
           "rice_bits_per_arc": 1731.5,
           "eval_ops_total": 1025,
+          "quant_pos_p95_with_zyz_m": 18.103690195208,
+          "quant_vel_p95_with_zyz_mms": 4.41375702243946,
           "arc_days": 7.0,
           "ig_bpd": 246.28571428571428,
           "off_bpd": 210.71428571428572
@@ -571,7 +596,7 @@
         "ig_bits_per_arc": 12404,
         "offset_bits_per_arc": 11396,
         "rice_bits_per_arc": 10455.75,
-        "eval_ops_total": 250,
+        "eval_ops_total": 272,
         "arc_days": 7.0,
         "ig_bpd": 1772.0,
         "off_bpd": 1628.0
@@ -590,7 +615,7 @@
         "ig_bits_per_arc": 8484,
         "offset_bits_per_arc": 7686,
         "rice_bits_per_arc": 6464.0,
-        "eval_ops_total": 280,
+        "eval_ops_total": 306,
         "arc_days": 7.0,
         "ig_bpd": 1212.0,
         "off_bpd": 1098.0
@@ -609,7 +634,7 @@
         "ig_bits_per_arc": 8484,
         "offset_bits_per_arc": 7686,
         "rice_bits_per_arc": 6464.0,
-        "eval_ops_total": 280,
+        "eval_ops_total": 306,
         "arc_days": 7.0,
         "ig_bpd": 1212.0,
         "off_bpd": 1098.0
@@ -631,16 +656,55 @@
         "offset_bits_per_arc": 1195,
         "rice_bits_per_arc": 1400.5,
         "eval_ops_total": 713,
+        "quant_pos_p95_with_zyz_m": 31.362970475648588,
+        "quant_vel_p95_with_zyz_mms": 6.894187111490073,
+        "arc_days": 7.0,
+        "ig_bpd": 195.0,
+        "off_bpd": 170.71428571428572
+      },
+      "best_eq_mod_lnis_v5_with_zyz": {
+        "scheme": "Eq-Mod-Time F=36",
+        "total_freqs": 36,
+        "amp_order": 1,
+        "phase_order": 0,
+        "poly_order": 6,
+        "delta_x_m": 2.0,
+        "n_params_per_arc": 186,
+        "max_cond": 16.39706090566649,
+        "unquant_pos_p95_m": 28.818458691524445,
+        "unquant_vel_p95_mms": 6.162006619648747,
+        "quant_pos_p95_m": 31.12919185013435,
+        "quant_vel_p95_mms": 6.8682116428090225,
+        "ig_bits_per_arc": 1365,
+        "offset_bits_per_arc": 1195,
+        "rice_bits_per_arc": 1400.5,
+        "eval_ops_total": 713,
+        "quant_pos_p95_with_zyz_m": 31.362970475648588,
+        "quant_vel_p95_with_zyz_mms": 6.894187111490073,
         "arc_days": 7.0,
         "ig_bpd": 195.0,
         "off_bpd": 170.71428571428572
       },
       "lnis_ig_ratio": 9.087179487179487,
       "lnis_off_ratio": 9.536401673640167,
+      "lnis_ig_ratio_with_zyz_constellation": 9.087179487179487,
+      "lnis_off_ratio_with_zyz_constellation": 9.536401673640167,
+      "lnis_ig_ratio_with_zyz_standalone": 7.709136109384711,
+      "lnis_off_ratio_with_zyz_standalone": 8.105263157894736,
+      "zyz_overhead_pct_of_eqmod_fixed": 17.875457875457876,
       "matched_pos_ig_ratio": 6.2153846153846155
     },
     "elfo_12h_lnss": {
       "dur_days": 5.0,
+      "zyz_orientation_deg4": {
+        "n_params": 15,
+        "fixed_bits": 244,
+        "offset_bits": 212,
+        "fixed_bpd": 48.8,
+        "offset_bpd": 42.4,
+        "pos_p95_m": 0.7135334549975095,
+        "vel_p95_mms": 0.08960909322257914
+      },
       "pw_ig_sweep": [
         {
           "scheme": "PW-IG (6h)",
@@ -656,7 +720,7 @@
           "ig_bits_per_arc": 14460,
           "offset_bits_per_arc": 13700,
           "rice_bits_per_arc": 12377.0,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 2892.0,
           "off_bpd": 2740.0
@@ -675,7 +739,7 @@
           "ig_bits_per_arc": 12520,
           "offset_bits_per_arc": 11760,
           "rice_bits_per_arc": 10439.400000000001,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 2504.0,
           "off_bpd": 2352.0
@@ -694,7 +758,7 @@
           "ig_bits_per_arc": 10720,
           "offset_bits_per_arc": 9960,
           "rice_bits_per_arc": 8644.6,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 2144.0,
           "off_bpd": 1992.0
@@ -713,7 +777,7 @@
           "ig_bits_per_arc": 9140,
           "offset_bits_per_arc": 8420,
           "rice_bits_per_arc": 7156.799999999999,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 1828.0,
           "off_bpd": 1684.0
@@ -732,7 +796,7 @@
           "ig_bits_per_arc": 8260,
           "offset_bits_per_arc": 7560,
           "rice_bits_per_arc": 6364.2,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 1652.0,
           "off_bpd": 1512.0
@@ -751,7 +815,7 @@
           "ig_bits_per_arc": 15580,
           "offset_bits_per_arc": 14700,
           "rice_bits_per_arc": 13082.0,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 3116.0,
           "off_bpd": 2940.0
@@ -770,7 +834,7 @@
           "ig_bits_per_arc": 13400,
           "offset_bits_per_arc": 12540,
           "rice_bits_per_arc": 10900.599999999999,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 2680.0,
           "off_bpd": 2508.0
@@ -789,7 +853,7 @@
           "ig_bits_per_arc": 11360,
           "offset_bits_per_arc": 10480,
           "rice_bits_per_arc": 8897.2,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 2272.0,
           "off_bpd": 2096.0
@@ -808,7 +872,7 @@
           "ig_bits_per_arc": 9580,
           "offset_bits_per_arc": 8780,
           "rice_bits_per_arc": 7274.6,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1916.0,
           "off_bpd": 1756.0
@@ -827,7 +891,7 @@
           "ig_bits_per_arc": 8660,
           "offset_bits_per_arc": 7880,
           "rice_bits_per_arc": 6420.8,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1732.0,
           "off_bpd": 1576.0
@@ -846,7 +910,7 @@
           "ig_bits_per_arc": 12735,
           "offset_bits_per_arc": 12075,
           "rice_bits_per_arc": 10864.800000000001,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 2547.0,
           "off_bpd": 2415.0
@@ -865,7 +929,7 @@
           "ig_bits_per_arc": 11100,
           "offset_bits_per_arc": 10440,
           "rice_bits_per_arc": 9229.0,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 2220.0,
           "off_bpd": 2088.0
@@ -884,7 +948,7 @@
           "ig_bits_per_arc": 9570,
           "offset_bits_per_arc": 8910,
           "rice_bits_per_arc": 7701.4,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1914.0,
           "off_bpd": 1782.0
@@ -903,7 +967,7 @@
           "ig_bits_per_arc": 8220,
           "offset_bits_per_arc": 7590,
           "rice_bits_per_arc": 6376.4,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1644.0,
           "off_bpd": 1518.0
@@ -922,7 +986,7 @@
           "ig_bits_per_arc": 7455,
           "offset_bits_per_arc": 6855,
           "rice_bits_per_arc": 5657.6,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1491.0,
           "off_bpd": 1371.0
@@ -941,7 +1005,7 @@
           "ig_bits_per_arc": 13695,
           "offset_bits_per_arc": 12945,
           "rice_bits_per_arc": 11497.6,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2739.0,
           "off_bpd": 2589.0
@@ -960,7 +1024,7 @@
           "ig_bits_per_arc": 11880,
           "offset_bits_per_arc": 11130,
           "rice_bits_per_arc": 9683.199999999999,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2376.0,
           "off_bpd": 2226.0
@@ -979,7 +1043,7 @@
           "ig_bits_per_arc": 10170,
           "offset_bits_per_arc": 9420,
           "rice_bits_per_arc": 7973.0,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2034.0,
           "off_bpd": 1884.0
@@ -998,7 +1062,7 @@
           "ig_bits_per_arc": 8640,
           "offset_bits_per_arc": 7920,
           "rice_bits_per_arc": 6519.4,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1728.0,
           "off_bpd": 1584.0
@@ -1017,7 +1081,7 @@
           "ig_bits_per_arc": 7800,
           "offset_bits_per_arc": 7125,
           "rice_bits_per_arc": 5763.2,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1560.0,
           "off_bpd": 1425.0
@@ -1036,7 +1100,7 @@
           "ig_bits_per_arc": 11592,
           "offset_bits_per_arc": 10992,
           "rice_bits_per_arc": 10029.599999999999,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2318.4,
           "off_bpd": 2198.4
@@ -1055,7 +1119,7 @@
           "ig_bits_per_arc": 10128,
           "offset_bits_per_arc": 9528,
           "rice_bits_per_arc": 8565.2,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2025.6,
           "off_bpd": 1905.6
@@ -1074,7 +1138,7 @@
           "ig_bits_per_arc": 8760,
           "offset_bits_per_arc": 8160,
           "rice_bits_per_arc": 7195.6,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1752.0,
           "off_bpd": 1632.0
@@ -1093,7 +1157,7 @@
           "ig_bits_per_arc": 7536,
           "offset_bits_per_arc": 6948,
           "rice_bits_per_arc": 5977.200000000001,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1507.2,
           "off_bpd": 1389.6
@@ -1112,7 +1176,7 @@
           "ig_bits_per_arc": 6852,
           "offset_bits_per_arc": 6264,
           "rice_bits_per_arc": 5307.6,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1370.4,
           "off_bpd": 1252.8
@@ -1149,6 +1213,8 @@
           "offset_bits_per_arc": 6889,
           "rice_bits_per_arc": 7335.8,
           "eval_ops_total": 1606,
+          "quant_pos_p95_with_zyz_m": 14.229334775905189,
+          "quant_vel_p95_with_zyz_mms": 2.6865079531155525,
           "arc_days": 5.0,
           "ig_bpd": 1502.6,
           "off_bpd": 1377.8
@@ -1183,6 +1249,8 @@
           "offset_bits_per_arc": 4795,
           "rice_bits_per_arc": 5200.8,
           "eval_ops_total": 1606,
+          "quant_pos_p95_with_zyz_m": 14.710411087305065,
+          "quant_vel_p95_with_zyz_mms": 2.787441019155619,
           "arc_days": 5.0,
           "ig_bpd": 1078.4,
           "off_bpd": 959.0
@@ -1217,9 +1285,47 @@
           "offset_bits_per_arc": 4238,
           "rice_bits_per_arc": 4618.4,
           "eval_ops_total": 1606,
+          "quant_pos_p95_with_zyz_m": 16.00656070834242,
+          "quant_vel_p95_with_zyz_mms": 2.9681673918144376,
           "arc_days": 5.0,
           "ig_bpd": 964.8,
           "off_bpd": 847.6
+        },
+        {
+          "scheme": "Eq-Mod-E",
+          "carrier_type": "eccentric",
+          "n_harmonics": 12,
+          "amp_orders": [
+            4,
+            4,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "poly_order": 9,
+          "delta_x_m": 1.5,
+          "n_params_per_arc": 640,
+          "max_cond": 14.762788597855229,
+          "unquant_pos_p95_m": 14.361480707739434,
+          "unquant_vel_p95_mms": 2.67039895609927,
+          "quant_pos_p95_m": 16.017218240789422,
+          "quant_vel_p95_mms": 3.0785328613191294,
+          "ig_bits_per_arc": 4665,
+          "offset_bits_per_arc": 4072,
+          "rice_bits_per_arc": 4449.4,
+          "eval_ops_total": 1606,
+          "quant_pos_p95_with_zyz_m": 15.853793902275498,
+          "quant_vel_p95_with_zyz_mms": 3.0892792523641206,
+          "arc_days": 5.0,
+          "ig_bpd": 933.0,
+          "off_bpd": 814.4
         },
         {
           "scheme": "Eq-Mod-E",
@@ -1251,6 +1357,8 @@
           "offset_bits_per_arc": 3706,
           "rice_bits_per_arc": 4067.8,
           "eval_ops_total": 1606,
+          "quant_pos_p95_with_zyz_m": 19.187567379628273,
+          "quant_vel_p95_with_zyz_mms": 3.7276469025198433,
           "arc_days": 5.0,
           "ig_bpd": 859.6,
           "off_bpd": 741.2
@@ -1285,6 +1393,8 @@
           "offset_bits_per_arc": 3570,
           "rice_bits_per_arc": 3913.4,
           "eval_ops_total": 1606,
+          "quant_pos_p95_with_zyz_m": 21.25489904707935,
+          "quant_vel_p95_with_zyz_mms": 4.277201099897471,
           "arc_days": 5.0,
           "ig_bpd": 831.4,
           "off_bpd": 714.0
@@ -1304,7 +1414,7 @@
         "ig_bits_per_arc": 11360,
         "offset_bits_per_arc": 10480,
         "rice_bits_per_arc": 8897.2,
-        "eval_ops_total": 273,
+        "eval_ops_total": 304,
         "arc_days": 5.0,
         "ig_bpd": 2272.0,
         "off_bpd": 2096.0
@@ -1323,7 +1433,7 @@
         "ig_bits_per_arc": 7455,
         "offset_bits_per_arc": 6855,
         "rice_bits_per_arc": 5657.6,
-        "eval_ops_total": 273,
+        "eval_ops_total": 304,
         "arc_days": 5.0,
         "ig_bpd": 1491.0,
         "off_bpd": 1371.0
@@ -1342,7 +1452,7 @@
         "ig_bits_per_arc": 7455,
         "offset_bits_per_arc": 6855,
         "rice_bits_per_arc": 5657.6,
-        "eval_ops_total": 273,
+        "eval_ops_total": 304,
         "arc_days": 5.0,
         "ig_bpd": 1491.0,
         "off_bpd": 1371.0
@@ -1377,16 +1487,68 @@
         "offset_bits_per_arc": 3570,
         "rice_bits_per_arc": 3913.4,
         "eval_ops_total": 1606,
+        "quant_pos_p95_with_zyz_m": 21.25489904707935,
+        "quant_vel_p95_with_zyz_mms": 4.277201099897471,
+        "arc_days": 5.0,
+        "ig_bpd": 831.4,
+        "off_bpd": 714.0
+      },
+      "best_eq_mod_lnis_v5_with_zyz": {
+        "scheme": "Eq-Mod-E",
+        "carrier_type": "eccentric",
+        "n_harmonics": 12,
+        "amp_orders": [
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "poly_order": 9,
+        "delta_x_m": 3.0,
+        "n_params_per_arc": 640,
+        "max_cond": 14.762788597855229,
+        "unquant_pos_p95_m": 14.361480707739434,
+        "unquant_vel_p95_mms": 2.67039895609927,
+        "quant_pos_p95_m": 21.337881292979393,
+        "quant_vel_p95_mms": 4.267933046237111,
+        "ig_bits_per_arc": 4157,
+        "offset_bits_per_arc": 3570,
+        "rice_bits_per_arc": 3913.4,
+        "eval_ops_total": 1606,
+        "quant_pos_p95_with_zyz_m": 21.25489904707935,
+        "quant_vel_p95_with_zyz_mms": 4.277201099897471,
         "arc_days": 5.0,
         "ig_bpd": 831.4,
         "off_bpd": 714.0
       },
       "lnis_ig_ratio": 2.732739956699543,
       "lnis_off_ratio": 2.9355742296918765,
+      "lnis_ig_ratio_with_zyz_constellation": 2.732739956699543,
+      "lnis_off_ratio_with_zyz_constellation": 2.9355742296918765,
+      "lnis_ig_ratio_with_zyz_standalone": 2.5812315382867532,
+      "lnis_off_ratio_with_zyz_standalone": 2.7710206240084614,
+      "zyz_overhead_pct_of_eqmod_fixed": 5.8696175126293,
       "matched_pos_ig_ratio": 1.793360596584075
     },
     "elfo_24h_lcns": {
       "dur_days": 5.0,
+      "zyz_orientation_deg4": {
+        "n_params": 15,
+        "fixed_bits": 250,
+        "offset_bits": 218,
+        "fixed_bpd": 50.0,
+        "offset_bpd": 43.6,
+        "pos_p95_m": 1.003934551833305,
+        "vel_p95_mms": 0.06866342073279799
+      },
       "pw_ig_sweep": [
         {
           "scheme": "PW-IG (6h)",
@@ -1402,7 +1564,7 @@
           "ig_bits_per_arc": 14080,
           "offset_bits_per_arc": 13320,
           "rice_bits_per_arc": 12017.6,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 2816.0,
           "off_bpd": 2664.0
@@ -1421,7 +1583,7 @@
           "ig_bits_per_arc": 12120,
           "offset_bits_per_arc": 11360,
           "rice_bits_per_arc": 10056.0,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 2424.0,
           "off_bpd": 2272.0
@@ -1440,7 +1602,7 @@
           "ig_bits_per_arc": 10320,
           "offset_bits_per_arc": 9600,
           "rice_bits_per_arc": 8309.400000000001,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 2064.0,
           "off_bpd": 1920.0
@@ -1459,7 +1621,7 @@
           "ig_bits_per_arc": 8800,
           "offset_bits_per_arc": 8100,
           "rice_bits_per_arc": 6954.2,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 1760.0,
           "off_bpd": 1620.0
@@ -1478,7 +1640,7 @@
           "ig_bits_per_arc": 8020,
           "offset_bits_per_arc": 7360,
           "rice_bits_per_arc": 6233.0,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 5.0,
           "ig_bpd": 1604.0,
           "off_bpd": 1472.0
@@ -1497,7 +1659,7 @@
           "ig_bits_per_arc": 15040,
           "offset_bits_per_arc": 14160,
           "rice_bits_per_arc": 12581.0,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 3008.0,
           "off_bpd": 2832.0
@@ -1516,7 +1678,7 @@
           "ig_bits_per_arc": 12840,
           "offset_bits_per_arc": 11960,
           "rice_bits_per_arc": 10391.199999999999,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 2568.0,
           "off_bpd": 2392.0
@@ -1535,7 +1697,7 @@
           "ig_bits_per_arc": 10800,
           "offset_bits_per_arc": 10000,
           "rice_bits_per_arc": 8516.8,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 2160.0,
           "off_bpd": 2000.0
@@ -1554,7 +1716,7 @@
           "ig_bits_per_arc": 9200,
           "offset_bits_per_arc": 8380,
           "rice_bits_per_arc": 7014.8,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1840.0,
           "off_bpd": 1676.0
@@ -1573,7 +1735,7 @@
           "ig_bits_per_arc": 8400,
           "offset_bits_per_arc": 7560,
           "rice_bits_per_arc": 6252.4,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1680.0,
           "off_bpd": 1512.0
@@ -1592,7 +1754,7 @@
           "ig_bits_per_arc": 12420,
           "offset_bits_per_arc": 11760,
           "rice_bits_per_arc": 10709.400000000001,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 2484.0,
           "off_bpd": 2352.0
@@ -1611,7 +1773,7 @@
           "ig_bits_per_arc": 10755,
           "offset_bits_per_arc": 10095,
           "rice_bits_per_arc": 9042.6,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 2151.0,
           "off_bpd": 2019.0
@@ -1630,7 +1792,7 @@
           "ig_bits_per_arc": 9225,
           "offset_bits_per_arc": 8580,
           "rice_bits_per_arc": 7515.2,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1845.0,
           "off_bpd": 1716.0
@@ -1649,7 +1811,7 @@
           "ig_bits_per_arc": 7875,
           "offset_bits_per_arc": 7275,
           "rice_bits_per_arc": 6246.6,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1575.0,
           "off_bpd": 1455.0
@@ -1668,7 +1830,7 @@
           "ig_bits_per_arc": 7170,
           "offset_bits_per_arc": 6540,
           "rice_bits_per_arc": 5545.599999999999,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 5.0,
           "ig_bpd": 1434.0,
           "off_bpd": 1308.0
@@ -1687,7 +1849,7 @@
           "ig_bits_per_arc": 13200,
           "offset_bits_per_arc": 12450,
           "rice_bits_per_arc": 11255.0,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2640.0,
           "off_bpd": 2490.0
@@ -1706,7 +1868,7 @@
           "ig_bits_per_arc": 11355,
           "offset_bits_per_arc": 10620,
           "rice_bits_per_arc": 9412.8,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2271.0,
           "off_bpd": 2124.0
@@ -1725,7 +1887,7 @@
           "ig_bits_per_arc": 9645,
           "offset_bits_per_arc": 8910,
           "rice_bits_per_arc": 7722.400000000001,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1929.0,
           "off_bpd": 1782.0
@@ -1744,7 +1906,7 @@
           "ig_bits_per_arc": 8160,
           "offset_bits_per_arc": 7470,
           "rice_bits_per_arc": 6374.4,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1632.0,
           "off_bpd": 1494.0
@@ -1763,7 +1925,7 @@
           "ig_bits_per_arc": 7410,
           "offset_bits_per_arc": 6690,
           "rice_bits_per_arc": 5609.4,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1482.0,
           "off_bpd": 1338.0
@@ -1782,7 +1944,7 @@
           "ig_bits_per_arc": 11484,
           "offset_bits_per_arc": 10884,
           "rice_bits_per_arc": 9667.0,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2296.8,
           "off_bpd": 2176.8
@@ -1801,7 +1963,7 @@
           "ig_bits_per_arc": 10020,
           "offset_bits_per_arc": 9420,
           "rice_bits_per_arc": 8203.8,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 2004.0,
           "off_bpd": 1884.0
@@ -1820,7 +1982,7 @@
           "ig_bits_per_arc": 8652,
           "offset_bits_per_arc": 8052,
           "rice_bits_per_arc": 6835.200000000001,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1730.4,
           "off_bpd": 1610.4
@@ -1839,7 +2001,7 @@
           "ig_bits_per_arc": 7416,
           "offset_bits_per_arc": 6828,
           "rice_bits_per_arc": 5633.2,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1483.2,
           "off_bpd": 1365.6
@@ -1858,7 +2020,7 @@
           "ig_bits_per_arc": 6732,
           "offset_bits_per_arc": 6168,
           "rice_bits_per_arc": 5016.400000000001,
-          "eval_ops_total": 303,
+          "eval_ops_total": 338,
           "arc_days": 5.0,
           "ig_bpd": 1346.4,
           "off_bpd": 1233.6
@@ -1895,6 +2057,8 @@
           "offset_bits_per_arc": 8730,
           "rice_bits_per_arc": 9199.2,
           "eval_ops_total": 1558,
+          "quant_pos_p95_with_zyz_m": 14.497519280821766,
+          "quant_vel_p95_with_zyz_mms": 1.7639442697682666,
           "arc_days": 5.0,
           "ig_bpd": 1866.8,
           "off_bpd": 1746.0
@@ -1929,6 +2093,8 @@
           "offset_bits_per_arc": 6802,
           "rice_bits_per_arc": 7255.8,
           "eval_ops_total": 1558,
+          "quant_pos_p95_with_zyz_m": 14.899229546846147,
+          "quant_vel_p95_with_zyz_mms": 1.7648149585669635,
           "arc_days": 5.0,
           "ig_bpd": 1477.8,
           "off_bpd": 1360.4
@@ -1963,9 +2129,47 @@
           "offset_bits_per_arc": 6216,
           "rice_bits_per_arc": 6656.0,
           "eval_ops_total": 1558,
+          "quant_pos_p95_with_zyz_m": 15.391428159294312,
+          "quant_vel_p95_with_zyz_mms": 1.8488565151521794,
           "arc_days": 5.0,
           "ig_bpd": 1359.6,
           "off_bpd": 1243.2
+        },
+        {
+          "scheme": "Eq-Mod-E",
+          "carrier_type": "eccentric",
+          "n_harmonics": 12,
+          "amp_orders": [
+            4,
+            4,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            1,
+            1
+          ],
+          "poly_order": 9,
+          "delta_x_m": 1.5,
+          "n_params_per_arc": 616,
+          "max_cond": 1150306.4880748512,
+          "unquant_pos_p95_m": 14.501057007665239,
+          "unquant_vel_p95_mms": 1.765544935221784,
+          "quant_pos_p95_m": 17.267304731386833,
+          "quant_vel_p95_mms": 1.9635698652332354,
+          "ig_bits_per_arc": 6410,
+          "offset_bits_per_arc": 5828,
+          "rice_bits_per_arc": 6251.0,
+          "eval_ops_total": 1558,
+          "quant_pos_p95_with_zyz_m": 17.326369489369018,
+          "quant_vel_p95_with_zyz_mms": 1.9699401995264785,
+          "arc_days": 5.0,
+          "ig_bpd": 1282.0,
+          "off_bpd": 1165.6
         },
         {
           "scheme": "Eq-Mod-E",
@@ -1997,6 +2201,8 @@
           "offset_bits_per_arc": 5649,
           "rice_bits_per_arc": 6072.2,
           "eval_ops_total": 1558,
+          "quant_pos_p95_with_zyz_m": 19.66977353638904,
+          "quant_vel_p95_with_zyz_mms": 2.084601219891792,
           "arc_days": 5.0,
           "ig_bpd": 1246.0,
           "off_bpd": 1129.8
@@ -2031,6 +2237,8 @@
           "offset_bits_per_arc": 5288,
           "rice_bits_per_arc": 5691.2,
           "eval_ops_total": 1558,
+          "quant_pos_p95_with_zyz_m": 24.59505648424033,
+          "quant_vel_p95_with_zyz_mms": 2.6965894561746477,
           "arc_days": 5.0,
           "ig_bpd": 1173.0,
           "off_bpd": 1057.6
@@ -2050,7 +2258,7 @@
         "ig_bits_per_arc": 9645,
         "offset_bits_per_arc": 8910,
         "rice_bits_per_arc": 7722.400000000001,
-        "eval_ops_total": 303,
+        "eval_ops_total": 338,
         "arc_days": 5.0,
         "ig_bpd": 1929.0,
         "off_bpd": 1782.0
@@ -2069,7 +2277,7 @@
         "ig_bits_per_arc": 6732,
         "offset_bits_per_arc": 6168,
         "rice_bits_per_arc": 5016.400000000001,
-        "eval_ops_total": 303,
+        "eval_ops_total": 338,
         "arc_days": 5.0,
         "ig_bpd": 1346.4,
         "off_bpd": 1233.6
@@ -2088,7 +2296,7 @@
         "ig_bits_per_arc": 6732,
         "offset_bits_per_arc": 6168,
         "rice_bits_per_arc": 5016.400000000001,
-        "eval_ops_total": 303,
+        "eval_ops_total": 338,
         "arc_days": 5.0,
         "ig_bpd": 1346.4,
         "off_bpd": 1233.6
@@ -2123,16 +2331,68 @@
         "offset_bits_per_arc": 5288,
         "rice_bits_per_arc": 5691.2,
         "eval_ops_total": 1558,
+        "quant_pos_p95_with_zyz_m": 24.59505648424033,
+        "quant_vel_p95_with_zyz_mms": 2.6965894561746477,
+        "arc_days": 5.0,
+        "ig_bpd": 1173.0,
+        "off_bpd": 1057.6
+      },
+      "best_eq_mod_lnis_v5_with_zyz": {
+        "scheme": "Eq-Mod-E",
+        "carrier_type": "eccentric",
+        "n_harmonics": 12,
+        "amp_orders": [
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ],
+        "poly_order": 9,
+        "delta_x_m": 3.0,
+        "n_params_per_arc": 616,
+        "max_cond": 1150306.4880748512,
+        "unquant_pos_p95_m": 14.501057007665239,
+        "unquant_vel_p95_mms": 1.765544935221784,
+        "quant_pos_p95_m": 24.602795634464417,
+        "quant_vel_p95_mms": 2.7009677106524217,
+        "ig_bits_per_arc": 5865,
+        "offset_bits_per_arc": 5288,
+        "rice_bits_per_arc": 5691.2,
+        "eval_ops_total": 1558,
+        "quant_pos_p95_with_zyz_m": 24.59505648424033,
+        "quant_vel_p95_with_zyz_mms": 2.6965894561746477,
         "arc_days": 5.0,
         "ig_bpd": 1173.0,
         "off_bpd": 1057.6
       },
       "lnis_ig_ratio": 1.6445012787723785,
       "lnis_off_ratio": 1.6849470499243573,
+      "lnis_ig_ratio_with_zyz_constellation": 1.6445012787723785,
+      "lnis_off_ratio_with_zyz_constellation": 1.6849470499243573,
+      "lnis_ig_ratio_with_zyz_standalone": 1.5772690106295995,
+      "lnis_off_ratio_with_zyz_standalone": 1.6182346531057032,
+      "zyz_overhead_pct_of_eqmod_fixed": 4.262574595055414,
       "matched_pos_ig_ratio": 1.1478260869565218
     },
     "elfo_30h_lcrns": {
       "dur_days": 7.0,
+      "zyz_orientation_deg4": {
+        "n_params": 15,
+        "fixed_bits": 266,
+        "offset_bits": 232,
+        "fixed_bpd": 38.0,
+        "offset_bpd": 33.142857142857146,
+        "pos_p95_m": 5.172781240932838,
+        "vel_p95_mms": 0.30898873843422864
+      },
       "pw_ig_sweep": [
         {
           "scheme": "PW-IG (6h)",
@@ -2148,7 +2408,7 @@
           "ig_bits_per_arc": 18284,
           "offset_bits_per_arc": 17388,
           "rice_bits_per_arc": 15615.0,
-          "eval_ops_total": 213,
+          "eval_ops_total": 236,
           "arc_days": 7.0,
           "ig_bpd": 2612.0,
           "off_bpd": 2484.0
@@ -2167,7 +2427,7 @@
           "ig_bits_per_arc": 15904,
           "offset_bits_per_arc": 15008,
           "rice_bits_per_arc": 13234.0,
-          "eval_ops_total": 213,
+          "eval_ops_total": 236,
           "arc_days": 7.0,
           "ig_bpd": 2272.0,
           "off_bpd": 2144.0
@@ -2186,7 +2446,7 @@
           "ig_bits_per_arc": 13720,
           "offset_bits_per_arc": 12852,
           "rice_bits_per_arc": 11080.0,
-          "eval_ops_total": 213,
+          "eval_ops_total": 236,
           "arc_days": 7.0,
           "ig_bpd": 1960.0,
           "off_bpd": 1836.0
@@ -2205,7 +2465,7 @@
           "ig_bits_per_arc": 11788,
           "offset_bits_per_arc": 11004,
           "rice_bits_per_arc": 9396.0,
-          "eval_ops_total": 213,
+          "eval_ops_total": 236,
           "arc_days": 7.0,
           "ig_bpd": 1684.0,
           "off_bpd": 1572.0
@@ -2224,7 +2484,7 @@
           "ig_bits_per_arc": 10808,
           "offset_bits_per_arc": 9968,
           "rice_bits_per_arc": 8486.5,
-          "eval_ops_total": 213,
+          "eval_ops_total": 236,
           "arc_days": 7.0,
           "ig_bpd": 1544.0,
           "off_bpd": 1424.0
@@ -2243,7 +2503,7 @@
           "ig_bits_per_arc": 19572,
           "offset_bits_per_arc": 18536,
           "rice_bits_per_arc": 16388.0,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 2796.0,
           "off_bpd": 2648.0
@@ -2262,7 +2522,7 @@
           "ig_bits_per_arc": 16856,
           "offset_bits_per_arc": 15848,
           "rice_bits_per_arc": 13676.25,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 2408.0,
           "off_bpd": 2264.0
@@ -2281,7 +2541,7 @@
           "ig_bits_per_arc": 14336,
           "offset_bits_per_arc": 13328,
           "rice_bits_per_arc": 11317.0,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 2048.0,
           "off_bpd": 1904.0
@@ -2300,7 +2560,7 @@
           "ig_bits_per_arc": 12180,
           "offset_bits_per_arc": 11172,
           "rice_bits_per_arc": 9450.5,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 1740.0,
           "off_bpd": 1596.0
@@ -2319,7 +2579,7 @@
           "ig_bits_per_arc": 11116,
           "offset_bits_per_arc": 10080,
           "rice_bits_per_arc": 8478.5,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 1588.0,
           "off_bpd": 1440.0
@@ -2338,7 +2598,7 @@
           "ig_bits_per_arc": 16065,
           "offset_bits_per_arc": 15267,
           "rice_bits_per_arc": 13582.75,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 2295.0,
           "off_bpd": 2181.0
@@ -2357,7 +2617,7 @@
           "ig_bits_per_arc": 14028,
           "offset_bits_per_arc": 13251,
           "rice_bits_per_arc": 11547.5,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 2004.0,
           "off_bpd": 1893.0
@@ -2376,7 +2636,7 @@
           "ig_bits_per_arc": 12138,
           "offset_bits_per_arc": 11361,
           "rice_bits_per_arc": 9657.25,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 1734.0,
           "off_bpd": 1623.0
@@ -2395,7 +2655,7 @@
           "ig_bits_per_arc": 10458,
           "offset_bits_per_arc": 9723,
           "rice_bits_per_arc": 8080.25,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 1494.0,
           "off_bpd": 1389.0
@@ -2414,7 +2674,7 @@
           "ig_bits_per_arc": 9513,
           "offset_bits_per_arc": 8799,
           "rice_bits_per_arc": 7274.5,
-          "eval_ops_total": 243,
+          "eval_ops_total": 270,
           "arc_days": 7.0,
           "ig_bpd": 1359.0,
           "off_bpd": 1257.0
@@ -2433,7 +2693,7 @@
           "ig_bits_per_arc": 17220,
           "offset_bits_per_arc": 16296,
           "rice_bits_per_arc": 14329.25,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 7.0,
           "ig_bpd": 2460.0,
           "off_bpd": 2328.0
@@ -2452,7 +2712,7 @@
           "ig_bits_per_arc": 14931,
           "offset_bits_per_arc": 14007,
           "rice_bits_per_arc": 12039.5,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 7.0,
           "ig_bpd": 2133.0,
           "off_bpd": 2001.0
@@ -2471,7 +2731,7 @@
           "ig_bits_per_arc": 12789,
           "offset_bits_per_arc": 11886,
           "rice_bits_per_arc": 9938.25,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 7.0,
           "ig_bpd": 1827.0,
           "off_bpd": 1698.0
@@ -2490,7 +2750,7 @@
           "ig_bits_per_arc": 10857,
           "offset_bits_per_arc": 9996,
           "rice_bits_per_arc": 8255.75,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 7.0,
           "ig_bpd": 1551.0,
           "off_bpd": 1428.0
@@ -2509,7 +2769,7 @@
           "ig_bits_per_arc": 9870,
           "offset_bits_per_arc": 9030,
           "rice_bits_per_arc": 7345.25,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 7.0,
           "ig_bpd": 1410.0,
           "off_bpd": 1290.0
@@ -2548,6 +2808,8 @@
           "offset_bits_per_arc": 9438,
           "rice_bits_per_arc": 10276.75,
           "eval_ops_total": 1776,
+          "quant_pos_p95_with_zyz_m": 37.760389590535155,
+          "quant_vel_p95_with_zyz_mms": 4.2531405722263855,
           "arc_days": 7.0,
           "ig_bpd": 1447.857142857143,
           "off_bpd": 1348.2857142857142
@@ -2584,6 +2846,8 @@
           "offset_bits_per_arc": 7065,
           "rice_bits_per_arc": 7883.25,
           "eval_ops_total": 1776,
+          "quant_pos_p95_with_zyz_m": 38.0494651519366,
+          "quant_vel_p95_with_zyz_mms": 4.2518838099440455,
           "arc_days": 7.0,
           "ig_bpd": 1106.4285714285713,
           "off_bpd": 1009.2857142857143
@@ -2620,9 +2884,49 @@
           "offset_bits_per_arc": 6387,
           "rice_bits_per_arc": 7194.0,
           "eval_ops_total": 1776,
+          "quant_pos_p95_with_zyz_m": 38.346252084369425,
+          "quant_vel_p95_with_zyz_mms": 4.386307576138575,
           "arc_days": 7.0,
           "ig_bpd": 1008.2857142857143,
           "off_bpd": 912.4285714285714
+        },
+        {
+          "scheme": "Eq-Mod-E",
+          "carrier_type": "eccentric",
+          "n_harmonics": 14,
+          "amp_orders": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "poly_order": 10,
+          "delta_x_m": 1.5,
+          "n_params_per_arc": 706,
+          "max_cond": 2908.475070186157,
+          "unquant_pos_p95_m": 37.71062130363115,
+          "unquant_vel_p95_mms": 4.250253822103358,
+          "quant_pos_p95_m": 38.66281304286054,
+          "quant_vel_p95_mms": 4.455549563453012,
+          "ig_bits_per_arc": 6749,
+          "offset_bits_per_arc": 6081,
+          "rice_bits_per_arc": 6872.5,
+          "eval_ops_total": 1776,
+          "quant_pos_p95_with_zyz_m": 38.58952189065374,
+          "quant_vel_p95_with_zyz_mms": 4.437106748333916,
+          "arc_days": 7.0,
+          "ig_bpd": 964.1428571428571,
+          "off_bpd": 868.7142857142857
         },
         {
           "scheme": "Eq-Mod-E",
@@ -2656,6 +2960,8 @@
           "offset_bits_per_arc": 5731,
           "rice_bits_per_arc": 6516.25,
           "eval_ops_total": 1776,
+          "quant_pos_p95_with_zyz_m": 39.980636616276364,
+          "quant_vel_p95_with_zyz_mms": 4.324496298659707,
           "arc_days": 7.0,
           "ig_bpd": 913.0,
           "off_bpd": 818.7142857142857
@@ -2692,6 +2998,8 @@
           "offset_bits_per_arc": 5462,
           "rice_bits_per_arc": 6222.5,
           "eval_ops_total": 1776,
+          "quant_pos_p95_with_zyz_m": 41.74257345555725,
+          "quant_vel_p95_with_zyz_mms": 4.509461651061129,
           "arc_days": 7.0,
           "ig_bpd": 873.7142857142857,
           "off_bpd": 780.2857142857143
@@ -2711,7 +3019,7 @@
         "ig_bits_per_arc": 11788,
         "offset_bits_per_arc": 11004,
         "rice_bits_per_arc": 9396.0,
-        "eval_ops_total": 213,
+        "eval_ops_total": 236,
         "arc_days": 7.0,
         "ig_bpd": 1684.0,
         "off_bpd": 1572.0
@@ -2730,7 +3038,7 @@
         "ig_bits_per_arc": 9513,
         "offset_bits_per_arc": 8799,
         "rice_bits_per_arc": 7274.5,
-        "eval_ops_total": 243,
+        "eval_ops_total": 270,
         "arc_days": 7.0,
         "ig_bpd": 1359.0,
         "off_bpd": 1257.0
@@ -2749,7 +3057,7 @@
         "ig_bits_per_arc": 9513,
         "offset_bits_per_arc": 8799,
         "rice_bits_per_arc": 7274.5,
-        "eval_ops_total": 243,
+        "eval_ops_total": 270,
         "arc_days": 7.0,
         "ig_bpd": 1359.0,
         "off_bpd": 1257.0
@@ -2775,24 +3083,69 @@
           1
         ],
         "poly_order": 10,
-        "delta_x_m": 1.0,
+        "delta_x_m": 1.5,
         "n_params_per_arc": 706,
         "max_cond": 2908.475070186157,
         "unquant_pos_p95_m": 37.71062130363115,
         "unquant_vel_p95_mms": 4.250253822103358,
-        "quant_pos_p95_m": 38.352226661650235,
-        "quant_vel_p95_mms": 4.385123334047383,
-        "ig_bits_per_arc": 7058,
-        "offset_bits_per_arc": 6387,
-        "rice_bits_per_arc": 7194.0,
+        "quant_pos_p95_m": 38.66281304286054,
+        "quant_vel_p95_mms": 4.455549563453012,
+        "ig_bits_per_arc": 6749,
+        "offset_bits_per_arc": 6081,
+        "rice_bits_per_arc": 6872.5,
         "eval_ops_total": 1776,
+        "quant_pos_p95_with_zyz_m": 38.58952189065374,
+        "quant_vel_p95_with_zyz_mms": 4.437106748333916,
         "arc_days": 7.0,
-        "ig_bpd": 1008.2857142857143,
-        "off_bpd": 912.4285714285714
+        "ig_bpd": 964.1428571428571,
+        "off_bpd": 868.7142857142857
       },
-      "lnis_ig_ratio": 1.670161518843865,
-      "lnis_off_ratio": 1.7228745890089243,
-      "matched_pos_ig_ratio": 1.3478322470954944
+      "best_eq_mod_lnis_v5_with_zyz": {
+        "scheme": "Eq-Mod-E",
+        "carrier_type": "eccentric",
+        "n_harmonics": 14,
+        "amp_orders": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "poly_order": 10,
+        "delta_x_m": 2.0,
+        "n_params_per_arc": 706,
+        "max_cond": 2908.475070186157,
+        "unquant_pos_p95_m": 37.71062130363115,
+        "unquant_vel_p95_mms": 4.250253822103358,
+        "quant_pos_p95_m": 40.03823882287997,
+        "quant_vel_p95_mms": 4.32508666037814,
+        "ig_bits_per_arc": 6391,
+        "offset_bits_per_arc": 5731,
+        "rice_bits_per_arc": 6516.25,
+        "eval_ops_total": 1776,
+        "quant_pos_p95_with_zyz_m": 39.980636616276364,
+        "quant_vel_p95_with_zyz_mms": 4.324496298659707,
+        "arc_days": 7.0,
+        "ig_bpd": 913.0,
+        "off_bpd": 818.7142857142857
+      },
+      "lnis_ig_ratio": 1.7466291302415173,
+      "lnis_off_ratio": 1.8095707942772572,
+      "lnis_ig_ratio_with_zyz_constellation": 1.8444687842278205,
+      "lnis_off_ratio_with_zyz_constellation": 1.9200837550165766,
+      "lnis_ig_ratio_with_zyz_standalone": 1.7707676130389065,
+      "lnis_off_ratio_with_zyz_standalone": 1.8453798423612278,
+      "zyz_overhead_pct_of_eqmod_fixed": 4.16210295728368,
+      "matched_pos_ig_ratio": 1.4095421543932436
     }
   },
   "part_b_refined_extrapolation": {
@@ -2971,10 +3324,17 @@
     "orbital_stats": {
       "r_min_km": 2712.6795995881016,
       "r_max_km": 73070.3318618914,
+      "perilune_r_min_km": 2712.6795995881016,
+      "perilune_r_max_km": 5270.822082799429,
+      "apolune_r_min_km": 69804.5084044166,
+      "apolune_r_max_km": 73070.3318618914,
       "e_osc_min": 0.8684875964727121,
       "e_osc_max": 0.9481567147597048,
       "a_osc_min_km": 36781.21820158241,
+      "a_osc_median_km": 40649.48600089164,
       "a_osc_max_km": 51368.90417419672,
+      "inc_mci_min_deg": 66.86681586069568,
+      "inc_mci_max_deg": 129.16151306849088,
       "perilune_days": [
         1.082638888888889,
         7.9,
@@ -3000,7 +3360,7 @@
           "offset_bits": 829,
           "rice_bits": 730.3666666666667,
           "delta_x_m": 0.01,
-          "eval_ops": 288
+          "eval_ops": 321
         },
         {
           "scheme": "IG (cheby_only o=18)",
@@ -3011,7 +3371,7 @@
           "ig_bits": 1246,
           "offset_bits": 1189,
           "delta_x_m": 0.01,
-          "eval_ops": 277
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Cheb (o=18)",
@@ -3024,10 +3384,10 @@
           "ig_bits": 1246,
           "offset_bits": 1189,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
-          "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0)",
+          "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)",
           "n_params": 48,
           "max_cond": 1.1851491236713457e+18,
           "unquant_pos_p95_m": 0.03100078343366851,
@@ -3037,10 +3397,10 @@
           "ig_bits": 920,
           "offset_bits": 879,
           "delta_x_m": 0.01,
-          "eval_ops": 232
+          "eval_ops": 277
         },
         {
-          "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
+          "scheme": "OE+Cart+Four+u (p=9 k=[2] mA=2)",
           "n_params": 54,
           "max_cond": 6.9715548176061656e+16,
           "unquant_pos_p95_m": 0.05182392376279705,
@@ -3050,7 +3410,7 @@
           "ig_bits": 989,
           "offset_bits": 942,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -3063,7 +3423,7 @@
           "ig_bits": 1901,
           "offset_bits": 1845,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         }
       ],
       "720min": [
@@ -3079,7 +3439,7 @@
           "offset_bits": 911,
           "rice_bits": 814.3333333333334,
           "delta_x_m": 0.05,
-          "eval_ops": 288
+          "eval_ops": 321
         },
         {
           "scheme": "IG (cheby_only o=18)",
@@ -3090,7 +3450,7 @@
           "ig_bits": 1332,
           "offset_bits": 1275,
           "delta_x_m": 0.05,
-          "eval_ops": 277
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Cheb (o=18)",
@@ -3103,10 +3463,10 @@
           "ig_bits": 1332,
           "offset_bits": 1275,
           "delta_x_m": 0.05,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
-          "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0)",
+          "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)",
           "n_params": 48,
           "max_cond": 1.262141313697753e+18,
           "unquant_pos_p95_m": 1.8960546902502728,
@@ -3116,10 +3476,10 @@
           "ig_bits": 939,
           "offset_bits": 898,
           "delta_x_m": 0.05,
-          "eval_ops": 232
+          "eval_ops": 277
         },
         {
-          "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
+          "scheme": "OE+Cart+Four+u (p=9 k=[2] mA=2)",
           "n_params": 54,
           "max_cond": 5.043533465451442e+16,
           "unquant_pos_p95_m": 1.6127704406302905,
@@ -3129,7 +3489,7 @@
           "ig_bits": 1029,
           "offset_bits": 982,
           "delta_x_m": 0.05,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -3142,7 +3502,7 @@
           "ig_bits": 1997,
           "offset_bits": 1941,
           "delta_x_m": 0.05,
-          "eval_ops": 233
+          "eval_ops": 308
         }
       ],
       "1440min": [
@@ -3158,7 +3518,7 @@
           "offset_bits": 1092,
           "rice_bits": 998.8,
           "delta_x_m": 0.05,
-          "eval_ops": 288
+          "eval_ops": 321
         },
         {
           "scheme": "IG (cheby_only o=18)",
@@ -3169,7 +3529,7 @@
           "ig_bits": 1451,
           "offset_bits": 1394,
           "delta_x_m": 0.05,
-          "eval_ops": 277
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Cheb (o=18)",
@@ -3182,10 +3542,10 @@
           "ig_bits": 1451,
           "offset_bits": 1394,
           "delta_x_m": 0.05,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
-          "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0)",
+          "scheme": "OE+Cart+Four+u (p=7 k=[1,2,3] mA=0)",
           "n_params": 48,
           "max_cond": 7.199935220814467e+16,
           "unquant_pos_p95_m": 34.67136703565256,
@@ -3195,10 +3555,10 @@
           "ig_bits": 1050,
           "offset_bits": 1009,
           "delta_x_m": 0.05,
-          "eval_ops": 232
+          "eval_ops": 277
         },
         {
-          "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
+          "scheme": "OE+Cart+Four+u (p=9 k=[2] mA=2)",
           "n_params": 54,
           "max_cond": 5.600581667229449e+16,
           "unquant_pos_p95_m": 106.20724611903518,
@@ -3208,7 +3568,7 @@
           "ig_bits": 1185,
           "offset_bits": 1138,
           "delta_x_m": 0.05,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -3221,7 +3581,7 @@
           "ig_bits": 2138,
           "offset_bits": 2082,
           "delta_x_m": 0.05,
-          "eval_ops": 233
+          "eval_ops": 308
         }
       ]
     },
@@ -3241,7 +3601,7 @@
           "ig_bits_per_arc": 10283,
           "offset_bits_per_arc": 9711,
           "rice_bits_per_arc": 8102.4,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 6.5,
           "ig_bpd": 1582.0
         },
@@ -3259,7 +3619,7 @@
           "ig_bits_per_arc": 11052,
           "offset_bits_per_arc": 10380,
           "rice_bits_per_arc": 8457.2,
-          "eval_ops_total": 333,
+          "eval_ops_total": 372,
           "arc_days": 6.5,
           "ig_bpd": 1700.3076923076924
         },
@@ -3382,7 +3742,7 @@
           "ig_bits_per_arc": 20436,
           "offset_bits_per_arc": 19292,
           "rice_bits_per_arc": 16402.5,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 13.0,
           "ig_bpd": 1572.0
         },
@@ -3400,7 +3760,7 @@
           "ig_bits_per_arc": 14443,
           "offset_bits_per_arc": 13715,
           "rice_bits_per_arc": 12174.0,
-          "eval_ops_total": 333,
+          "eval_ops_total": 372,
           "arc_days": 13.0,
           "ig_bpd": 1111.0
         },
@@ -3523,7 +3883,7 @@
           "ig_bits_per_arc": 30849,
           "offset_bits_per_arc": 29133,
           "rice_bits_per_arc": 24081.0,
-          "eval_ops_total": 273,
+          "eval_ops_total": 304,
           "arc_days": 19.5,
           "ig_bpd": 1582.0
         },
@@ -3541,7 +3901,7 @@
           "ig_bits_per_arc": 32292,
           "offset_bits_per_arc": 30312,
           "rice_bits_per_arc": 23983.0,
-          "eval_ops_total": 333,
+          "eval_ops_total": 372,
           "arc_days": 19.5,
           "ig_bpd": 1656.0
         },
@@ -3666,7 +4026,7 @@
           "offset_bits": 712,
           "rice_bits": 659.3333333333334,
           "delta_x_m": 0.01,
-          "eval_ops": 310
+          "eval_ops": 340
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -3679,7 +4039,7 @@
           "ig_bits": 900,
           "offset_bits": 850,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -3692,7 +4052,7 @@
           "ig_bits": 1554,
           "offset_bits": 1498,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=11 k=[2] mA=1)",
@@ -3705,7 +4065,7 @@
           "ig_bits": 872,
           "offset_bits": 825,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 319
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
@@ -3718,7 +4078,7 @@
           "ig_bits": 956,
           "offset_bits": 909,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0)",
@@ -3731,7 +4091,7 @@
           "ig_bits": 910,
           "offset_bits": 863,
           "delta_x_m": 0.01,
-          "eval_ops": 260
+          "eval_ops": 311
         },
         {
           "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0 P=48)",
@@ -3744,7 +4104,7 @@
           "ig_bits": 868,
           "offset_bits": 827,
           "delta_x_m": 0.01,
-          "eval_ops": 232
+          "eval_ops": 277
         }
       ],
       "360min": [
@@ -3760,7 +4120,7 @@
           "offset_bits": 850,
           "rice_bits": 806.5,
           "delta_x_m": 0.01,
-          "eval_ops": 310
+          "eval_ops": 340
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -3773,7 +4133,7 @@
           "ig_bits": 1091,
           "offset_bits": 1034,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -3786,7 +4146,7 @@
           "ig_bits": 1548,
           "offset_bits": 1492,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=11 k=[2] mA=1)",
@@ -3799,7 +4159,7 @@
           "ig_bits": 1074,
           "offset_bits": 1027,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 319
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
@@ -3812,7 +4172,7 @@
           "ig_bits": 1136,
           "offset_bits": 1089,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0)",
@@ -3825,7 +4185,7 @@
           "ig_bits": 1025,
           "offset_bits": 978,
           "delta_x_m": 0.01,
-          "eval_ops": 260
+          "eval_ops": 311
         },
         {
           "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0 P=48)",
@@ -3838,7 +4198,7 @@
           "ig_bits": 897,
           "offset_bits": 856,
           "delta_x_m": 0.01,
-          "eval_ops": 232
+          "eval_ops": 277
         }
       ],
       "480min": [
@@ -3854,7 +4214,7 @@
           "offset_bits": 940,
           "rice_bits": 897.0666666666667,
           "delta_x_m": 0.01,
-          "eval_ops": 310
+          "eval_ops": 340
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -3867,7 +4227,7 @@
           "ig_bits": 1221,
           "offset_bits": 1164,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -3880,7 +4240,7 @@
           "ig_bits": 1568,
           "offset_bits": 1512,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=11 k=[2] mA=1)",
@@ -3893,7 +4253,7 @@
           "ig_bits": 1147,
           "offset_bits": 1100,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 319
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
@@ -3906,7 +4266,7 @@
           "ig_bits": 1185,
           "offset_bits": 1138,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0)",
@@ -3919,7 +4279,7 @@
           "ig_bits": 1007,
           "offset_bits": 960,
           "delta_x_m": 0.01,
-          "eval_ops": 260
+          "eval_ops": 311
         },
         {
           "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0 P=48)",
@@ -3932,7 +4292,7 @@
           "ig_bits": 936,
           "offset_bits": 895,
           "delta_x_m": 0.01,
-          "eval_ops": 232
+          "eval_ops": 277
         }
       ]
     },
@@ -3950,7 +4310,7 @@
           "offset_bits": 776,
           "rice_bits": 717.7666666666667,
           "delta_x_m": 0.01,
-          "eval_ops": 273
+          "eval_ops": 304
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -3963,7 +4323,7 @@
           "ig_bits": 1391,
           "offset_bits": 1334,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -3976,7 +4336,7 @@
           "ig_bits": 1623,
           "offset_bits": 1567,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=10 k=[2] mA=1)",
@@ -3989,7 +4349,7 @@
           "ig_bits": 888,
           "offset_bits": 844,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 302
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[2] mA=2)",
@@ -4002,7 +4362,7 @@
           "ig_bits": 896,
           "offset_bits": 852,
           "delta_x_m": 0.01,
-          "eval_ops": 226
+          "eval_ops": 300
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0)",
@@ -4015,7 +4375,7 @@
           "ig_bits": 872,
           "offset_bits": 828,
           "delta_x_m": 0.01,
-          "eval_ops": 246
+          "eval_ops": 294
         },
         {
           "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0 <=900b)",
@@ -4028,7 +4388,7 @@
           "ig_bits": 809,
           "offset_bits": 771,
           "delta_x_m": 0.01,
-          "eval_ops": 218
+          "eval_ops": 260
         }
       ],
       "360min": [
@@ -4044,7 +4404,7 @@
           "offset_bits": 849,
           "rice_bits": 795.3666666666667,
           "delta_x_m": 0.01,
-          "eval_ops": 273
+          "eval_ops": 304
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -4057,7 +4417,7 @@
           "ig_bits": 1484,
           "offset_bits": 1427,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -4070,7 +4430,7 @@
           "ig_bits": 1736,
           "offset_bits": 1680,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=10 k=[2] mA=1)",
@@ -4083,7 +4443,7 @@
           "ig_bits": 936,
           "offset_bits": 892,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 302
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[2] mA=2)",
@@ -4096,7 +4456,7 @@
           "ig_bits": 950,
           "offset_bits": 906,
           "delta_x_m": 0.01,
-          "eval_ops": 226
+          "eval_ops": 300
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0)",
@@ -4109,7 +4469,7 @@
           "ig_bits": 932,
           "offset_bits": 888,
           "delta_x_m": 0.01,
-          "eval_ops": 246
+          "eval_ops": 294
         },
         {
           "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0 <=900b)",
@@ -4122,7 +4482,7 @@
           "ig_bits": 861,
           "offset_bits": 823,
           "delta_x_m": 0.01,
-          "eval_ops": 218
+          "eval_ops": 260
         }
       ],
       "480min": [
@@ -4138,7 +4498,7 @@
           "offset_bits": 909,
           "rice_bits": 864.6333333333333,
           "delta_x_m": 0.01,
-          "eval_ops": 273
+          "eval_ops": 304
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -4151,7 +4511,7 @@
           "ig_bits": 1536,
           "offset_bits": 1479,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -4164,7 +4524,7 @@
           "ig_bits": 1828,
           "offset_bits": 1772,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=10 k=[2] mA=1)",
@@ -4177,7 +4537,7 @@
           "ig_bits": 1009,
           "offset_bits": 965,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 302
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[2] mA=2)",
@@ -4190,7 +4550,7 @@
           "ig_bits": 1035,
           "offset_bits": 991,
           "delta_x_m": 0.01,
-          "eval_ops": 226
+          "eval_ops": 300
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0)",
@@ -4203,7 +4563,7 @@
           "ig_bits": 986,
           "offset_bits": 942,
           "delta_x_m": 0.01,
-          "eval_ops": 246
+          "eval_ops": 294
         },
         {
           "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0 <=900b)",
@@ -4216,7 +4576,7 @@
           "ig_bits": 903,
           "offset_bits": 865,
           "delta_x_m": 0.01,
-          "eval_ops": 218
+          "eval_ops": 260
         }
       ]
     },
@@ -4234,7 +4594,7 @@
           "offset_bits": 755,
           "rice_bits": 685.5666666666667,
           "delta_x_m": 0.01,
-          "eval_ops": 273
+          "eval_ops": 304
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -4247,7 +4607,7 @@
           "ig_bits": 1332,
           "offset_bits": 1275,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -4260,7 +4620,7 @@
           "ig_bits": 1653,
           "offset_bits": 1597,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=10 k=[2] mA=1)",
@@ -4273,7 +4633,7 @@
           "ig_bits": 853,
           "offset_bits": 809,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 302
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[2] mA=2)",
@@ -4286,7 +4646,7 @@
           "ig_bits": 895,
           "offset_bits": 851,
           "delta_x_m": 0.01,
-          "eval_ops": 226
+          "eval_ops": 300
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0)",
@@ -4299,7 +4659,7 @@
           "ig_bits": 869,
           "offset_bits": 825,
           "delta_x_m": 0.01,
-          "eval_ops": 246
+          "eval_ops": 294
         },
         {
           "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0 <=900b)",
@@ -4312,7 +4672,7 @@
           "ig_bits": 811,
           "offset_bits": 773,
           "delta_x_m": 0.01,
-          "eval_ops": 218
+          "eval_ops": 260
         }
       ],
       "360min": [
@@ -4328,7 +4688,7 @@
           "offset_bits": 835,
           "rice_bits": 771.0666666666667,
           "delta_x_m": 0.01,
-          "eval_ops": 273
+          "eval_ops": 304
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -4341,7 +4701,7 @@
           "ig_bits": 1460,
           "offset_bits": 1403,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -4354,7 +4714,7 @@
           "ig_bits": 1733,
           "offset_bits": 1677,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=10 k=[2] mA=1)",
@@ -4367,7 +4727,7 @@
           "ig_bits": 925,
           "offset_bits": 881,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 302
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[2] mA=2)",
@@ -4380,7 +4740,7 @@
           "ig_bits": 960,
           "offset_bits": 916,
           "delta_x_m": 0.01,
-          "eval_ops": 226
+          "eval_ops": 300
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0)",
@@ -4393,7 +4753,7 @@
           "ig_bits": 936,
           "offset_bits": 892,
           "delta_x_m": 0.01,
-          "eval_ops": 246
+          "eval_ops": 294
         },
         {
           "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0 <=900b)",
@@ -4406,7 +4766,7 @@
           "ig_bits": 872,
           "offset_bits": 834,
           "delta_x_m": 0.01,
-          "eval_ops": 218
+          "eval_ops": 260
         }
       ],
       "480min": [
@@ -4422,7 +4782,7 @@
           "offset_bits": 903,
           "rice_bits": 843.4666666666667,
           "delta_x_m": 0.01,
-          "eval_ops": 273
+          "eval_ops": 304
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -4435,7 +4795,7 @@
           "ig_bits": 1508,
           "offset_bits": 1451,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -4448,7 +4808,7 @@
           "ig_bits": 1848,
           "offset_bits": 1792,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=10 k=[2] mA=1)",
@@ -4461,7 +4821,7 @@
           "ig_bits": 999,
           "offset_bits": 955,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 302
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[2] mA=2)",
@@ -4474,7 +4834,7 @@
           "ig_bits": 1015,
           "offset_bits": 971,
           "delta_x_m": 0.01,
-          "eval_ops": 226
+          "eval_ops": 300
         },
         {
           "scheme": "OE+Cart Mod-u (p=8 k=[1,2,3] mA=0)",
@@ -4487,7 +4847,7 @@
           "ig_bits": 985,
           "offset_bits": 941,
           "delta_x_m": 0.01,
-          "eval_ops": 246
+          "eval_ops": 294
         },
         {
           "scheme": "OE+Cart Mod-u (p=6 k=[1,2,3] mA=0 <=900b)",
@@ -4500,7 +4860,7 @@
           "ig_bits": 914,
           "offset_bits": 876,
           "delta_x_m": 0.01,
-          "eval_ops": 218
+          "eval_ops": 260
         }
       ]
     },
@@ -4518,7 +4878,7 @@
           "offset_bits": 760,
           "rice_bits": 682.9,
           "delta_x_m": 0.01,
-          "eval_ops": 288
+          "eval_ops": 321
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -4531,7 +4891,7 @@
           "ig_bits": 1285,
           "offset_bits": 1228,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -4544,7 +4904,7 @@
           "ig_bits": 1654,
           "offset_bits": 1598,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=11 k=[2] mA=1)",
@@ -4557,7 +4917,7 @@
           "ig_bits": 865,
           "offset_bits": 818,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 319
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
@@ -4570,7 +4930,7 @@
           "ig_bits": 923,
           "offset_bits": 876,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0)",
@@ -4583,7 +4943,7 @@
           "ig_bits": 899,
           "offset_bits": 852,
           "delta_x_m": 0.01,
-          "eval_ops": 260
+          "eval_ops": 311
         },
         {
           "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0 <=900b)",
@@ -4596,7 +4956,7 @@
           "ig_bits": 839,
           "offset_bits": 798,
           "delta_x_m": 0.01,
-          "eval_ops": 232
+          "eval_ops": 277
         }
       ],
       "360min": [
@@ -4612,7 +4972,7 @@
           "offset_bits": 848,
           "rice_bits": 775.6666666666666,
           "delta_x_m": 0.01,
-          "eval_ops": 288
+          "eval_ops": 321
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -4625,7 +4985,7 @@
           "ig_bits": 1417,
           "offset_bits": 1360,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -4638,7 +4998,7 @@
           "ig_bits": 1735,
           "offset_bits": 1679,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=11 k=[2] mA=1)",
@@ -4651,7 +5011,7 @@
           "ig_bits": 949,
           "offset_bits": 902,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 319
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
@@ -4664,7 +5024,7 @@
           "ig_bits": 982,
           "offset_bits": 935,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0)",
@@ -4677,7 +5037,7 @@
           "ig_bits": 969,
           "offset_bits": 922,
           "delta_x_m": 0.01,
-          "eval_ops": 260
+          "eval_ops": 311
         },
         {
           "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0 <=900b)",
@@ -4690,7 +5050,7 @@
           "ig_bits": 897,
           "offset_bits": 856,
           "delta_x_m": 0.01,
-          "eval_ops": 232
+          "eval_ops": 277
         }
       ],
       "480min": [
@@ -4706,7 +5066,7 @@
           "offset_bits": 919,
           "rice_bits": 849.8333333333334,
           "delta_x_m": 0.01,
-          "eval_ops": 288
+          "eval_ops": 321
         },
         {
           "scheme": "PureCart Cheb (o=18, P=57)",
@@ -4719,7 +5079,7 @@
           "ig_bits": 1490,
           "offset_bits": 1433,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 305
         },
         {
           "scheme": "PureCart Mod-E (p=10 k=[1,2] mA=1)",
@@ -4732,7 +5092,7 @@
           "ig_bits": 1809,
           "offset_bits": 1753,
           "delta_x_m": 0.01,
-          "eval_ops": 233
+          "eval_ops": 308
         },
         {
           "scheme": "OE+Cart Mod-u (p=11 k=[2] mA=1)",
@@ -4745,7 +5105,7 @@
           "ig_bits": 1014,
           "offset_bits": 967,
           "delta_x_m": 0.01,
-          "eval_ops": 254
+          "eval_ops": 319
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[2] mA=2)",
@@ -4758,7 +5118,7 @@
           "ig_bits": 1040,
           "offset_bits": 993,
           "delta_x_m": 0.01,
-          "eval_ops": 240
+          "eval_ops": 317
         },
         {
           "scheme": "OE+Cart Mod-u (p=9 k=[1,2,3] mA=0)",
@@ -4771,7 +5131,7 @@
           "ig_bits": 1016,
           "offset_bits": 969,
           "delta_x_m": 0.01,
-          "eval_ops": 260
+          "eval_ops": 311
         },
         {
           "scheme": "OE+Cart Mod-u (p=7 k=[1,2,3] mA=0 <=900b)",
@@ -4784,7 +5144,7 @@
           "ig_bits": 942,
           "offset_bits": 901,
           "delta_x_m": 0.01,
-          "eval_ops": 232
+          "eval_ops": 277
         }
       ]
     }

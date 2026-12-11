@@ -56,7 +56,7 @@
       29,
       30
     ],
-    "runtime_seconds": 214.06569650024176
+    "runtime_seconds": 213.59623545780778
   },
   "table2_exact_comparison": {
     "elfo_30h_lcrns_120m": {
@@ -73,11 +73,14 @@
       "quant_vel_p95_mms": 0.06461332769620329,
       "primary_ig_bits": 643,
       "primary_offset_bits": 584,
+      "empirical_half_lsb_ig_bits": 614,
+      "empirical_half_lsb_offset_bits": 554,
       "secondary_ig_bits": 600,
       "secondary_offset_bits": 540,
       "pos_ratio_unquant_vs_ref": 1.2381908882339066,
       "vel_ratio_unquant_vs_ref": 0.08646470841615062,
       "bit_diff_primary_ig_vs_ref": -11,
+      "bit_diff_empirical_half_lsb_vs_ref": -40,
       "max_cond": 1.4211058175449847
     },
     "elfo_30h_lcrns_240m": {
@@ -94,11 +97,14 @@
       "quant_vel_p95_mms": 0.06447940564118369,
       "primary_ig_bits": 902,
       "primary_offset_bits": 842,
+      "empirical_half_lsb_ig_bits": 873,
+      "empirical_half_lsb_offset_bits": 812,
       "secondary_ig_bits": 876,
       "secondary_offset_bits": 815,
       "pos_ratio_unquant_vs_ref": 0.9921582733641732,
       "vel_ratio_unquant_vs_ref": 0.798131836103488,
       "bit_diff_primary_ig_vs_ref": 9,
+      "bit_diff_empirical_half_lsb_vs_ref": -20,
       "max_cond": 2.133762070318396e+16
     },
     "elfo_30h_lcrns_360m": {
@@ -115,11 +121,14 @@
       "quant_vel_p95_mms": 0.6996986671406616,
       "primary_ig_bits": 895,
       "primary_offset_bits": 848,
+      "empirical_half_lsb_ig_bits": 865,
+      "empirical_half_lsb_offset_bits": 817,
       "secondary_ig_bits": 870,
       "secondary_offset_bits": 822,
       "pos_ratio_unquant_vs_ref": 0.9993882742526479,
       "vel_ratio_unquant_vs_ref": 1.0007064419980052,
       "bit_diff_primary_ig_vs_ref": 2,
+      "bit_diff_empirical_half_lsb_vs_ref": -28,
       "max_cond": 7093282512392493.0
     },
     "elfo_24h_lcns_120m": {
@@ -136,11 +145,14 @@
       "quant_vel_p95_mms": 0.07640669188314438,
       "primary_ig_bits": 840,
       "primary_offset_bits": 780,
+      "empirical_half_lsb_ig_bits": 811,
+      "empirical_half_lsb_offset_bits": 750,
       "secondary_ig_bits": 806,
       "secondary_offset_bits": 742,
       "pos_ratio_unquant_vs_ref": 1.0780534663405508,
       "vel_ratio_unquant_vs_ref": 0.1825193329785564,
       "bit_diff_primary_ig_vs_ref": 24,
+      "bit_diff_empirical_half_lsb_vs_ref": -5,
       "max_cond": 2.231851298052959e+16
     },
     "elfo_24h_lcns_240m": {
@@ -157,11 +169,14 @@
       "quant_vel_p95_mms": 0.17570417204435085,
       "primary_ig_bits": 923,
       "primary_offset_bits": 866,
+      "empirical_half_lsb_ig_bits": 894,
+      "empirical_half_lsb_offset_bits": 836,
       "secondary_ig_bits": 899,
       "secondary_offset_bits": 840,
       "pos_ratio_unquant_vs_ref": 0.7211106244394861,
       "vel_ratio_unquant_vs_ref": 0.7766931349026213,
       "bit_diff_primary_ig_vs_ref": 30,
+      "bit_diff_empirical_half_lsb_vs_ref": 1,
       "max_cond": 1.3744749027977632e+16
     },
     "elfo_24h_lcns_360m": {
@@ -178,11 +193,14 @@
       "quant_vel_p95_mms": 1.4050333833189603,
       "primary_ig_bits": 908,
       "primary_offset_bits": 861,
+      "empirical_half_lsb_ig_bits": 879,
+      "empirical_half_lsb_offset_bits": 831,
       "secondary_ig_bits": 884,
       "secondary_offset_bits": 836,
       "pos_ratio_unquant_vs_ref": 0.8207243326369286,
       "vel_ratio_unquant_vs_ref": 0.8615034457628318,
       "bit_diff_primary_ig_vs_ref": 26,
+      "bit_diff_empirical_half_lsb_vs_ref": -3,
       "max_cond": 415131795317442.5
     },
     "elfo_12h_lnss_120m": {
@@ -199,11 +217,14 @@
       "quant_vel_p95_mms": 0.21252722424294088,
       "primary_ig_bits": 913,
       "primary_offset_bits": 857,
+      "empirical_half_lsb_ig_bits": 877,
+      "empirical_half_lsb_offset_bits": 820,
       "secondary_ig_bits": 882,
       "secondary_offset_bits": 825,
       "pos_ratio_unquant_vs_ref": 1.754638296469827,
       "vel_ratio_unquant_vs_ref": 1.8310568715989846,
       "bit_diff_primary_ig_vs_ref": 31,
+      "bit_diff_empirical_half_lsb_vs_ref": -5,
       "max_cond": 1.3246538218304568e+16
     },
     "elfo_12h_lnss_240m": {
@@ -220,11 +241,14 @@
       "quant_vel_p95_mms": 0.9257398119865018,
       "primary_ig_bits": 901,
       "primary_offset_bits": 848,
+      "empirical_half_lsb_ig_bits": 863,
+      "empirical_half_lsb_offset_bits": 809,
       "secondary_ig_bits": 868,
       "secondary_offset_bits": 814,
       "pos_ratio_unquant_vs_ref": 0.9820796443539792,
       "vel_ratio_unquant_vs_ref": 1.0314672777188367,
       "bit_diff_primary_ig_vs_ref": 8,
+      "bit_diff_empirical_half_lsb_vs_ref": -30,
       "max_cond": 199990283526781.12
     },
     "elfo_12h_lnss_360m": {
@@ -241,11 +265,14 @@
       "quant_vel_p95_mms": 5.229583274179511,
       "primary_ig_bits": 894,
       "primary_offset_bits": 850,
+      "empirical_half_lsb_ig_bits": 856,
+      "empirical_half_lsb_offset_bits": 811,
       "secondary_ig_bits": 861,
       "secondary_offset_bits": 816,
       "pos_ratio_unquant_vs_ref": 0.9958793613393978,
       "vel_ratio_unquant_vs_ref": 0.9821809588718858,
       "bit_diff_primary_ig_vs_ref": 6,
+      "bit_diff_empirical_half_lsb_vs_ref": -32,
       "max_cond": 714801072.2307694
     },
     "polar_6h_120m": {
@@ -262,11 +289,14 @@
       "quant_vel_p95_mms": 0.0985249794580421,
       "primary_ig_bits": 596,
       "primary_offset_bits": 545,
+      "empirical_half_lsb_ig_bits": 565,
+      "empirical_half_lsb_offset_bits": 513,
       "secondary_ig_bits": 548,
       "secondary_offset_bits": 496,
       "pos_ratio_unquant_vs_ref": 2.937722845352492,
       "vel_ratio_unquant_vs_ref": 0.23744746573980038,
       "bit_diff_primary_ig_vs_ref": 17,
+      "bit_diff_empirical_half_lsb_vs_ref": -14,
       "max_cond": 1.420976870334049
     },
     "polar_6h_240m": {
@@ -283,11 +313,14 @@
       "quant_vel_p95_mms": 0.10066044187459161,
       "primary_ig_bits": 876,
       "primary_offset_bits": 795,
+      "empirical_half_lsb_ig_bits": 845,
+      "empirical_half_lsb_offset_bits": 763,
       "secondary_ig_bits": 816,
       "secondary_offset_bits": 732,
       "pos_ratio_unquant_vs_ref": 2.7253475822624265,
       "vel_ratio_unquant_vs_ref": 0.23745915520912697,
       "bit_diff_primary_ig_vs_ref": 39,
+      "bit_diff_empirical_half_lsb_vs_ref": 8,
       "max_cond": 1.417540950668849
     },
     "polar_6h_360m": {
@@ -304,11 +337,14 @@
       "quant_vel_p95_mms": 0.414584853393058,
       "primary_ig_bits": 922,
       "primary_offset_bits": 869,
+      "empirical_half_lsb_ig_bits": 891,
+      "empirical_half_lsb_offset_bits": 837,
       "secondary_ig_bits": 896,
       "secondary_offset_bits": 842,
       "pos_ratio_unquant_vs_ref": 0.9091638966401273,
       "vel_ratio_unquant_vs_ref": 0.923297567089413,
       "bit_diff_primary_ig_vs_ref": 33,
+      "bit_diff_empirical_half_lsb_vs_ref": 2,
       "max_cond": 1.4162670621337985
     }
   },
