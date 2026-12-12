@@ -1404,7 +1404,7 @@ def _run_experiment4_extrapolation(
 ) -> dict[str, Any]:
     """Experiment 4: 10-phase ensemble out-of-arc extrapolation (+10m to +24h) across all 4 orbits.
 
-    Evaluates exact Table III (IG 6h, OE+Cart-Mod-u 6h) and Table IV (Eq-Mod) models across
+    Evaluates exact Table III (IG 6h, OE+Cart-Four-u 6h) and Table IV (Eq-Mod) models across
     10 staggered orbital phases per orbit, reporting both median and P95 PA position errors.
     """
     offsets_min = [10, 30, 60, 120, 180, 360, 720, 1_440]
@@ -1480,7 +1480,7 @@ def _run_experiment4_extrapolation(
             r_ig, _ = mod_ig.evaluate_cartesian(t_ext)
             err_ig.append(np.linalg.norm(r_ig - rp_true, axis=1))
 
-            # 2) OE+Cart-Mod-u 6 h (LNIS budget, rcond=1e-5) ending at w1 on ELFOs
+            # 2) OE+Cart-Four-u 6 h (LNIS budget, rcond=1e-5) ending at w1 on ELFOs
             if cm_p is not None:
                 mod_cm = fit_cartesian_modulated(
                     t_fit,

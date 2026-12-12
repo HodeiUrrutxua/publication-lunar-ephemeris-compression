@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "runtime_seconds": 150.5491060419008
+    "runtime_seconds": 135.2687856669072
   },
   "part_a_loose_dx_equal_error": {
     "polar_6h": {
@@ -3121,30 +3121,30 @@
           1
         ],
         "poly_order": 10,
-        "delta_x_m": 2.0,
+        "delta_x_m": 1.5,
         "n_params_per_arc": 706,
         "max_cond": 2908.475070186157,
         "unquant_pos_p95_m": 37.71062130363115,
         "unquant_vel_p95_mms": 4.250253822103358,
-        "quant_pos_p95_m": 40.03823882287997,
-        "quant_vel_p95_mms": 4.32508666037814,
-        "ig_bits_per_arc": 6391,
-        "offset_bits_per_arc": 5731,
-        "rice_bits_per_arc": 6516.25,
+        "quant_pos_p95_m": 38.66281304286054,
+        "quant_vel_p95_mms": 4.455549563453012,
+        "ig_bits_per_arc": 6749,
+        "offset_bits_per_arc": 6081,
+        "rice_bits_per_arc": 6872.5,
         "eval_ops_total": 1776,
-        "quant_pos_p95_with_zyz_m": 39.980636616276364,
-        "quant_vel_p95_with_zyz_mms": 4.324496298659707,
+        "quant_pos_p95_with_zyz_m": 38.58952189065374,
+        "quant_vel_p95_with_zyz_mms": 4.437106748333916,
         "arc_days": 7.0,
-        "ig_bpd": 913.0,
-        "off_bpd": 818.7142857142857
+        "ig_bpd": 964.1428571428571,
+        "off_bpd": 868.7142857142857
       },
       "lnis_ig_ratio": 1.7466291302415173,
       "lnis_off_ratio": 1.8095707942772572,
-      "lnis_ig_ratio_with_zyz_constellation": 1.8444687842278205,
-      "lnis_off_ratio_with_zyz_constellation": 1.9200837550165766,
-      "lnis_ig_ratio_with_zyz_standalone": 1.7707676130389065,
-      "lnis_off_ratio_with_zyz_standalone": 1.8453798423612278,
-      "zyz_overhead_pct_of_eqmod_fixed": 4.16210295728368,
+      "lnis_ig_ratio_with_zyz_constellation": 1.7466291302415173,
+      "lnis_off_ratio_with_zyz_constellation": 1.8095707942772572,
+      "lnis_ig_ratio_with_zyz_standalone": 1.6803991446899502,
+      "lnis_off_ratio_with_zyz_standalone": 1.743069855853002,
+      "zyz_overhead_pct_of_eqmod_fixed": 3.941324640687509,
       "matched_pos_ig_ratio": 1.4095421543932436
     }
   },

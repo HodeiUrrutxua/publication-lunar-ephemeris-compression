@@ -1,13 +1,13 @@
 """Phase 5E pre-manuscript validation: 27.32-day sidereal-month spread and SVD ``rcond`` sweep.
 
-Verifies two potential reviewer questions for short-arc ``OE+Cart Mod-u`` ephemerides:
+Verifies two potential reviewer questions for short-arc ``OE+Cart-Four-u`` ephemerides:
 1. SVD pseudoinverse threshold ``rcond`` sensitivity across ``1e-7 .. 1e-3`` at 360 min on
    all three ELFO orbits (both 1-orbit and 27.32166-day sidereal-month 30-arc ensembles),
    evaluating PA position/velocity P95, condition numbers, and quantized fixed-length bits at
    both ``delta_pos = 0.01 m`` and ``0.02 m`` against the ``<= 900 b`` LNIS target.
 2. Full 27.32166-day sidereal-month validation across ``240 / 360 / 480 min`` on all four
    Table-1 LunaNet orbits (6 h Polar, 12 h LNSS, 24 h LCNS, 30 h LCRNS), comparing
-   ``Iiyama & Gao (2026)`` against equal-parameter and LNIS-budget ``OE+Cart Mod-u``.
+   ``Iiyama & Gao (2026)`` against equal-parameter and LNIS-budget ``OE+Cart-Four-u``.
 """
 
 from __future__ import annotations
@@ -194,7 +194,7 @@ def _eval_oecart_row(
     rcond: float,
     dx_values: tuple[float, ...],
 ) -> dict[str, Any]:
-    """Fit OE+Cart Mod-u once and evaluate quantized performance across delta_pos values."""
+    """Fit OE+Cart-Four-u once and evaluate quantized performance across delta_pos values."""
     c_mods = [
         fit_cartesian_modulated(
             t_f,

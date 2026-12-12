@@ -222,10 +222,15 @@ def _run_part_a_loose_dx(caches: dict[str, OrbitTruthCache]) -> dict[str, Any]:
         best_pw_lnis = _best_compliant(pw_rows, lnis=True)
         best_pw_pos40 = _best_compliant(pw_rows, lnis=False)
         best_eq_lnis = _best_compliant(eq_rows, lnis=True)
+        # Require LNIS v5 compliance under BOTH the exact DE440 orientation and the decoded
+        # broadcast ZYZ polynomial, so compliance never relies on orientation-error cancellation.
         eq_zyz_cand = [
             r
             for r in eq_rows
-            if r["quant_pos_p95_with_zyz_m"] <= 40.0 and r["quant_vel_p95_with_zyz_mms"] <= 10.0
+            if r["quant_pos_p95_with_zyz_m"] <= 40.0
+            and r["quant_vel_p95_with_zyz_mms"] <= 10.0
+            and r["quant_pos_p95_m"] <= 40.0
+            and r["quant_vel_p95_mms"] <= 10.0
         ]
         best_eq_lnis_zyz = (
             min(eq_zyz_cand, key=lambda r: r["ig_bits_per_arc"]) if eq_zyz_cand else None

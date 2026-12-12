@@ -377,7 +377,7 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
     ax_l1.axvline(900, color=C_CRIMSON, ls="--", lw=1.25, zorder=1)
     ax_l1.text(903, 3.2, "900 b\nLNIS", color=C_CRIMSON, fontsize=6.5, ha="left", va="center")
 
-    # Consistent dx = 0.02 m across all 27.32-d OE models; show full OE+Cart-Mod-u Pareto family:
+    # Consistent dx = 0.02 m across all 27.32-d OE models; show full OE+Cart-Four-u Pareto family:
     # compact (LNIS 8h, diamond) -- max <=900 b (LNIS 6h, star) -- equal-P (circle)
     poc_bits: list[float] = []
     for orb, lbl, col in elfo_meta:
@@ -454,9 +454,9 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
         ax_l1.plot([], [], "o", color=col, ms=4.6, label=lbl)
 
     ax_l1.plot([], [], "s", color=C_SLATE, ms=4.8, label="IG-Four (max $\\leq 900$ b)")
-    ax_l1.plot([], [], "*", color=C_SLATE, ms=6.8, label="Four-u (LNIS 6 h, $\\leq 900$ b)")
-    ax_l1.plot([], [], "d", color=C_SLATE, ms=4.5, label="Four-u (LNIS 8 h, compact)")
-    ax_l1.plot([], [], "o", color=C_SLATE, ms=4.8, label="Four-u (eq-P)")
+    ax_l1.plot([], [], "*", color=C_SLATE, ms=6.8, label="OE+Cart-Four-u (LNIS 6 h, $\\leq 900$ b)")
+    ax_l1.plot([], [], "d", color=C_SLATE, ms=4.5, label="OE+Cart-Four-u (LNIS 8 h, compact)")
+    ax_l1.plot([], [], "o", color=C_SLATE, ms=4.8, label="OE+Cart-Four-u (eq-P)")
     ax_l1.plot([], [], "x", color=C_SLATE, ms=5.2, mew=1.4, label="Cart-Mod-E ($\\Delta x=0.5$ m)")
 
     ax_l1.set_xlim(822, 972)
@@ -542,7 +542,7 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
         color=C_NAVY,
         edgecolor="black",
         lw=0.5,
-        label="Four-u (eq-P)",
+        label="OE+Cart-Four-u (eq-P)",
     )
     b3 = ax_r.bar(
         x + 0.5 * w,
@@ -551,7 +551,7 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
         color=C_TEAL,
         edgecolor="black",
         lw=0.5,
-        label="Four-u (LNIS 6 h)",
+        label="OE+Cart-Four-u (LNIS 6 h)",
     )
     b4 = ax_r.bar(
         x + 1.5 * w,
@@ -560,7 +560,7 @@ def _make_fig3_shortarc_tradeoff(val_data: dict[str, Any], ref_data: dict[str, A
         color="#88CCEE",
         edgecolor="black",
         lw=0.5,
-        label="Four-u (LNIS 8 h)",
+        label="OE+Cart-Four-u (LNIS 8 h)",
     )
 
     for bars in (b1, b2, b3, b4):
@@ -840,7 +840,7 @@ def _make_fig6_nrho_boundary(ref_data: dict[str, Any]) -> None:
         durs_h, ig_vals, "s--", color=C_SLATE, lw=1.5, ms=4.8, label="IG-Four ($p=13$)"
     )
     ax_l.semilogy(
-        durs_h, oc_vals, "o-", color=C_NAVY, lw=1.8, ms=5.0, label="OE+Cart-Mod-u ($p=7, P=48$)"
+        durs_h, oc_vals, "o-", color=C_NAVY, lw=1.8, ms=5.0, label="OE+Cart-Four-u ($p=7, P=48$)"
     )
 
     ax_l.annotate(
